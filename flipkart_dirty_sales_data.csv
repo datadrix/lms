@@ -1,0 +1,526 @@
+order_id,product_name,category,brand,listed_price,discount_pct,customer_rating,review_count,order_date,customer_city,payment_mode,delivery_status
+OD10311,Sony Item Model-985,,Sony,-2499,30%,4.9,2584,16/10/2026,Bangalore,COD,In Transit
+OD10391,  Generic mobiles Model-329  ,mobiles,Unknown,₹299,,6.8,2356,14/03/2026,,COD,Delivered
+OD10007,Adidas Electronics Model-256,Electronics,Adidas,12999,30%,,4532,28/01/2026,Mumbai,Cash on Delivery,
+OD10185,Sony Fashion Model-505,Fashion,Sony,"₹2,499",10%,3.1,2046,2026-08-04,Bangalore,Credit Card,Delivered
+OD10079,  Apple Home and Kitchen Model-546  ,Home and Kitchen,Apple,-499,60%,3.7,3318,2026-06-01,delhi,,
+OD10408,Generic electronics Model-775,electronics,,54999,40,1.7,4841,13/10/2026,Hyderabad,Net Banking,Delivered
+OD10361,Generic Home and Kitchen Model-224,Home and Kitchen,,"₹4,999",20%,4.9,4379,2026-06-28,Pune ,Cash on Delivery,RTO
+OD10488,Generic fashion Model-299,fashion,Unknown,"₹4,999",0%,2.3,1427,2026-09-11,Bengaluru,UPI,delivered
+OD10118,Prestige Home & Kitchen Model-394,Home & Kitchen,Prestige,Rs. 54999,30,,"5,143",2026-12-10,Pune,Cash on Delivery,RTO
+OD10138,Generic Fashion Model-663,Fashion,,"₹4,999",,3.2,2885,06/03/2026,Pune,Debit Card,In Transit
+OD10011,Generic mobiles Model-223,mobiles,Unknown,₹499,60,1.5,482,02-08-2026,Chennai,Credit Card,In Transit
+OD10195,Adidas Beauty & Personal Care Model-608,Beauty & Personal Care,Adidas,₹499,25%,,2750,2026-01-15,Bengaluru,Credit Card,Returned
+OD10076,Noise mobiles Model-485,mobiles,Noise,"₹4,999",20,3.7/5,430,03-05-2026,Delhi,Credit Card,Returned
+OD10440,  Lakme Home and Kitchen Model-682  ,Home and Kitchen,Lakme,999999,50%,1.8,4656,2026-05-27,delhi,Credit Card,
+OD10480,  Xiaomi Mobiles Model-927  ,Mobiles,Xiaomi,4999,15%,2.7,2732,,delhi,,
+OD10141,Adidas ELECTRONICS Model-198,ELECTRONICS,Adidas,"₹1,299",50%,4.3,3326,2026-10-15,,COD,Returned
+OD10003,  Prestige Home & Kitchen Model-926  ,Home & Kitchen,Prestige,Rs. 24999,30%,3.7,-15,2026-10-12,Mumbai,UPI,RTO
+OD10156,Nivea ELECTRONICS Model-673,ELECTRONICS,Nivea,"₹24,999",30,3.8,1616,2026-10-15,Delhi,COD,delivered
+OD10377,Samsung Beauty & Personal Care Model-565,Beauty & Personal Care,Samsung,-799,30%,,11,2026-11-28,,Net Banking,In Transit
+OD10132,Nivea Beauty & Personal Care Model-342,Beauty & Personal Care,Nivea,,50%,1.7,,24/03/2026,Kolkata,,Delivered
+OD10378,Lakme Electronics Model-536,Electronics,Lakme,54999,15,4.6,449,2026-11-17,Delhi,Credit Card,Cancelled
+OD10281,Realme Beauty & Personal Care Model-969,Beauty & Personal Care,Realme,₹499,15%,4.0,3239,08-09-2026,Chennai,,Cancelled
+OD10292,Nivea Home and Kitchen Model-115,Home and Kitchen,Nivea,2499,30,1.6,"8,804",2026-03-20,Mumbai,COD,delivered
+OD10282,  Boat ELECTRONICS Model-974  ,ELECTRONICS,Boat,1299,5%,1.8,,2026-09-16,Kolkata,Credit Card,Delivered
+OD10334,Puma electronics Model-310,electronics,Puma,Rs. 24999,50%,1.7,"2,441",2026-01-15,mumbai ,Cash on Delivery,Delivered
+OD10288,Generic Beauty & Personal Care Model-292,Beauty & Personal Care,,₹799,50%,,1024,23/08/2026,Bengaluru,Credit Card,delivered
+OD10251,Philips Item Model-202,,Philips,999999,25%,3.8,1248,2026-10-19,Chennai,upi,delivered
+OD10465,Nike fashion Model-986,fashion,Nike,299,20,3.5,4438,,Pune,UPI,Delivered
+OD10437,Lakme Home and Kitchen Model-762,Home and Kitchen,Lakme,₹799,40,4.8/5,-15,2026-03-20,Mumbai,Net Banking,In Transit
+OD10125,Adidas Item Model-576,,Adidas,12999,20,4.8,1809,08/03/2026,Pune,Net Banking,Cancelled
+OD10246,Boat Electronics Model-913,Electronics,Boat,499,,3.1,2591,01/07/2026,Jaipur ,UPI,RTO
+OD10056,Generic electronics Model-202,electronics,Unknown,"₹24,999",10%,2.0,2171,11/10/2026,mumbai ,Credit Card,
+OD10375,Xiaomi Home & Kitchen Model-693,Home & Kitchen,Xiaomi,999999,0%,5.0,4130,02/07/2026,Pune,Credit Card,Cancelled
+OD10339,Nivea Item Model-907,,Nivea,Rs. 4999,0%,3.2,"5,886",12/10/2026,Jaipur,Credit Card,Cancelled
+OD10031,Prestige Fashion Model-550,Fashion,Prestige,"₹2,499",25%,2.0,1251,2026-04-23,Kolkata,Net Banking,In Transit
+OD10074,Noise mobiles Model-258,mobiles,Noise,1299,25,4.2,3515,,delhi,UPI,In Transit
+OD10333,Apple Home & Kitchen Model-896,Home & Kitchen,Apple,Rs. 499,0,,2786,12-16-2026,Hyderabad,Net Banking,delivered
+OD10069,Puma Electronics Model-115,Electronics,Puma,1299,0%,4.1,520,08-16-2026,Jaipur,Credit Card,Cancelled
+OD10010,Puma mobiles Model-231,mobiles,Puma,"₹54,999",110%,2.2,1647,2026-05-23,mumbai ,Net Banking,Cancelled
+OD10080,Nike Home & Kitchen Model-547,Home & Kitchen,Nike,Rs. 1299,30,2.6,2728,2026-03-25,mumbai ,Credit Card,In Transit
+OD10102,Noise Mobiles Model-225,Mobiles,Noise,Rs. 499,,4.9/5,,22/06/2026,Jaipur,Cash on Delivery,Returned
+OD10105,Xiaomi ELECTRONICS Model-614,ELECTRONICS,Xiaomi,299,50%,2.6,2834,05-17-2026,Hyderabad,COD,RTO
+OD10278,Boat Electronics Model-531,Electronics,Boat,Rs. 54999,25,3.5,3263,2026-12-04,Bengaluru,Cash on Delivery,Cancelled
+OD10133,Realme Home & Kitchen Model-904,Home & Kitchen,Realme,Rs. 12999,20%,3.4/5,"5,978",03-23-2026,Delhi,upi,Cancelled
+OD10439,Philips Item Model-763,,Philips,,50,2.5,3912,,Hyderabad,COD,In Transit
+OD10326,Nivea fashion Model-477,fashion,Nivea,499,50%,1.9,"6,639",2026-09-14,Bengaluru,UPI,Delivered
+OD10073,Sony electronics Model-931,electronics,Sony,299,50,2.9,"7,988",,Chennai,Credit Card,In Transit
+OD10229,Boat Mobiles Model-176,Mobiles,Boat,"₹4,999",20%,3.8,1925,2026-08-03,delhi,,Delivered
+OD10358,Nike ELECTRONICS Model-383,ELECTRONICS,Nike,Rs. 12999,0%,2.5/5,1643,2026-07-20,Pune,Credit Card,delivered
+OD10078,Samsung Electronics Model-309,Electronics,Samsung,1299,20%,3.2,1058,13/09/2026,Jaipur,Net Banking,Delivered
+OD10142,Nike Item Model-769,,Nike,₹299,30%,3.7,677,16/07/2026,Chennai ,Credit Card,In Transit
+OD10091,Nike Home and Kitchen Model-327,Home and Kitchen,Nike,,30%,2.3,,2026-04-12,Mumbai,Net Banking,
+OD10433,Generic mobiles Model-568,mobiles,,₹799,5%,4.4,2234,19/11/2026,delhi,UPI,In Transit
+OD10085,Xiaomi Home and Kitchen Model-893,Home and Kitchen,Xiaomi,299,25%,3.9,4937,2026-03-28,delhi,Debit Card,Returned
+OD10219,Lakme Home & Kitchen Model-232,Home & Kitchen,Lakme,54999,10%,4.8,4262,2026-09-20,mumbai ,Debit Card,Returned
+OD10211,Lakme fashion Model-829,fashion,Lakme,Rs. 2499,110%,2.3,4265,2026-10-27,Mumbai,UPI,In Transit
+OD10125,Adidas Item Model-576,,Adidas,12999,20,4.8,1809,08/03/2026,Pune,Net Banking,Cancelled
+OD10181,Xiaomi Electronics Model-124,Electronics,Xiaomi,4999,,3.8,"5,206",Invalid_Date,Delhi,Debit Card,RTO
+OD10463,Samsung Mobiles Model-225,Mobiles,Samsung,-499,30%,3.1,3090,12-16-2026,Bangalore,Debit Card,In Transit
+OD10350,Apple ELECTRONICS Model-811,ELECTRONICS,Apple,2499,60%,3.5,2390,26/12/2026,Hyderabad,,Delivered
+OD10337,Adidas Electronics Model-492,Electronics,Adidas,Rs. 12999,110%,3.9,2913,06-10-2026,,Credit Card,
+OD10235,Prestige Fashion Model-507,Fashion,Prestige,Rs. 2499,10%,4.6,4487,28/06/2026,Jaipur,COD,delivered
+OD10319,Apple Mobiles Model-998,Mobiles,Apple,Rs. 54999,0,3.7,2385,07-15-2026,Hyderabad,,delivered
+OD10381,Sony Beauty & Personal Care Model-919,Beauty & Personal Care,Sony,₹499,40%,2.1,,2026-02-03,Mumbai,Debit Card,Cancelled
+OD10071,Nike ELECTRONICS Model-229,ELECTRONICS,Nike,54999,,3.1,812,2026-12-26,mumbai ,COD,Cancelled
+OD10399,Samsung Home & Kitchen Model-192,Home & Kitchen,Samsung,,25%,6.8,"4,617",2026-02-19,delhi,UPI,In Transit
+OD10149,Sony electronics Model-357,electronics,Sony,24999,15%,1.5,3112,2026-06-26,Kolkata,Debit Card,Returned
+OD10085,Xiaomi Home and Kitchen Model-893,Home and Kitchen,Xiaomi,299,25%,3.9,4937,2026-03-28,delhi,Debit Card,Returned
+OD10064,Adidas mobiles Model-565,mobiles,Adidas,2499,25%,1.6,-15,06-18-2026,Bengaluru,Credit Card,RTO
+OD10362,  Boat Fashion Model-667  ,Fashion,Boat,12999,20,,2943,02-16-2026,Pune,COD,delivered
+OD10090,Puma Fashion Model-993,Fashion,Puma,-24999,,3.5/5,687,2026-03-25,Jaipur,Debit Card,
+OD10246,Boat Electronics Model-913,Electronics,Boat,499,,3.1,2591,01/07/2026,Jaipur,UPI,RTO
+OD10178,Samsung mobiles Model-145,mobiles,Samsung,₹299,40%,,289,18/12/2026,Kolkata,COD,Returned
+OD10034,Xiaomi Item Model-238,,Xiaomi,₹799,30%,2.7,"5,870",2026-07-27,Mumbai,,Delivered
+OD10077,Xiaomi Mobiles Model-597,Mobiles,Xiaomi,"₹12,999",50%,2.5,3986,2026-11-17,Bengaluru,upi,In Transit
+OD10083,Lakme Home & Kitchen Model-178,Home & Kitchen,Lakme,499,50%,4.8,336,15/10/2026,Chennai,,In Transit
+OD10001,Adidas Item Model-125,,Adidas,"₹1,299",5,,3456,2026-01-02,Bengaluru,UPI,In Transit
+OD10012,Prestige Fashion Model-785,Fashion,Prestige,"₹54,999",60,3.2,772,2026-11-04,Kolkata,upi,Cancelled
+OD10248,Samsung Item Model-585,,Samsung,"₹1,299",30,6.8,1180,11-10-2026,,Net Banking,Delivered
+OD10023,  Realme electronics Model-993  ,electronics,Realme,"₹24,999",40%,6.8,"4,124",2026-04-22,Hyderabad,Credit Card,
+OD10254,Noise Beauty & Personal Care Model-137,Beauty & Personal Care,Noise,-54999,50%,3.1/5,4830,2026-05-24,Jaipur,Credit Card,Cancelled
+OD10427,Generic Item Model-221,,,"₹1,299",20%,2.0,"4,943",10/12/2026,Kolkata,Debit Card,Cancelled
+OD10226,Realme Home and Kitchen Model-567,Home and Kitchen,Realme,12999,40,4.3,480,2026-03-28,delhi,,
+OD10317,Generic Home and Kitchen Model-585,Home and Kitchen,,"₹1,299",30,2.4,1661,2026-04-25,Pune,,RTO
+OD10159,Realme ELECTRONICS Model-533,ELECTRONICS,Realme,54999,10,2.0,3694,01-20-2026,Delhi,,delivered
+OD10453,Sony Home and Kitchen Model-744,Home and Kitchen,Sony,799,50%,4.3,3353,09-15-2026,Chennai,UPI,Cancelled
+OD10019,Lakme mobiles Model-779,mobiles,Lakme,₹799,5,2.5,2808,07/11/2026,Hyderabad,,Returned
+OD10183,Prestige fashion Model-971,fashion,Prestige,12999,25%,1.8,4789,2026-03-04,Pune,,Returned
+OD10336,Sony mobiles Model-662,mobiles,Sony,,20,2.6,-15,2026-08-18,Delhi,,RTO
+OD10016,Generic Electronics Model-614,Electronics,,"₹54,999",50%,3.6,1926,,delhi,UPI,In Transit
+OD10387,  Adidas Item Model-415  ,,Adidas,Rs. 1299,5%,2.2,2276,2026-01-07,Pune,Credit Card,In Transit
+OD10040,Boat Home & Kitchen Model-599,Home & Kitchen,Boat,"₹2,499",60,1.5,,03/04/2026,Pune,COD,RTO
+OD10486,Generic Mobiles Model-714,Mobiles,Unknown,4999,30%,4.6,-15,04-16-2026,mumbai ,COD,RTO
+OD10047,Philips Item Model-370,,Philips,Rs. 1299,50%,2.4,488,06/05/2026,delhi,Cash on Delivery,Cancelled
+OD10094,Samsung Home and Kitchen Model-729,Home and Kitchen,Samsung,"₹12,999",5,4.8,4158,2026-01-18,Pune,UPI,RTO
+OD10168,Prestige Home & Kitchen Model-184,Home & Kitchen,Prestige,₹799,20,3.3/5,779,01/04/2026,Bangalore,COD,In Transit
+OD10210,Realme Electronics Model-150,Electronics,Realme,-1299,15,2.9,72,16/03/2026,delhi,UPI,delivered
+OD10371,Boat Electronics Model-261,Electronics,Boat,Rs. 24999,110%,3.8/5,1628,11-24-2026,Bengaluru,Credit Card,Returned
+OD10378,Lakme Electronics Model-536,Electronics,Lakme,54999,15,4.6,449,2026-11-17,Delhi,Credit Card,Cancelled
+OD10290,Prestige Fashion Model-936,Fashion,Prestige,₹299,15%,,274,07/08/2026,Mumbai,COD,Cancelled
+OD10469,Realme mobiles Model-217,mobiles,Realme,Rs. 4999,30%,3.7,-15,01/05/2026,delhi,Credit Card,delivered
+OD10413,Prestige Home & Kitchen Model-168,Home & Kitchen,Prestige,Rs. 54999,15%,4.4,2456,14/11/2026,Bengaluru,upi,Cancelled
+OD10303,Generic Electronics Model-464,Electronics,Unknown,Rs. 2499,60%,2.6,4661,2026-12-07,Chennai,,delivered
+OD10432,Puma Mobiles Model-669,Mobiles,Puma,"₹24,999",10%,3.1,3826,,Delhi,,Returned
+OD10154,Realme Home & Kitchen Model-574,Home & Kitchen,Realme,"₹54,999",0%,4.7,1160,2026-05-12,Bengaluru,,Returned
+OD10221,Apple fashion Model-708,fashion,Apple,499,0%,3.1,2070,2026-12-16,,UPI,Returned
+OD10070,  Philips mobiles Model-729  ,mobiles,Philips,"₹54,999",0%,2.9,4016,2026-08-23,Mumbai,Net Banking,In Transit
+OD10363,Noise Electronics Model-125,Electronics,Noise,Rs. 1299,5,3.2,,Invalid_Date,Chennai,UPI,Returned
+OD10484,Generic Beauty & Personal Care Model-290,Beauty & Personal Care,Unknown,₹299,20,3.8,4781,2026-03-18,Hyderabad,Net Banking,Returned
+OD10174,Lakme Home and Kitchen Model-743,Home and Kitchen,Lakme,Rs. 12999,30%,3.7,2538,,Bangalore,Net Banking,Cancelled
+OD10353,Sony Beauty & Personal Care Model-155,Beauty & Personal Care,Sony,₹499,40%,4.1,"9,339",13/11/2026,Pune,Cash on Delivery,delivered
+OD10232,Sony Home & Kitchen Model-949,Home & Kitchen,Sony,Rs. 2499,25,2.1,3352,04/05/2026,Bengaluru,Credit Card,
+OD10212,Sony Item Model-674,,Sony,"₹2,499",5%,2.5,2268,09/11/2026,mumbai ,Cash on Delivery,delivered
+OD10193,Sony electronics Model-174,electronics,Sony,12999,25%,2.1,,,Bangalore,Net Banking,delivered
+OD10447,Samsung Home and Kitchen Model-265,Home and Kitchen,Samsung,Rs. 1299,40%,4.7,4932,28/12/2026,Bangalore,Cash on Delivery,RTO
+OD10325,Apple electronics Model-211,electronics,Apple,₹799,20,3.6,"3,566",2026-10-24,Delhi,Credit Card,
+OD10223,  Lakme Home and Kitchen Model-264  ,Home and Kitchen,Lakme,999999,40%,3.9,-15,27/10/2026,Bangalore,Credit Card,
+OD10155,Adidas Mobiles Model-548,Mobiles,Adidas,"₹24,999",20%,2.1/5,895,,Jaipur,Debit Card,In Transit
+OD10423,Nivea Home and Kitchen Model-834,Home and Kitchen,Nivea,499,20,3.6,"6,564",01-23-2026,mumbai ,Debit Card,RTO
+OD10177,Prestige electronics Model-829,electronics,Prestige,Rs. 499,50%,3.5,2089,02-25-2026,mumbai ,Credit Card,delivered
+OD10361,Generic Home and Kitchen Model-224,Home and Kitchen,,"₹4,999",20%,4.9,4379,2026-06-28,Pune,Cash on Delivery,RTO
+OD10416,Prestige ELECTRONICS Model-803,ELECTRONICS,Prestige,"₹12,999",10%,4.4,4586,14/07/2026,Delhi,COD,delivered
+OD10205,Adidas Beauty & Personal Care Model-904,Beauty & Personal Care,Adidas,-54999,30%,3.5,1410,2026-07-09,delhi,upi,Delivered
+OD10341,Nivea Home and Kitchen Model-657,Home and Kitchen,Nivea,799,5,4.5/5,4883,15/06/2026,Pune,Debit Card,Returned
+OD10279,Adidas Item Model-560,,Adidas,Rs. 2499,50,3.0/5,2876,Invalid_Date,delhi,Debit Card,
+OD10456,Realme Home & Kitchen Model-894,Home & Kitchen,Realme,"₹2,499",50%,4.2/5,4430,2026-04-10,Jaipur,Cash on Delivery,In Transit
+OD10365,Puma Item Model-114,,Puma,999999,5%,3.6,"2,216",10-16-2026,Bengaluru,Credit Card,
+OD10087,Lakme Home & Kitchen Model-284,Home & Kitchen,Lakme,,40%,,2423,28/02/2026,Jaipur,UPI,RTO
+OD10031,Prestige Fashion Model-550,Fashion,Prestige,"₹2,499",25%,2.0,1251,2026-04-23,Kolkata,Net Banking,In Transit
+OD10196,  Adidas fashion Model-837  ,fashion,Adidas,Rs. 12999,,,3102,2026-09-12,Pune,COD,delivered
+OD10407,Xiaomi Electronics Model-221,Electronics,Xiaomi,-4999,40%,3.4,"5,823",2026-08-06,Hyderabad,upi,Cancelled
+OD10020,Nike Electronics Model-749,Electronics,Nike,"₹2,499",25,2.4,4519,23/07/2026,Mumbai,Credit Card,RTO
+OD10349,Nike Mobiles Model-800,Mobiles,Nike,2499,25,3.1,-15,2026-12-19,Chennai,Cash on Delivery,Returned
+OD10057,Realme Home & Kitchen Model-424,Home & Kitchen,Realme,-24999,0,3.9,1863,2026-02-24,Mumbai,Credit Card,Cancelled
+OD10372,Adidas Fashion Model-342,Fashion,Adidas,Rs. 1299,15%,1.7,1770,2026-08-20,Chennai,Debit Card,Cancelled
+OD10348,Generic Electronics Model-821,Electronics,,,5%,5.0/5,,25/05/2026,Mumbai,Credit Card,delivered
+OD10479,Realme Electronics Model-299,Electronics,Realme,,,1.8,1347,2026-05-11,mumbai ,Credit Card,Delivered
+OD10249,  Puma mobiles Model-226  ,mobiles,Puma,Rs. 12999,5%,4.7/5,3380,2026-09-21,Bangalore,COD,In Transit
+OD10026,Adidas Home & Kitchen Model-837,Home & Kitchen,Adidas,"₹54,999",30%,3.4,3105,12-22-2026,delhi,Cash on Delivery,Cancelled
+OD10452,Puma electronics Model-762,electronics,Puma,₹799,15%,4.2,3880,11/05/2026,Mumbai,Cash on Delivery,Returned
+OD10043,Lakme Fashion Model-332,Fashion,Lakme,"₹2,499",50%,1.7,1034,2026-08-21,Delhi,Cash on Delivery,Cancelled
+OD10474,Generic mobiles Model-880,mobiles,,499,5,,"8,788",Invalid_Date,delhi,Net Banking,Cancelled
+OD10262,Apple Mobiles Model-998,Mobiles,Apple,54999,5%,3.6,"7,634",06-14-2026,,upi,delivered
+OD10173,Sony Electronics Model-424,Electronics,Sony,Rs. 12999,10,,"1,701",2026-01-03,Delhi,UPI,
+OD10291,Lakme Home and Kitchen Model-430,Home and Kitchen,Lakme,299,50,3.7,426,2026-11-28,Mumbai,COD,RTO
+OD10127,Puma mobiles Model-268,mobiles,Puma,Rs. 54999,15,4.6,455,15/03/2026,Pune,UPI,In Transit
+OD10343,Lakme mobiles Model-499,mobiles,Lakme,"₹24,999",25%,4.0/5,-15,Invalid_Date,Mumbai,UPI,In Transit
+OD10032,Xiaomi Mobiles Model-163,Mobiles,Xiaomi,Rs. 12999,,4.6,3907,2026-06-01,Kolkata,upi,In Transit
+OD10114,Generic mobiles Model-825,mobiles,,24999,25%,3.0,218,2026-08-20,mumbai ,COD,RTO
+OD10230,Generic Mobiles Model-423,Mobiles,Unknown,24999,0%,3.4,744,,Jaipur,COD,RTO
+OD10228,Adidas Home & Kitchen Model-543,Home & Kitchen,Adidas,Rs. 1299,30%,6.8,-15,2026-01-20,Bangalore,,
+OD10430,Realme Beauty & Personal Care Model-409,Beauty & Personal Care,Realme,"₹4,999",50%,2.1,2778,2026-03-15,,upi,delivered
+OD10058,  Lakme ELECTRONICS Model-129  ,ELECTRONICS,Lakme,₹299,25%,2.9,1475,2026-03-06,Kolkata,COD,Cancelled
+OD10382,Noise ELECTRONICS Model-633,ELECTRONICS,Noise,₹299,,3.0,175,2026-04-10,Bengaluru,Net Banking,Cancelled
+OD10025,Adidas Beauty & Personal Care Model-494,Beauty & Personal Care,Adidas,"₹1,299",30%,,1614,2026-07-12,mumbai ,Net Banking,In Transit
+OD10018,Adidas Beauty & Personal Care Model-175,Beauty & Personal Care,Adidas,"₹54,999",110%,,1292,15/09/2026,delhi,UPI,RTO
+OD10266,Generic Fashion Model-901,Fashion,Unknown,₹799,50%,3.4,426,Invalid_Date,Mumbai,Debit Card,Cancelled
+OD10067,Sony Item Model-162,,Sony,,40%,3.7,,2026-06-02,Bangalore,COD,Delivered
+OD10315,Adidas electronics Model-288,electronics,Adidas,799,110%,2.9,2242,2026-04-05,Bangalore,UPI,
+OD10468,Apple Electronics Model-405,Electronics,Apple,"₹4,999",25%,,-15,2026-04-02,delhi,COD,Cancelled
+OD10095,Sony Home and Kitchen Model-359,Home and Kitchen,Sony,4999,25%,1.9,2723,2026-01-05,Chennai,Debit Card,
+OD10457,  Boat Home & Kitchen Model-123  ,Home & Kitchen,Boat,54999,15,3.0,491,2026-06-27,Jaipur,Net Banking,Delivered
+OD10355,Prestige fashion Model-921,fashion,Prestige,Rs. 12999,15,2.2,1473,2026-09-11,Delhi,Credit Card,Delivered
+OD10024,Sony fashion Model-756,fashion,Sony,"₹54,999",0%,,2174,02/02/2026,Chennai,Net Banking,Cancelled
+OD10250,Noise fashion Model-217,fashion,Noise,-299,50%,2.5,804,07/12/2026,Chennai,Net Banking,delivered
+OD10273,Noise Item Model-610,,Noise,1299,20%,2.4,1277,2026-02-25,Mumbai,,In Transit
+OD10074,Noise mobiles Model-258,mobiles,Noise,1299,25,4.2,3515,,delhi,UPI,In Transit
+OD10006,Generic Item Model-505,,,"₹24,999",10%,2.4,4780,2026-06-13,Bangalore,,Delivered
+OD10117,Prestige Item Model-724,,Prestige,"₹1,299",20%,,2367,23/04/2026,Pune,Net Banking,Cancelled
+OD10046,Noise Fashion Model-370,Fashion,Noise,₹799,50%,3.1,2385,2026-04-02,Hyderabad,,Delivered
+OD10500,Realme Fashion Model-165,Fashion,Realme,Rs. 1299,25,4.6,854,2026-09-22,,,Delivered
+OD10395,Lakme mobiles Model-481,mobiles,Lakme,"₹12,999",10%,2.3,4576,12-20-2026,Jaipur,Credit Card,Cancelled
+OD10017,Xiaomi electronics Model-773,electronics,Xiaomi,"₹54,999",20%,2.7/5,2457,,Delhi,,In Transit
+OD10490,Adidas electronics Model-247,electronics,Adidas,799,15,2.6,2003,02/10/2026,Jaipur,Cash on Delivery,
+OD10376,Philips Mobiles Model-185,Mobiles,Philips,299,,2.5,743,01/08/2026,Bangalore,,
+OD10004,Lakme Fashion Model-181,Fashion,Lakme,Rs. 499,40,2.8,2187,23/11/2026,delhi,Debit Card,In Transit
+OD10489,Adidas fashion Model-121,fashion,Adidas,Rs. 799,5%,3.1,3050,,delhi,upi,RTO
+OD10449,Generic Home and Kitchen Model-410,Home and Kitchen,,"₹54,999",0%,3.9,4124,2026-02-02,Mumbai,COD,Delivered
+OD10061,Lakme Mobiles Model-894,Mobiles,Lakme,"₹4,999",15,4.0,1120,02-21-2026,mumbai ,UPI,Returned
+OD10111,Samsung mobiles Model-967,mobiles,Samsung,-799,25,2.9,1594,2026-09-12,Kolkata,,
+OD10335,Lakme Beauty & Personal Care Model-754,Beauty & Personal Care,Lakme,"₹4,999",20%,3.0,1223,2026-05-06,delhi,Credit Card,delivered
+OD10275,Xiaomi mobiles Model-589,mobiles,Xiaomi,Rs. 299,110%,3.4/5,4245,15/06/2026,Delhi,COD,Cancelled
+OD10030,Nivea Mobiles Model-873,Mobiles,Nivea,Rs. 54999,50%,4.5,2025,2026-11-27,Jaipur,,RTO
+OD10366,Xiaomi Fashion Model-445,Fashion,Xiaomi,"₹12,999",60,4.9,373,2026-03-19,Mumbai,Cash on Delivery,delivered
+OD10186,Philips Electronics Model-233,Electronics,Philips,Rs. 12999,5,4.3,528,2026-11-07,Bangalore,Credit Card,
+OD10027,Samsung mobiles Model-411,mobiles,Samsung,12999,60,3.0,3876,2026-12-26,Mumbai,Cash on Delivery,In Transit
+OD10008,Nivea Item Model-214,,Nivea,Rs. 799,,3.5/5,2444,27/11/2026,Bengaluru,Debit Card,Returned
+OD10182,Nike fashion Model-144,fashion,Nike,Rs. 54999,25%,3.7/5,3230,03/10/2026,Kolkata,Debit Card,delivered
+OD10478,Apple Home and Kitchen Model-974,Home and Kitchen,Apple,12999,30%,3.1,356,2026-04-24,Kolkata,,Returned
+OD10109,Generic Fashion Model-225,Fashion,Unknown,"₹1,299",0%,3.7,1308,,Bengaluru,Debit Card,Cancelled
+OD10038,Nivea mobiles Model-112,mobiles,Nivea,"₹24,999",25,6.8,3567,06/12/2026,mumbai ,Cash on Delivery,In Transit
+OD10158,Generic Home & Kitchen Model-732,Home & Kitchen,Unknown,999999,60%,1.9,1499,2026-12-12,Kolkata,upi,In Transit
+OD10494,  Philips Home & Kitchen Model-697  ,Home & Kitchen,Philips,54999,30%,2.8,2236,2026-01-13,Bengaluru,Cash on Delivery,RTO
+OD10119,Noise Mobiles Model-306,Mobiles,Noise,,20%,3.6,4350,2026-11-08,Mumbai,upi,Returned
+OD10115,Generic Electronics Model-274,Electronics,,"₹12,999",15%,,155,2026-06-15,Kolkata,COD,Cancelled
+OD10272,Samsung mobiles Model-817,mobiles,Samsung,"₹1,299",30,6.8,1462,2026-06-16,delhi,Cash on Delivery,delivered
+OD10176,Sony Mobiles Model-635,Mobiles,Sony,"₹2,499",10,,967,2026-01-25,Kolkata,Cash on Delivery,In Transit
+OD10209,Generic Home & Kitchen Model-617,Home & Kitchen,Unknown,499,15%,2.1,"9,458",03-12-2026,Hyderabad,Credit Card,Returned
+OD10204,Realme Home and Kitchen Model-665,Home and Kitchen,Realme,Rs. 2499,0,3.3,3395,05/03/2026,delhi,Credit Card,Delivered
+OD10145,Nivea electronics Model-719,electronics,Nivea,,25%,5.0,2914,2026-07-18,mumbai ,upi,Delivered
+OD10195,Adidas Beauty & Personal Care Model-608,Beauty & Personal Care,Adidas,₹499,25%,,2750,2026-01-15,Bengaluru,Credit Card,Returned
+OD10389,Xiaomi Mobiles Model-922,Mobiles,Xiaomi,799,30,4.4,1176,07/05/2026,Jaipur,Net Banking,Delivered
+OD10401,Realme Home & Kitchen Model-534,Home & Kitchen,Realme,Rs. 1299,25%,2.0,"5,670",2026-01-24,Pune,Credit Card,Cancelled
+OD10424,Puma Mobiles Model-103,Mobiles,Puma,"₹2,499",5%,4.0,"3,967",2026-11-20,Chennai,,Cancelled
+OD10498,Nivea electronics Model-966,electronics,Nivea,"₹12,999",110%,2.0,"5,855",08-01-2026,Chennai,Net Banking,delivered
+OD10403,Realme electronics Model-548,electronics,Realme,₹499,30%,1.9,-15,2026-02-06,Bengaluru,Net Banking,delivered
+OD10470,Puma mobiles Model-411,mobiles,Puma,"₹24,999",50%,,1377,26/04/2026,Kolkata,,Delivered
+OD10142,Nike Item Model-769,,Nike,₹299,30%,3.7,677,16/07/2026,Chennai,Credit Card,In Transit
+OD10385,Sony fashion Model-288,fashion,Sony,299,25%,4.9,995,,Pune,Net Banking,delivered
+OD10068,Noise mobiles Model-700,mobiles,Noise,"₹1,299",10,2.5,,2026-09-05,Bangalore,Credit Card,RTO
+OD10156,Nivea ELECTRONICS Model-673,ELECTRONICS,Nivea,"₹24,999",30,3.8,1616,2026-10-15,Delhi,COD,delivered
+OD10169,  Generic Item Model-109  ,,Unknown,4999,30,2.3,839,2026-06-04,Hyderabad,Debit Card,Cancelled
+OD10189,Samsung mobiles Model-491,mobiles,Samsung,Rs. 4999,40%,2.6,213,2026-10-11,Hyderabad,UPI,
+OD10462,Lakme Home & Kitchen Model-141,Home & Kitchen,Lakme,Rs. 499,25%,4.3,4830,Invalid_Date,Hyderabad,COD,delivered
+OD10396,Nike Mobiles Model-219,Mobiles,Nike,Rs. 299,20,3.0,,2026-06-17,Hyderabad,UPI,RTO
+OD10238,Apple mobiles Model-467,mobiles,Apple,499,110%,3.7/5,2356,2026-11-23,Kolkata,upi,Cancelled
+OD10194,Boat Item Model-487,,Boat,"₹2,499",,,4648,02/03/2026,delhi,COD,RTO
+OD10082,Nivea Beauty & Personal Care Model-984,Beauty & Personal Care,Nivea,"₹4,999",5%,4.3,2883,2026-02-17,Pune,UPI,Delivered
+OD10110,Generic mobiles Model-610,mobiles,Unknown,"₹24,999",30,,2890,2026-01-02,delhi,,Returned
+OD10461,Puma ELECTRONICS Model-617,ELECTRONICS,Puma,"₹24,999",110%,2.2,1284,Invalid_Date,Kolkata,Credit Card,Delivered
+OD10146,Lakme Beauty & Personal Care Model-917,Beauty & Personal Care,Lakme,₹499,10%,2.5/5,2954,2026-02-04,Hyderabad,,Returned
+OD10093,Philips fashion Model-408,fashion,Philips,Rs. 1299,60%,4.7,134,21/09/2026,,Debit Card,Returned
+OD10153,Sony Fashion Model-270,Fashion,Sony,299,,4.3,807,09/04/2026,Jaipur,COD,Cancelled
+OD10245,Xiaomi Item Model-955,,Xiaomi,54999,30,,1259,01/08/2026,Delhi,Credit Card,Delivered
+OD10415,Apple Item Model-634,,Apple,"₹24,999",10,4.5/5,527,04-21-2026,Hyderabad,Cash on Delivery,RTO
+OD10395,Lakme mobiles Model-481,mobiles,Lakme,"₹12,999",10%,2.3,4576,12-20-2026,Jaipur,Credit Card,Cancelled
+OD10084,Apple ELECTRONICS Model-561,ELECTRONICS,Apple,,5,2.4,3599,17/09/2026,Chennai,Net Banking,Returned
+OD10104,Nike electronics Model-416,electronics,Nike,Rs. 24999,30,4.9,3686,15/11/2026,Bangalore,Debit Card,
+OD10166,Sony Mobiles Model-970,Mobiles,Sony,Rs. 54999,30,2.6,4483,19/03/2026,Pune,Net Banking,RTO
+OD10164,Apple Home and Kitchen Model-383,Home and Kitchen,Apple,799,10%,4.5/5,"7,601",05/10/2026,mumbai ,upi,Cancelled
+OD10200,Adidas Mobiles Model-415,Mobiles,Adidas,Rs. 24999,20%,2.1,-15,2026-03-12,Hyderabad,,Cancelled
+OD10256,Philips Mobiles Model-164,Mobiles,Philips,"₹1,299",15,3.2/5,-15,Invalid_Date,,Cash on Delivery,
+OD10075,Prestige Item Model-129,,Prestige,999999,25%,6.8,3283,03/03/2026,Delhi,Credit Card,RTO
+OD10324,Samsung electronics Model-350,electronics,Samsung,2499,50,2.1,2859,03-02-2026,mumbai ,Cash on Delivery,Returned
+OD10239,Nivea Item Model-665,,Nivea,"₹2,499",40,,3012,25/10/2026,delhi,COD,
+OD10497,Samsung Beauty & Personal Care Model-583,Beauty & Personal Care,Samsung,-799,15%,3.4/5,4527,25/08/2026,Pune,Net Banking,
+OD10120,Adidas Mobiles Model-797,Mobiles,Adidas,,10%,,"8,766",2026-05-07,mumbai ,UPI,
+OD10305,Realme Item Model-155,,Realme,₹299,60%,2.3,3218,15/10/2026,Mumbai,COD,Cancelled
+OD10313,Prestige Electronics Model-330,Electronics,Prestige,12999,5,3.9,"4,527",2026-10-08,Hyderabad,Net Banking,Cancelled
+OD10267,Xiaomi Beauty & Personal Care Model-190,Beauty & Personal Care,Xiaomi,Rs. 1299,60%,4.9,4268,Invalid_Date,Bangalore,,Cancelled
+OD10407,Xiaomi Electronics Model-221,Electronics,Xiaomi,-4999,40%,3.4,"5,823",2026-08-06,Hyderabad,upi,Cancelled
+OD10422,Lakme fashion Model-192,fashion,Lakme,"₹1,299",,4.6,"7,908",05-02-2026,Pune,,RTO
+OD10493,Noise Fashion Model-562,Fashion,Noise,"₹12,999",110%,4.8,4510,03-03-2026,Hyderabad,,In Transit
+OD10306,Realme fashion Model-251,fashion,Realme,Rs. 499,0,2.9,1068,25/03/2026,Bengaluru,,Cancelled
+OD10393,Boat fashion Model-695,fashion,Boat,Rs. 4999,10%,2.8,2916,2026-05-02,mumbai ,Credit Card,In Transit
+OD10438,Generic Fashion Model-556,Fashion,,"₹24,999",60%,4.4/5,3556,2026-07-21,Jaipur,Net Banking,Cancelled
+OD10404,Realme Beauty & Personal Care Model-225,Beauty & Personal Care,Realme,12999,20,3.8/5,"7,464",16/11/2026,Kolkata,,In Transit
+OD10285,Sony fashion Model-522,fashion,Sony,"₹2,499",50,6.8,3843,18/01/2026,Pune,,Returned
+OD10287,Xiaomi electronics Model-740,electronics,Xiaomi,"₹2,499",50,4.5,2372,04/11/2026,Pune,Cash on Delivery,RTO
+OD10037,Nike Fashion Model-706,Fashion,Nike,"₹1,299",110%,1.9,,2026-01-26,Kolkata,Net Banking,Delivered
+OD10197,Nike Mobiles Model-918,Mobiles,Nike,"₹2,499",,2.1,614,2026-02-18,delhi,,RTO
+OD10140,Generic Item Model-775,,,Rs. 299,30%,2.5,,09-01-2026,mumbai ,upi,
+OD10384,Puma Electronics Model-461,Electronics,Puma,799,10,4.9,"3,265",2026-02-08,Chennai,Debit Card,Cancelled
+OD10263,Realme Mobiles Model-458,Mobiles,Realme,Rs. 499,20%,4.5,4454,2026-05-14,,UPI,In Transit
+OD10298,Nike Mobiles Model-579,Mobiles,Nike,Rs. 299,30,2.2/5,4333,2026-12-02,Hyderabad,Credit Card,delivered
+OD10299,Adidas mobiles Model-203,mobiles,Adidas,Rs. 54999,15,3.7,4572,2026-12-14,mumbai ,Net Banking,RTO
+OD10060,Noise fashion Model-493,fashion,Noise,₹499,60%,3.9,3242,09/01/2026,mumbai ,UPI,In Transit
+OD10112,Prestige mobiles Model-945,mobiles,Prestige,₹499,5%,3.0/5,,2026-03-25,Jaipur,upi,In Transit
+OD10276,Adidas Beauty & Personal Care Model-433,Beauty & Personal Care,Adidas,"₹2,499",20%,3.6,4085,2026-04-14,Chennai,Net Banking,
+OD10269,Sony Home and Kitchen Model-785,Home and Kitchen,Sony,Rs. 1299,,4.0,4775,Invalid_Date,delhi,COD,Cancelled
+OD10412,Noise Home and Kitchen Model-608,Home and Kitchen,Noise,499,50%,2.5,1850,,delhi,Credit Card,In Transit
+OD10151,Boat mobiles Model-798,mobiles,Boat,,,4.3,"2,938",28/07/2026,Bangalore,Cash on Delivery,delivered
+OD10368,Lakme Item Model-526,,Lakme,24999,15%,3.1,1429,2026-12-20,Bangalore ,,In Transit
+OD10039,Generic mobiles Model-576,mobiles,,"₹2,499",15,4.6,3806,19/10/2026,Chennai,UPI,Cancelled
+OD10330,Nivea Home & Kitchen Model-788,Home & Kitchen,Nivea,24999,10%,4.6,2745,Invalid_Date,Jaipur,Cash on Delivery,In Transit
+OD10199,Adidas Fashion Model-150,Fashion,Adidas,54999,10%,1.8,"8,304",2026-01-04,mumbai ,Cash on Delivery,Delivered
+OD10451,Adidas electronics Model-900,electronics,Adidas,499,0,1.9,2962,2026-12-06,Pune,,RTO
+OD10147,Adidas fashion Model-235,fashion,Adidas,Rs. 12999,50,1.8,4890,06-20-2026,Delhi,Cash on Delivery,Cancelled
+OD10375,Xiaomi Home & Kitchen Model-693,Home & Kitchen,Xiaomi,999999,0%,5.0,4130,02/07/2026,Pune,Credit Card,Cancelled
+OD10148,Nike Home and Kitchen Model-842,Home and Kitchen,Nike,1299,10,2.4,1195,2026-03-03,Kolkata,Cash on Delivery,Cancelled
+OD10322,Boat Home and Kitchen Model-487,Home and Kitchen,Boat,299,25,2.0,"3,887",2026-01-23,Hyderabad,,Returned
+OD10300,Xiaomi Mobiles Model-206,Mobiles,Xiaomi,Rs. 799,50%,5.0,2886,Invalid_Date,Chennai,upi,
+OD10124,Boat electronics Model-243,electronics,Boat,"₹1,299",30%,4.9/5,4693,01/05/2026,,COD,Delivered
+OD10454,Samsung ELECTRONICS Model-834,ELECTRONICS,Samsung,₹499,25%,3.3/5,303,2026-11-22,delhi,UPI,RTO
+OD10097,  Generic Home and Kitchen Model-359  ,Home and Kitchen,,"₹1,299",110%,1.9,3276,08-24-2026,Kolkata,Net Banking,delivered
+OD10144,Nike Home and Kitchen Model-406,Home and Kitchen,Nike,1299,30,2.8,642,Invalid_Date,Kolkata,COD,
+OD10240,Lakme Fashion Model-559,Fashion,Lakme,₹499,10,1.6,2164,05/03/2026,Hyderabad,UPI,Returned
+OD10332,Realme Beauty & Personal Care Model-291,Beauty & Personal Care,Realme,2499,25,1.8,"6,562",2026-05-27,Hyderabad,Debit Card,Delivered
+OD10098,Generic Mobiles Model-476,Mobiles,,"₹54,999",5,3.6,"9,400",2026-02-11,mumbai ,Cash on Delivery,Returned
+OD10417,Puma fashion Model-129,fashion,Puma,2499,10,4.0,"1,980",03/06/2026,Mumbai,upi,Returned
+OD10369,Lakme electronics Model-456,electronics,Lakme,"₹54,999",,,4421,17/04/2026,mumbai ,COD,Returned
+OD10123,Prestige Mobiles Model-835,Mobiles,Prestige,4999,60,3.6,3321,27/07/2026,Mumbai,upi,RTO
+OD10184,Adidas Home and Kitchen Model-648,Home and Kitchen,Adidas,Rs. 1299,40%,2.1,4942,04-02-2026,Chennai,Debit Card,Delivered
+OD10203,Boat Mobiles Model-271,Mobiles,Boat,"₹1,299",30%,2.2,"3,954",2026-05-20,,Credit Card,Delivered
+OD10247,Nike Beauty & Personal Care Model-874,Beauty & Personal Care,Nike,299,5%,2.5,4968,05-03-2026,Pune,upi,Cancelled
+OD10321,Boat Electronics Model-564,Electronics,Boat,-1299,5%,4.7,"2,193",2026-12-04,Chennai,Credit Card,In Transit
+OD10312,Samsung Mobiles Model-140,Mobiles,Samsung,"₹54,999",40%,2.7,2476,2026-09-08,Delhi,Cash on Delivery,Cancelled
+OD10370,Noise Electronics Model-215,Electronics,Noise,Rs. 24999,10,3.8,3560,09/06/2026,Pune,UPI,Delivered
+OD10495,Sony electronics Model-184,electronics,Sony,Rs. 54999,5,,584,12/01/2026,Chennai,COD,RTO
+OD10418,Nike Item Model-506,,Nike,₹799,60,,4754,2026-09-25,Mumbai,COD,In Transit
+OD10297,Noise Electronics Model-209,Electronics,Noise,₹499,30,4.0,3001,08/10/2026,Delhi,COD,RTO
+OD10126,Generic mobiles Model-875,mobiles,,1299,110%,3.1,639,2026-02-19,Jaipur,COD,In Transit
+OD10317,Generic Home and Kitchen Model-585,Home and Kitchen,,"₹1,299",30,2.4,1661,2026-04-25,Pune,,RTO
+OD10224,Nike mobiles Model-840,mobiles,Nike,2499,,3.1,1431,01-28-2026,Chennai,Net Banking,Cancelled
+OD10441,Samsung mobiles Model-216,mobiles,Samsung,"₹24,999",10,3.0,2571,19/12/2026,mumbai ,,In Transit
+OD10220,Sony Mobiles Model-868,Mobiles,Sony,"₹12,999",15,4.1,1384,04/06/2026,Delhi,upi,RTO
+OD10130,Samsung Electronics Model-405,Electronics,Samsung,Rs. 54999,30,2.7,924,2026-11-02,Delhi,COD,delivered
+OD10443,Generic Home and Kitchen Model-410,Home and Kitchen,,4999,30,2.0,130,04-23-2026,Bengaluru,,RTO
+OD10302,  Puma Electronics Model-409  ,Electronics,Puma,"₹1,299",25%,6.8,2260,18/09/2026,delhi,Debit Card,Delivered
+OD10406,Nivea Beauty & Personal Care Model-256,Beauty & Personal Care,Nivea,499,50,2.6/5,4016,17/05/2026,Jaipur,UPI,
+OD10398,Apple electronics Model-912,electronics,Apple,Rs. 299,20%,1.5,1014,20/04/2026,Bengaluru,Debit Card,RTO
+OD10429,Prestige Home and Kitchen Model-174,Home and Kitchen,Prestige,₹299,15%,3.6,4900,12-23-2026,Delhi,Cash on Delivery,In Transit
+OD10374,Boat Item Model-691,,Boat,"₹1,299",50%,,3790,09/01/2026,,COD,delivered
+OD10308,Samsung Home & Kitchen Model-888,Home & Kitchen,Samsung,4999,40,4.7,3062,12-05-2026,Mumbai,UPI,delivered
+OD10295,Puma mobiles Model-560,mobiles,Puma,Rs. 2499,40%,2.8,153,06-20-2026,Bengaluru,Net Banking,RTO
+OD10458,Adidas Electronics Model-559,Electronics,Adidas,Rs. 299,15,,4368,2026-10-28,Hyderabad,Cash on Delivery,RTO
+OD10357,Puma Beauty & Personal Care Model-484,Beauty & Personal Care,Puma,-799,10%,4.8,2264,25/07/2026,mumbai ,Net Banking,Returned
+OD10113,Apple Electronics Model-139,Electronics,Apple,4999,50%,3.3,2609,,Hyderabad,Net Banking,In Transit
+OD10180,Nivea fashion Model-188,fashion,Nivea,Rs. 299,20,3.7,4847,16/04/2026,Jaipur,COD,delivered
+OD10323,Boat Item Model-220,,Boat,"₹1,299",20%,3.2,"8,343",07/10/2026,Pune,upi,Cancelled
+OD10356,Adidas Home and Kitchen Model-637,Home and Kitchen,Adidas,Rs. 24999,20%,3.7,4867,,,Credit Card,Delivered
+OD10347,Generic ELECTRONICS Model-621,ELECTRONICS,Unknown,Rs. 24999,15%,3.5,"4,829",2026-05-17,Jaipur,Net Banking,Delivered
+OD10451,Adidas electronics Model-900,electronics,Adidas,499,0,1.9,2962,2026-12-06,Pune,,RTO
+OD10394,Boat Fashion Model-883,Fashion,Boat,Rs. 799,25,2.6,2969,04/09/2026,Bangalore,UPI,delivered
+OD10234,Apple Electronics Model-666,Electronics,Apple,999999,10,4.4,4919,20/06/2026,Kolkata,upi,In Transit
+OD10472,Nike ELECTRONICS Model-407,ELECTRONICS,Nike,499,,,4135,06-26-2026,Chennai,Cash on Delivery,
+OD10477,Puma Beauty & Personal Care Model-863,Beauty & Personal Care,Puma,,110%,2.8/5,"1,809",22/09/2026,mumbai ,,Delivered
+OD10165,Nike Mobiles Model-748,Mobiles,Nike,Rs. 499,20,,3998,2026-10-11,,Credit Card,RTO
+OD10318,Generic Home & Kitchen Model-352,Home & Kitchen,Unknown,299,30,4.8,4392,11-17-2026,Delhi,Credit Card,Cancelled
+OD10137,Noise Home & Kitchen Model-479,Home & Kitchen,Noise,299,15,3.4,3420,2026-03-10,Bengaluru,upi,In Transit
+OD10198,Xiaomi Electronics Model-769,Electronics,Xiaomi,"₹12,999",5%,,4539,24/12/2026,mumbai ,Cash on Delivery,Returned
+OD10259,Boat Fashion Model-762,Fashion,Boat,₹299,10,3.7,4688,2026-01-05,Bangalore,upi,In Transit
+OD10233,Noise Home and Kitchen Model-568,Home and Kitchen,Noise,1299,5,3.7,1009,25/08/2026,delhi,Debit Card,Cancelled
+OD10116,Generic mobiles Model-993,mobiles,,299,50%,3.8,2570,08-06-2026,Chennai,Net Banking,RTO
+OD10121,Philips electronics Model-647,electronics,Philips,999999,10%,6.8,,07-02-2026,Bangalore,Cash on Delivery,Delivered
+OD10419,Nivea electronics Model-437,electronics,Nivea,12999,,1.9,2249,2026-07-15,delhi,UPI,Cancelled
+OD10225,Adidas electronics Model-971,electronics,Adidas,₹299,10,2.8,2197,2026-02-24,Chennai,Debit Card,Delivered
+OD10425,Prestige ELECTRONICS Model-277,ELECTRONICS,Prestige,4999,15%,2.9,4672,,mumbai ,COD,Delivered
+OD10354,Xiaomi mobiles Model-112,mobiles,Xiaomi,Rs. 24999,,1.6,-15,Invalid_Date,mumbai ,Cash on Delivery,Returned
+OD10128,  Lakme Mobiles Model-840  ,Mobiles,Lakme,2499,15,2.7,493,2026-08-03,Kolkata,Debit Card,
+OD10389,Xiaomi Mobiles Model-922,Mobiles,Xiaomi,799,30,4.4,1176,07/05/2026,Jaipur,Net Banking,Delivered
+OD10286,Xiaomi Electronics Model-917,Electronics,Xiaomi,1299,50%,3.5,1337,23/12/2026,Kolkata,COD,Returned
+OD10434,Boat Beauty & Personal Care Model-526,Beauty & Personal Care,Boat,1299,110%,3.9,3229,Invalid_Date,Chennai,Debit Card,Delivered
+OD10108,Nike Mobiles Model-805,Mobiles,Nike,Rs. 24999,40%,2.6,2829,03-13-2026,Jaipur,Credit Card,Returned
+OD10442,Nivea fashion Model-992,fashion,Nivea,"₹1,299",60%,3.0,3235,2026-01-04,Pune,,RTO
+OD10342,Nike Home and Kitchen Model-712,Home and Kitchen,Nike,"₹12,999",0%,4.7/5,-15,01-21-2026,mumbai ,Debit Card,Cancelled
+OD10134,Puma mobiles Model-497,mobiles,Puma,"₹1,299",,6.8,1560,2026-05-02,delhi,UPI,
+OD10383,Nivea Beauty & Personal Care Model-771,Beauty & Personal Care,Nivea,Rs. 4999,50,2.6,2510,2026-05-06,Chennai,Cash on Delivery,
+OD10045,Xiaomi electronics Model-720,electronics,Xiaomi,1299,30%,4.5,,10/10/2026,delhi,Credit Card,
+OD10487,Generic Fashion Model-738,Fashion,Unknown,24999,25,2.9,"1,471",2026-02-01,Jaipur,Credit Card,delivered
+OD10066,Xiaomi ELECTRONICS Model-770,ELECTRONICS,Xiaomi,24999,20%,3.1,,2026-06-28,mumbai ,Net Banking,In Transit
+OD10284,Prestige mobiles Model-661,mobiles,Prestige,"₹54,999",60%,4.6/5,4372,10/06/2026,Bengaluru,Credit Card,Cancelled
+OD10086,Realme fashion Model-232,fashion,Realme,₹499,30,1.9,4312,03/11/2026,Jaipur,Net Banking,Delivered
+OD10243,Sony Item Model-556,,Sony,,25%,2.3/5,2316,09-01-2026,Chennai,,Cancelled
+OD10187,Adidas Home & Kitchen Model-143,Home & Kitchen,Adidas,₹299,60%,3.5/5,3495,2026-06-06,Bangalore,Cash on Delivery,Returned
+OD10405,Puma fashion Model-886,fashion,Puma,₹499,40%,,432,27/02/2026,Delhi,Debit Card,Cancelled
+OD10160,Realme Fashion Model-675,Fashion,Realme,Rs. 24999,40%,6.8,677,01-19-2026,Bengaluru,Cash on Delivery,Delivered
+OD10013,Adidas Electronics Model-162,Electronics,Adidas,4999,5%,3.1,2281,04-15-2026,Mumbai,,
+OD10036,Generic Fashion Model-816,Fashion,Unknown,"₹4,999",,4.3/5,2548,2026-10-04,Hyderabad,upi,Cancelled
+OD10029,Generic Home and Kitchen Model-509,Home and Kitchen,,-299,5,4.3,3805,2026-09-02,Mumbai,,delivered
+OD10171,Adidas ELECTRONICS Model-703,ELECTRONICS,Adidas,,25,3.8,4923,20/12/2026,,UPI,
+OD10143,Philips Electronics Model-316,Electronics,Philips,"₹24,999",5,3.4,1469,2026-06-28,Bengaluru,Debit Card,
+OD10421,Apple Beauty & Personal Care Model-961,Beauty & Personal Care,Apple,299,15%,3.7,999,04-18-2026,Kolkata,UPI,Cancelled
+OD10368,Lakme Item Model-526,,Lakme,24999,15%,3.1,1429,2026-12-20,Bangalore,,In Transit
+OD10222,Adidas Home and Kitchen Model-778,Home and Kitchen,Adidas,Rs. 799,5,2.5,"8,303",04-20-2026,Jaipur,COD,Returned
+OD10096,Generic Item Model-812,,Unknown,799,5,,1651,04-02-2026,Chennai,Cash on Delivery,In Transit
+OD10052,Adidas Mobiles Model-129,Mobiles,Adidas,1299,20,1.8,,,Bangalore,,RTO
+OD10241,Puma Mobiles Model-140,Mobiles,Puma,4999,60,4.3,597,2026-12-26,Bengaluru,Debit Card,In Transit
+OD10397,Philips electronics Model-231,electronics,Philips,799,20%,1.8,915,01-03-2026,Kolkata,UPI,delivered
+OD10352,Generic Fashion Model-285,Fashion,,₹299,,4.4,"7,888",13/04/2026,,Debit Card,delivered
+OD10400,Noise Fashion Model-388,Fashion,Noise,"₹54,999",,,"8,475",2026-10-23,mumbai ,Credit Card,delivered
+OD10179,Xiaomi Fashion Model-837,Fashion,Xiaomi,499,5,,4225,2026-07-02,Pune,Cash on Delivery,
+OD10042,Prestige fashion Model-336,fashion,Prestige,"₹1,299",,2.2,2265,,Hyderabad,Credit Card,
+OD10496,Prestige Home & Kitchen Model-409,Home & Kitchen,Prestige,"₹2,499",,,"9,367",2026-05-01,Chennai,upi,Cancelled
+OD10409,Apple Electronics Model-231,Electronics,Apple,4999,60%,,797,Invalid_Date,Delhi,COD,delivered
+OD10207,Nivea Mobiles Model-375,Mobiles,Nivea,₹499,,3.2,3063,27/01/2026,Bangalore,Credit Card,Returned
+OD10283,Puma fashion Model-186,fashion,Puma,"₹12,999",15,1.9,1397,01/01/2026,Chennai,,Cancelled
+OD10359,Xiaomi mobiles Model-323,mobiles,Xiaomi,999999,20%,3.5,3652,2026-08-01,mumbai ,UPI,Delivered
+OD10255,Samsung Home & Kitchen Model-778,Home & Kitchen,Samsung,799,10%,4.8,1197,24/12/2026,Chennai,UPI,delivered
+OD10435,Generic electronics Model-950,electronics,Unknown,Rs. 24999,20,4.9,3711,,delhi,Debit Card,delivered
+OD10005,Boat Fashion Model-573,Fashion,Boat,"₹54,999",25,2.7/5,2584,2026-05-13,delhi,Net Banking,delivered
+OD10257,Boat fashion Model-485,fashion,Boat,4999,5,4.7,2890,27/06/2026,Pune,UPI,In Transit
+OD10473,Prestige Mobiles Model-351,Mobiles,Prestige,"₹4,999",,4.7,16,2026-08-20,Delhi,Debit Card,Cancelled
+OD10101,Realme Home & Kitchen Model-421,Home & Kitchen,Realme,,0,2.9,2144,25/05/2026,Bengaluru,Cash on Delivery,RTO
+OD10227,Generic Beauty & Personal Care Model-285,Beauty & Personal Care,Unknown,4999,10%,4.6,518,2026-11-09,,COD,RTO
+OD10450,Philips mobiles Model-598,mobiles,Philips,4999,0,4.6,"9,718",22/02/2026,Pune,,
+OD10214,Generic Fashion Model-787,Fashion,,2499,50%,1.9,4579,,mumbai ,Credit Card,delivered
+OD10445,Philips Mobiles Model-306,Mobiles,Philips,"₹12,999",0%,6.8,3405,28/08/2026,delhi,Cash on Delivery,Delivered
+OD10172,Lakme Item Model-310,,Lakme,"₹54,999",30%,4.6,,2026-07-16,Pune,Credit Card,In Transit
+OD10099,Xiaomi Mobiles Model-270,Mobiles,Xiaomi,Rs. 4999,25,3.7,"1,176",2026-11-22,Jaipur,Debit Card,Delivered
+OD10293,Nike Mobiles Model-802,Mobiles,Nike,₹299,10,2.4/5,4574,11-26-2026,Pune,COD,Delivered
+OD10216,Adidas Fashion Model-988,Fashion,Adidas,"₹54,999",110%,5.0,4664,2026-03-15,,Debit Card,
+OD10062,Apple Mobiles Model-693,Mobiles,Apple,₹799,20%,2.2,"6,643",05-17-2026,Hyderabad,,
+OD10048,Generic electronics Model-805,electronics,Unknown,,50,3.6,-15,24/06/2026,Delhi,Credit Card,delivered
+OD10033,Philips mobiles Model-599,mobiles,Philips,Rs. 12999,30%,2.9,3828,05/10/2026,Kolkata,UPI,Delivered
+OD10268,Noise Electronics Model-970,Electronics,Noise,"₹54,999",0,3.9,295,12/04/2026,Bangalore,Credit Card,Returned
+OD10328,Philips ELECTRONICS Model-825,ELECTRONICS,Philips,"₹1,299",0%,4.2/5,3396,2026-01-14,Jaipur,COD,Delivered
+OD10201,Philips fashion Model-957,fashion,Philips,₹299,5%,3.4,,19/04/2026,Kolkata,upi,In Transit
+OD10471,Generic Electronics Model-949,Electronics,Unknown,₹799,40%,3.9,,2026-11-27,Jaipur,Cash on Delivery,Delivered
+OD10028,Nivea Item Model-195,,Nivea,1299,15,1.7,,20/02/2026,mumbai ,COD,RTO
+OD10411,Samsung Mobiles Model-424,Mobiles,Samsung,"₹12,999",5,3.9,4118,2026-11-26,delhi,Cash on Delivery,Returned
+OD10231,Generic Item Model-449,,Unknown,299,40%,3.8/5,2976,2026-08-23,mumbai ,COD,Delivered
+OD10261,Prestige Item Model-271,,Prestige,999999,60,2.8,1657,17/09/2026,Bangalore,Credit Card,delivered
+OD10379,  Generic Home & Kitchen Model-733  ,Home & Kitchen,Unknown,"₹4,999",50,4.2,2743,2026-09-08,Pune,COD,
+OD10289,Generic Electronics Model-322,Electronics,,2499,,4.3,1196,05-02-2026,Mumbai,,delivered
+OD10163,Puma Beauty & Personal Care Model-903,Beauty & Personal Care,Puma,1299,60%,3.4,2397,2026-10-10,Jaipur,Credit Card,delivered
+OD10392,Prestige electronics Model-604,electronics,Prestige,499,25,4.5,3899,2026-02-23,,UPI,
+OD10448,Xiaomi Home and Kitchen Model-953,Home and Kitchen,Xiaomi,4999,10,4.1,1057,2026-04-06,Pune,Credit Card,
+OD10139,  Apple Item Model-636  ,,Apple,,0,4.4,1237,01/04/2026,Chennai,UPI,In Transit
+OD10063,Nivea fashion Model-923,fashion,Nivea,₹499,110%,4.9/5,,2026-09-26,Kolkata,UPI,Returned
+OD10136,Noise Beauty & Personal Care Model-506,Beauty & Personal Care,Noise,"₹54,999",20%,2.8,4200,2026-08-16,,,
+OD10129,Xiaomi ELECTRONICS Model-483,ELECTRONICS,Xiaomi,Rs. 12999,30%,3.8,2848,Invalid_Date,Bangalore,COD,
+OD10105,Xiaomi ELECTRONICS Model-614,ELECTRONICS,Xiaomi,299,50%,2.6,2834,05-17-2026,Hyderabad,COD,RTO
+OD10009,Samsung ELECTRONICS Model-713,ELECTRONICS,Samsung,₹299,110%,6.8,474,Invalid_Date,Pune,Credit Card,
+OD10327,Nike Beauty & Personal Care Model-595,Beauty & Personal Care,Nike,Rs. 2499,25%,3.7,-15,20/10/2026,,,Cancelled
+OD10491,Nivea ELECTRONICS Model-353,ELECTRONICS,Nivea,-2499,,,666,08-26-2026,delhi,Credit Card,delivered
+OD10065,Lakme Mobiles Model-764,Mobiles,Lakme,₹799,0%,1.8,-15,05/07/2026,mumbai ,upi,In Transit
+OD10301,Xiaomi Item Model-945,,Xiaomi,1299,15%,4.1,3706,2026-07-15,Delhi,Cash on Delivery,In Transit
+OD10015,Realme Electronics Model-371,Electronics,Realme,"₹24,999",50,2.2,479,19/12/2026,,Net Banking,Delivered
+OD10157,Nike fashion Model-691,fashion,Nike,"₹54,999",25%,3.8,2567,20/07/2026,delhi,Credit Card,Returned
+OD10041,Generic Mobiles Model-558,Mobiles,,₹499,30,3.5,4349,,Chennai,,Returned
+OD10380,Nivea Fashion Model-461,Fashion,Nivea,54999,20%,3.1,1005,16/12/2026,Jaipur,Cash on Delivery,Cancelled
+OD10485,Samsung Home & Kitchen Model-630,Home & Kitchen,Samsung,₹799,50,1.7,1641,04-21-2026,Chennai,COD,RTO
+OD10426,Noise Mobiles Model-368,Mobiles,Noise,₹799,60%,1.8,4646,04/01/2026,Kolkata,,
+OD10217,Generic electronics Model-440,electronics,,₹799,0%,4.2,1297,2026-02-16,Kolkata,upi,Cancelled
+OD10410,Lakme Fashion Model-706,Fashion,Lakme,-499,5%,2.6,3460,09-19-2026,Hyderabad,UPI,RTO
+OD10280,Sony fashion Model-432,fashion,Sony,24999,110%,2.5,1186,28/03/2026,Chennai,upi,RTO
+OD10372,Adidas Fashion Model-342,Fashion,Adidas,Rs. 1299,15%,1.7,1770,2026-08-20,Chennai,Debit Card,Cancelled
+OD10455,Lakme Item Model-529,,Lakme,-54999,,2.5,1203,2026-07-23,Bengaluru,,RTO
+OD10338,Puma Mobiles Model-195,Mobiles,Puma,"₹24,999",20,3.4/5,1833,2026-10-05,Chennai,upi,delivered
+OD10237,Lakme mobiles Model-998,mobiles,Lakme,Rs. 299,0%,1.7,1318,2026-11-10,Delhi,Cash on Delivery,delivered
+OD10208,Realme mobiles Model-238,mobiles,Realme,-54999,0%,,472,08/01/2026,Chennai,COD,Returned
+OD10213,Philips ELECTRONICS Model-158,ELECTRONICS,Philips,12999,10,5.0,3428,13/07/2026,delhi,COD,Returned
+OD10296,Realme electronics Model-294,electronics,Realme,24999,10,3.7,4286,2026-02-22,Bangalore,Debit Card,
+OD10482,Apple electronics Model-672,electronics,Apple,Rs. 12999,60,3.6,86,15/07/2026,Kolkata,Credit Card,Returned
+OD10252,Nivea Electronics Model-352,Electronics,Nivea,"₹12,999",25%,4.6/5,2938,25/05/2026,Mumbai,Debit Card,RTO
+OD10496,Prestige Home & Kitchen Model-409,Home & Kitchen,Prestige,"₹2,499",,,"9,367",2026-05-01,Chennai,upi,Cancelled
+OD10483,Samsung Item Model-564,,Samsung,"₹1,299",0,4.3,4695,05/11/2026,Chennai,upi,Cancelled
+OD10304,Adidas Mobiles Model-709,Mobiles,Adidas,299,60%,4.8/5,3557,02-14-2026,Bengaluru,UPI,RTO
+OD10351,Nike ELECTRONICS Model-971,ELECTRONICS,Nike,"₹2,499",20%,4.1,4847,24/03/2026,Chennai,Debit Card,Returned
+OD10270,Samsung Home and Kitchen Model-367,Home and Kitchen,Samsung,"₹54,999",5,1.9,2111,2026-10-18,Pune,upi,In Transit
+OD10202,Generic Item Model-686,,,"₹24,999",,3.5/5,-15,26/10/2026,delhi,Debit Card,Delivered
+OD10162,Philips electronics Model-404,electronics,Philips,Rs. 299,110%,4.5,1941,07/12/2026,Chennai,upi,delivered
+OD10044,Generic Mobiles Model-448,Mobiles,Unknown,₹299,40%,3.2,439,03-05-2026,Hyderabad,Credit Card,delivered
+OD10218,  Generic Home and Kitchen Model-492  ,Home and Kitchen,,"₹54,999",,,"9,295",2026-11-01,,COD,delivered
+OD10402,Generic fashion Model-714,fashion,Unknown,"₹24,999",30%,6.8,570,Invalid_Date,Delhi,,RTO
+OD10191,Boat ELECTRONICS Model-342,ELECTRONICS,Boat,999999,0,3.5,1542,27/08/2026,Bangalore,,Delivered
+OD10310,Samsung ELECTRONICS Model-485,ELECTRONICS,Samsung,"₹54,999",10%,3.9,3808,2026-01-21,mumbai ,Cash on Delivery,RTO
+OD10260,Samsung Beauty & Personal Care Model-999,Beauty & Personal Care,Samsung,,15%,,"3,324",27/07/2026,delhi,Debit Card,In Transit
+OD10106,Prestige mobiles Model-228,mobiles,Prestige,"₹54,999",10,2.1,4957,2026-10-11,Delhi,Credit Card,Delivered
+OD10054,  Prestige mobiles Model-940  ,mobiles,Prestige,2499,,2.0,2827,09-11-2026,Kolkata,,Returned
+OD10390,  Realme Beauty & Personal Care Model-190  ,Beauty & Personal Care,Realme,Rs. 2499,50%,4.7,3127,10/09/2026,Hyderabad,Cash on Delivery,Cancelled
+OD10002,Xiaomi Fashion Model-325,Fashion,Xiaomi,2499,0,3.0,1763,2026-06-25,Kolkata,Credit Card,Returned
+OD10466,Boat Item Model-119,,Boat,"₹1,299",60%,3.8/5,368,2026-01-16,Bangalore,upi,Delivered
+OD10010,Puma mobiles Model-231,mobiles,Puma,"₹54,999",110%,2.2,1647,2026-05-23,mumbai ,Net Banking,Cancelled
+OD10050,Nivea Home and Kitchen Model-428,Home and Kitchen,Nivea,₹799,40%,,"9,137",2026-02-15,Chennai,Credit Card,
+OD10420,Sony mobiles Model-816,mobiles,Sony,Rs. 4999,40,,"3,471",2026-12-16,Hyderabad,UPI,RTO
+OD10081,Noise mobiles Model-894,mobiles,Noise,₹799,10%,2.0,"2,281",25/11/2026,delhi,,RTO
+OD10206,Nivea Home and Kitchen Model-807,Home and Kitchen,Nivea,999999,25%,2.9/5,4027,28/12/2026,Bengaluru,Debit Card,Returned
+OD10035,Apple mobiles Model-458,mobiles,Apple,499,0,,166,2026-03-20,Pune,Credit Card,In Transit
+OD10431,  Adidas fashion Model-420  ,fashion,Adidas,Rs. 799,20,,2156,20/05/2026,Kolkata,Debit Card,Returned
+OD10264,  Adidas mobiles Model-632  ,mobiles,Adidas,1299,25%,3.0,2140,2026-09-28,Chennai,Cash on Delivery,RTO
+OD10428,Samsung ELECTRONICS Model-397,ELECTRONICS,Samsung,1299,15%,3.1,1091,Invalid_Date,Bengaluru,upi,RTO
+OD10499,Xiaomi Home and Kitchen Model-802,Home and Kitchen,Xiaomi,"₹54,999",60%,4.8/5,2705,11-19-2026,delhi,upi,Cancelled
+OD10367,Boat Home and Kitchen Model-813,Home and Kitchen,Boat,Rs. 799,60%,4.5,1292,2026-08-01,Delhi,Debit Card,Delivered
+OD10092,Puma ELECTRONICS Model-139,ELECTRONICS,Puma,24999,10,3.7,-15,2026-05-01,Bangalore,upi,Delivered
+OD10340,Nivea electronics Model-669,electronics,Nivea,Rs. 2499,30,2.4,3951,2026-02-13,,upi,
+OD10362,  Boat Fashion Model-667  ,Fashion,Boat,12999,20,,2943,02-16-2026,Pune,COD,delivered
+OD10053,Prestige fashion Model-525,fashion,Prestige,"₹24,999",50%,3.6,1118,2026-02-28,Kolkata,Net Banking,
+OD10346,  Puma Item Model-237  ,,Puma,₹299,40,,1124,07-21-2026,,upi,In Transit
+OD10265,Noise Home and Kitchen Model-523,Home and Kitchen,Noise,Rs. 54999,25,5.0,3261,03-24-2026,mumbai ,Credit Card,RTO
+OD10242,Boat electronics Model-525,electronics,Boat,"₹12,999",110%,2.7,4345,09-16-2026,mumbai ,UPI,Delivered
+OD10014,Adidas mobiles Model-151,mobiles,Adidas,54999,,6.8,3978,04-16-2026,Delhi,Debit Card,Cancelled
+OD10316,Prestige Beauty & Personal Care Model-720,Beauty & Personal Care,Prestige,1299,15,3.9,4115,28/10/2026,mumbai ,Net Banking,delivered
+OD10089,Philips mobiles Model-416,mobiles,Philips,999999,15%,,,05-15-2026,Jaipur,upi,delivered
+OD10388,Noise Home and Kitchen Model-602,Home and Kitchen,Noise,,25%,3.3/5,99,2026-06-10,Pune,Credit Card,delivered
+OD10274,Apple Electronics Model-968,Electronics,Apple,Rs. 4999,110%,4.9,-15,2026-07-09,delhi,Debit Card,Delivered
+OD10167,Apple Electronics Model-201,Electronics,Apple,"₹24,999",10%,4.9,1080,2026-05-21,Hyderabad,Credit Card,RTO
+OD10329,Noise Item Model-806,,Noise,₹499,50,2.3/5,3244,24/10/2026,Delhi,Debit Card,delivered
+OD10409,Apple Electronics Model-231,Electronics,Apple,4999,60%,,797,Invalid_Date,Delhi,COD,delivered
+OD10135,Noise electronics Model-923,electronics,Noise,"₹54,999",110%,4.8,1556,24/02/2026,Pune,COD,RTO
+OD10307,Noise Item Model-674,,Noise,"₹54,999",5%,3.9,921,2026-07-22,Chennai,COD,Returned
+OD10069,Puma Electronics Model-115,Electronics,Puma,1299,0%,4.1,520,08-16-2026,Jaipur,Credit Card,Cancelled
+OD10320,Lakme Home and Kitchen Model-727,Home and Kitchen,Lakme,999999,40,4.0,4795,2026-09-23,Kolkata,Net Banking,Cancelled
+OD10244,Lakme Electronics Model-767,Electronics,Lakme,"₹54,999",5%,,60,2026-02-21,mumbai ,COD,
+OD10055,Philips Fashion Model-685,Fashion,Philips,"₹12,999",40,3.2/5,1246,2026-01-16,delhi,Net Banking,
+OD10364,Realme Electronics Model-221,Electronics,Realme,Rs. 54999,50%,4.7,1159,2026-11-16,delhi,UPI,delivered
+OD10051,Samsung Home and Kitchen Model-773,Home and Kitchen,Samsung,Rs. 24999,15,3.2,422,07/05/2026,Hyderabad,,RTO
+OD10481,Generic electronics Model-692,electronics,Unknown,999999,30%,6.8,1044,2026-08-02,delhi,upi,Delivered
+OD10175,Nike Beauty & Personal Care Model-417,Beauty & Personal Care,Nike,"₹1,299",,3.6,1438,04/01/2026,,UPI,delivered
+OD10446,Realme Mobiles Model-597,Mobiles,Realme,"₹24,999",0,2.6,3417,16/02/2026,mumbai ,Net Banking,Cancelled
+OD10190,Sony Mobiles Model-885,Mobiles,Sony,,5%,3.4,"1,882",10-08-2026,Kolkata,Net Banking,
+OD10313,Prestige Electronics Model-330,Electronics,Prestige,12999,5,3.9,"4,527",2026-10-08,Hyderabad ,Net Banking,Cancelled
+OD10464,Generic Item Model-879,,Unknown,"₹24,999",25%,3.7,3239,2026-09-11,mumbai ,,RTO
+OD10188,Puma Mobiles Model-135,Mobiles,Puma,1299,40%,1.7,1124,14/04/2026,Jaipur,COD,RTO
+OD10476,Sony Mobiles Model-137,Mobiles,Sony,"₹1,299",30%,3.3,1587,22/12/2026,mumbai ,Debit Card,Delivered
+OD10170,Puma ELECTRONICS Model-170,ELECTRONICS,Puma,299,10%,3.9/5,3372,2026-11-20,Bengaluru,Credit Card,Delivered
+OD10059,Puma Beauty & Personal Care Model-337,Beauty & Personal Care,Puma,Rs. 2499,110%,2.5,605,Invalid_Date,Kolkata,Cash on Delivery,Cancelled
+OD10475,Samsung ELECTRONICS Model-227,ELECTRONICS,Samsung,Rs. 1299,15,4.0/5,1568,03/10/2026,,COD,delivered
+OD10049,Samsung Item Model-883,,Samsung,2499,10%,4.7,4795,11-14-2026,Mumbai,,Returned
+OD10345,Realme Beauty & Personal Care Model-740,Beauty & Personal Care,Realme,Rs. 12999,30,3.2,3150,06-27-2026,Bangalore,Cash on Delivery,
+OD10236,Lakme Fashion Model-803,Fashion,Lakme,,10,2.6,2885,18/08/2026,mumbai ,upi,RTO
+OD10253,Nike Beauty & Personal Care Model-961,Beauty & Personal Care,Nike,-799,15%,,617,01/09/2026,delhi,upi,
+OD10022,Xiaomi mobiles Model-735,mobiles,Xiaomi,-1299,110%,4.1,3372,11-26-2026,Bengaluru,Cash on Delivery,delivered
+OD10314,Puma mobiles Model-311,mobiles,Puma,54999,110%,4.0,1107,14/03/2026,delhi,Debit Card,Returned
+OD10460,Xiaomi Electronics Model-233,Electronics,Xiaomi,"₹24,999",50%,4.2,"8,751",14/08/2026,Pune,upi,
+OD10161,Philips fashion Model-650,fashion,Philips,24999,40,1.9,"6,655",01-27-2026,Pune,COD,Cancelled
+OD10277,Prestige Home and Kitchen Model-561,Home and Kitchen,Prestige,,15,4.4/5,3120,03-07-2026,,Debit Card,Cancelled
+OD10444,Philips ELECTRONICS Model-546,ELECTRONICS,Philips,"₹54,999",20,3.0,1248,2026-12-24,Pune,,Delivered
+OD10192,Apple electronics Model-338,electronics,Apple,Rs. 299,0%,4.3,1453,2026-06-26,Bangalore,Debit Card,
+OD10386,Nivea Electronics Model-762,Electronics,Nivea,-24999,60,4.2/5,-15,2026-12-11,Pune,UPI,delivered
+OD10294,Sony Home and Kitchen Model-841,Home and Kitchen,Sony,Rs. 299,40,3.2,4453,12/06/2026,Hyderabad,Debit Card,Delivered
+OD10414,Generic fashion Model-787,fashion,Unknown,-799,110%,2.2,,2026-08-24,mumbai ,upi,In Transit
+OD10492,Realme mobiles Model-869,mobiles,Realme,Rs. 54999,50%,2.8,4053,16/05/2026,mumbai ,UPI,delivered
+OD10344,Realme mobiles Model-967,mobiles,Realme,"₹2,499",,3.5,,05-04-2026,Bengaluru,upi,RTO
+OD10258,Generic ELECTRONICS Model-269,ELECTRONICS,Unknown,54999,15%,3.6,"4,524",26/06/2026,Pune,,Cancelled
+OD10309,Puma Beauty & Personal Care Model-989,Beauty & Personal Care,Puma,"₹2,499",5%,2.7,1735,07/09/2026,Hyderabad,,In Transit
+OD10150,Noise Home & Kitchen Model-590,Home & Kitchen,Noise,,20,4.9,"6,485",2026-07-09,delhi,COD,In Transit
+OD10131,  Adidas electronics Model-708  ,electronics,Adidas,₹299,0%,2.3,"1,243",2026-05-17,,Net Banking,In Transit
+OD10152,Puma fashion Model-832,fashion,Puma,"₹12,999",60%,3.3,-15,23/07/2026,Chennai,Credit Card,Delivered
+OD10360,Realme Item Model-372,,Realme,999999,60%,4.3/5,3308,12-28-2026,Mumbai,COD,Delivered
+OD10100,Generic ELECTRONICS Model-135,ELECTRONICS,Unknown,1299,25%,,1256,Invalid_Date,Mumbai,Debit Card,In Transit
+OD10373,Sony Fashion Model-376,Fashion,Sony,₹799,60%,4.5,1402,2026-06-25,Hyderabad,Debit Card,
+OD10088,Puma Home & Kitchen Model-711,Home & Kitchen,Puma,₹799,60,3.0,1945,2026-10-15,,,delivered
+OD10459,Puma Beauty & Personal Care Model-831,Beauty & Personal Care,Puma,"₹1,299",50,6.8,802,2026-12-05,Kolkata,Credit Card,Delivered
+OD10331,Nivea Item Model-668,,Nivea,1299,25,,1223,2026-01-09,Kolkata,Debit Card,In Transit
+OD10215,Philips Home & Kitchen Model-862,Home & Kitchen,Philips,12999,25%,3.1,439,28/11/2026,delhi,Credit Card,Cancelled
+OD10467,Nivea mobiles Model-491,mobiles,Nivea,,50%,2.4,2513,2026-11-14,delhi,Net Banking,delivered
+OD10122,Lakme Electronics Model-681,Electronics,Lakme,"₹4,999",50,,4130,2026-05-15,Mumbai,Net Banking,delivered
+OD10021,Apple ELECTRONICS Model-954,ELECTRONICS,Apple,"₹54,999",10%,4.8,,2026-06-02,Bengaluru,Credit Card,Returned
+OD10072,Philips Mobiles Model-523,Mobiles,Philips,Rs. 24999,5%,2.4,,2026-08-22,Mumbai,Credit Card,Cancelled
+OD10107,Prestige Item Model-766,,Prestige,12999,0%,2.5,,04-16-2026,mumbai ,upi,Returned
+OD10271,Philips Mobiles Model-875,Mobiles,Philips,24999,110%,2.4,1805,2026-12-22,Chennai,upi,Returned
+OD10436,Lakme Electronics Model-430,Electronics,Lakme,Rs. 499,60%,2.1,,2026-07-28,Bengaluru,Debit Card,Cancelled
+OD10103,Boat ELECTRONICS Model-912,ELECTRONICS,Boat,"₹1,299",15,3.2,4688,08-12-2026,Jaipur,Debit Card,In Transit
