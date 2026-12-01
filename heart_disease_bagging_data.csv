@@ -1,0 +1,651 @@
+Patient_ID,Age,Sex,Chest_Pain_Type,Resting_BP_mmHg,Cholesterol_mg_dl,Fasting_Blood_Sugar_High,Resting_ECG,Max_Heart_Rate,Exercise_Angina,ST_Depression_Oldpeak,ST_Slope,Heart_Disease
+CRD-6001,77,M,Atypical Angina,144,212,0,ST-T Wave Abnormality,160,N,0.3,Flat,0
+CRD-6002,56,M,Asymptomatic,147,281,0,ST-T Wave Abnormality,182,N,0.1,Flat,0
+CRD-6003,65,M,Non-Anginal Pain,128,256,0,Normal,153,N,3.0,Flat,1
+CRD-6004,36,M,Atypical Angina,132,225,0,ST-T Wave Abnormality,196,Y,0.7,Flat,0
+CRD-6005,36,M,Atypical Angina,115,295,0,Left Ventricular Hypertrophy,168,N,0.4,Down,0
+CRD-6006,34,M,Typical Angina,139,254,0,Normal,166,N,0.3,Up,0
+CRD-6007,73,M,Asymptomatic,131,206,0,Normal,164,N,1.8,Flat,0
+CRD-6008,59,F,Asymptomatic,107,285,0,ST-T Wave Abnormality,147,N,0.5,Down,1
+CRD-6009,32,F,Typical Angina,151,260,0,Normal,202,N,0.3,Flat,0
+CRD-6010,51,M,Non-Anginal Pain,143,198,0,Left Ventricular Hypertrophy,150,N,0.3,Flat,0
+CRD-6011,77,M,Non-Anginal Pain,142,257,0,Left Ventricular Hypertrophy,145,Y,2.6,Down,1
+CRD-6012,42,F,Typical Angina,124,174,0,Normal,202,N,0.2,Flat,0
+CRD-6013,31,M,Atypical Angina,134,217,0,Normal,150,Y,2.5,Up,0
+CRD-6014,52,F,Typical Angina,140,241,0,Normal,171,N,0.5,Up,0
+CRD-6015,71,M,Asymptomatic,149,212,0,Left Ventricular Hypertrophy,134,N,1.0,Flat,0
+CRD-6016,53,F,Atypical Angina,143,203,1,Left Ventricular Hypertrophy,116,Y,0.5,Up,0
+CRD-6017,40,M,Atypical Angina,129,225,1,Left Ventricular Hypertrophy,192,N,3.7,Flat,0
+CRD-6018,44,M,Non-Anginal Pain,129,248,0,Normal,152,N,0.8,Flat,0
+CRD-6019,74,F,Asymptomatic,127,234,0,Left Ventricular Hypertrophy,158,N,0.5,Up,0
+CRD-6020,38,F,Non-Anginal Pain,97,283,0,Normal,164,N,3.5,Up,0
+CRD-6021,74,M,Atypical Angina,130,255,0,Normal,162,N,0.2,Flat,0
+CRD-6022,54,F,Atypical Angina,143,209,1,Normal,174,Y,0.5,Flat,1
+CRD-6023,77,F,Asymptomatic,143,252,1,ST-T Wave Abnormality,137,Y,2.3,Up,1
+CRD-6024,52,F,Typical Angina,155,256,1,Normal,165,Y,0.6,Up,0
+CRD-6025,34,F,Asymptomatic,134,276,1,ST-T Wave Abnormality,166,N,0.4,Flat,0
+CRD-6026,66,M,Non-Anginal Pain,142,294,0,Left Ventricular Hypertrophy,184,N,2.2,Flat,0
+CRD-6027,40,M,Non-Anginal Pain,134,206,0,Normal,169,N,0.9,Up,0
+CRD-6028,58,M,Typical Angina,141,256,0,Left Ventricular Hypertrophy,135,Y,1.9,Flat,1
+CRD-6029,58,M,Non-Anginal Pain,121,218,0,Left Ventricular Hypertrophy,134,N,1.5,Flat,0
+CRD-6030,45,M,Non-Anginal Pain,161,203,0,Left Ventricular Hypertrophy,175,N,0.2,Flat,0
+CRD-6031,38,F,Atypical Angina,141,241,1,Normal,177,Y,1.9,Down,1
+CRD-6032,73,F,Asymptomatic,144,294,0,Normal,156,N,1.5,Down,1
+CRD-6033,74,M,Asymptomatic,124,153,1,Normal,126,N,3.7,Up,1
+CRD-6034,29,F,Atypical Angina,139,251,0,Normal,184,N,0.7,Flat,0
+CRD-6035,35,M,Atypical Angina,147,238,0,Left Ventricular Hypertrophy,177,N,1.6,Flat,0
+CRD-6036,39,F,Non-Anginal Pain,132,301,0,ST-T Wave Abnormality,182,N,2.1,Down,1
+CRD-6037,63,F,Asymptomatic,161,212,0,Left Ventricular Hypertrophy,148,N,0.0,Flat,1
+CRD-6038,53,M,Asymptomatic,121,280,1,Left Ventricular Hypertrophy,181,N,0.3,Down,0
+CRD-6039,67,M,Non-Anginal Pain,139,302,0,Normal,148,Y,0.2,Flat,0
+CRD-6040,54,F,Asymptomatic,117,192,1,ST-T Wave Abnormality,202,N,0.2,Flat,0
+CRD-6041,53,F,Atypical Angina,121,217,0,Normal,188,N,0.1,Up,0
+CRD-6042,73,M,Typical Angina,138,359,0,Normal,171,Y,0.3,Flat,1
+CRD-6043,69,M,Atypical Angina,137,216,0,Normal,179,N,1.7,Up,0
+CRD-6044,32,M,Non-Anginal Pain,138,258,0,Normal,165,Y,0.1,Up,0
+CRD-6045,67,M,Asymptomatic,149,224,0,Normal,151,Y,0.5,Up,1
+CRD-6046,41,M,Atypical Angina,134,196,1,Normal,195,N,1.2,Down,0
+CRD-6047,48,F,Typical Angina,128,264,0,ST-T Wave Abnormality,172,N,3.0,Up,0
+CRD-6048,53,M,Non-Anginal Pain,125,221,0,Normal,169,N,0.7,Flat,0
+CRD-6049,44,F,Atypical Angina,144,304,0,Normal,159,Y,0.8,Flat,1
+CRD-6050,70,M,Non-Anginal Pain,140,230,1,Left Ventricular Hypertrophy,149,Y,0.9,Down,1
+CRD-6051,50,F,Asymptomatic,140,353,1,Left Ventricular Hypertrophy,139,N,0.1,Up,1
+CRD-6052,40,F,Asymptomatic,131,213,0,Normal,149,Y,0.2,Up,0
+CRD-6053,34,M,Typical Angina,107,178,0,Normal,193,N,2.0,Down,0
+CRD-6054,52,F,Typical Angina,117,299,1,Normal,186,N,2.5,Up,0
+CRD-6055,72,M,Asymptomatic,129,154,0,ST-T Wave Abnormality,153,Y,0.5,Up,1
+CRD-6056,41,M,Asymptomatic,148,217,0,ST-T Wave Abnormality,180,N,0.0,Down,1
+CRD-6057,54,F,Atypical Angina,151,201,0,Left Ventricular Hypertrophy,163,N,0.1,Up,1
+CRD-6058,63,F,Non-Anginal Pain,141,241,0,Normal,170,Y,0.4,Up,0
+CRD-6059,68,M,Atypical Angina,126,251,0,ST-T Wave Abnormality,150,N,0.9,Up,0
+CRD-6060,48,M,Asymptomatic,120,268,0,Normal,173,N,1.0,Down,1
+CRD-6061,49,M,Atypical Angina,140,268,0,Normal,180,N,0.5,Flat,0
+CRD-6062,64,M,Non-Anginal Pain,145,315,0,Left Ventricular Hypertrophy,187,N,1.4,Up,1
+CRD-6063,73,F,Asymptomatic,130,148,0,ST-T Wave Abnormality,146,N,5.5,Flat,0
+CRD-6064,75,M,Atypical Angina,130,276,0,Left Ventricular Hypertrophy,191,N,1.3,Up,0
+CRD-6065,57,M,Atypical Angina,132,259,1,Left Ventricular Hypertrophy,142,Y,0.1,Down,1
+CRD-6066,40,F,Non-Anginal Pain,153,251,1,ST-T Wave Abnormality,180,N,0.1,Up,0
+CRD-6067,43,M,Asymptomatic,132,325,0,ST-T Wave Abnormality,194,N,0.6,Up,0
+CRD-6068,69,M,Typical Angina,109,267,0,Left Ventricular Hypertrophy,165,N,0.2,Flat,0
+CRD-6069,66,M,Non-Anginal Pain,122,130,0,Normal,190,N,1.6,Flat,0
+CRD-6070,36,M,Asymptomatic,152,298,0,Left Ventricular Hypertrophy,152,N,0.6,Down,1
+CRD-6071,51,M,Asymptomatic,130,250,0,ST-T Wave Abnormality,156,Y,0.4,Flat,1
+CRD-6072,72,M,Asymptomatic,125,145,1,ST-T Wave Abnormality,154,N,0.9,Flat,0
+CRD-6073,59,M,Asymptomatic,115,205,0,Left Ventricular Hypertrophy,188,N,0.7,Up,0
+CRD-6074,35,M,Atypical Angina,116,241,1,ST-T Wave Abnormality,178,N,0.1,Flat,0
+CRD-6075,33,M,Typical Angina,143,294,0,ST-T Wave Abnormality,158,N,0.3,Flat,0
+CRD-6076,32,F,Non-Anginal Pain,125,253,0,Normal,202,Y,0.4,Flat,0
+CRD-6077,62,M,Non-Anginal Pain,128,277,0,Normal,158,Y,0.3,Up,0
+CRD-6078,59,M,Non-Anginal Pain,138,246,0,Normal,156,Y,4.4,Up,1
+CRD-6079,59,M,Non-Anginal Pain,138,223,0,Normal,182,N,0.6,Flat,0
+CRD-6080,41,F,Typical Angina,117,208,0,Normal,186,N,1.3,Down,0
+CRD-6081,62,M,Typical Angina,145,210,0,Normal,138,N,0.0,Up,0
+CRD-6082,68,F,Non-Anginal Pain,146,383,1,Normal,173,N,0.6,Flat,0
+CRD-6083,77,M,Non-Anginal Pain,116,242,0,Normal,156,N,0.6,Flat,0
+CRD-6084,35,F,Atypical Angina,114,248,0,Normal,166,Y,0.5,Flat,1
+CRD-6085,49,F,Typical Angina,131,189,0,Normal,143,Y,0.5,Up,1
+CRD-6086,56,M,Asymptomatic,135,340,0,ST-T Wave Abnormality,150,N,1.0,Flat,0
+CRD-6087,73,F,Atypical Angina,118,201,0,Normal,132,Y,0.7,Down,1
+CRD-6088,55,M,Atypical Angina,161,156,0,Normal,157,N,1.8,Flat,0
+CRD-6089,59,F,Asymptomatic,132,274,0,Normal,167,Y,0.4,Flat,0
+CRD-6090,45,M,Asymptomatic,116,235,0,ST-T Wave Abnormality,167,N,0.2,Up,0
+CRD-6091,34,M,Asymptomatic,146,284,0,ST-T Wave Abnormality,192,Y,2.0,Up,1
+CRD-6092,55,M,Asymptomatic,141,263,0,Normal,181,N,1.1,Flat,0
+CRD-6093,41,M,Asymptomatic,137,335,0,Normal,193,N,2.3,Up,1
+CRD-6094,75,M,Non-Anginal Pain,128,156,0,Left Ventricular Hypertrophy,159,N,1.9,Up,0
+CRD-6095,66,M,Asymptomatic,136,294,1,ST-T Wave Abnormality,167,N,0.4,Flat,1
+CRD-6096,51,M,Non-Anginal Pain,124,229,0,Left Ventricular Hypertrophy,175,Y,0.6,Up,0
+CRD-6097,55,M,Asymptomatic,119,336,1,Normal,196,Y,0.2,Flat,0
+CRD-6098,37,M,Asymptomatic,119,190,0,Normal,194,Y,0.6,Flat,0
+CRD-6099,43,M,Atypical Angina,109,252,1,ST-T Wave Abnormality,193,Y,0.9,Flat,0
+CRD-6100,31,M,Atypical Angina,146,210,0,ST-T Wave Abnormality,165,Y,0.9,Up,0
+CRD-6101,55,M,Atypical Angina,135,335,0,Normal,169,N,3.7,Up,1
+CRD-6102,52,F,Non-Anginal Pain,144,250,1,Normal,195,Y,0.2,Flat,0
+CRD-6103,34,F,Typical Angina,148,297,1,Left Ventricular Hypertrophy,166,Y,1.0,Flat,0
+CRD-6104,41,F,Typical Angina,110,276,0,Normal,175,N,3.2,Up,0
+CRD-6105,40,M,Typical Angina,118,242,0,Left Ventricular Hypertrophy,181,N,0.0,Up,1
+CRD-6106,71,F,Non-Anginal Pain,114,238,0,ST-T Wave Abnormality,140,Y,2.2,Flat,1
+CRD-6107,75,F,Non-Anginal Pain,104,225,0,Left Ventricular Hypertrophy,108,Y,0.0,Flat,0
+CRD-6108,69,M,Atypical Angina,139,239,0,Normal,164,Y,0.9,Up,0
+CRD-6109,44,F,Non-Anginal Pain,108,362,0,Normal,172,N,1.1,Up,0
+CRD-6110,31,F,Typical Angina,135,251,0,Left Ventricular Hypertrophy,177,Y,0.7,Up,1
+CRD-6111,45,M,Asymptomatic,109,244,0,Left Ventricular Hypertrophy,158,Y,0.4,Up,1
+CRD-6112,58,F,Typical Angina,114,286,1,Normal,143,N,0.3,Flat,1
+CRD-6113,60,M,Asymptomatic,125,213,1,ST-T Wave Abnormality,148,N,0.6,Flat,1
+CRD-6114,45,F,Asymptomatic,125,255,0,Normal,200,N,1.7,Flat,0
+CRD-6115,37,M,Typical Angina,146,251,0,Normal,178,N,0.2,Up,0
+CRD-6116,65,F,Non-Anginal Pain,163,209,0,Normal,159,Y,0.1,Flat,1
+CRD-6117,56,M,Atypical Angina,132,250,0,Left Ventricular Hypertrophy,148,Y,0.1,Flat,1
+CRD-6118,42,M,Atypical Angina,137,263,0,Normal,191,Y,1.1,Flat,0
+CRD-6119,29,M,Typical Angina,158,328,0,ST-T Wave Abnormality,180,N,0.9,Flat,0
+CRD-6120,52,F,Typical Angina,161,169,0,ST-T Wave Abnormality,174,N,0.2,Up,0
+CRD-6121,51,M,Asymptomatic,132,225,0,Normal,182,Y,1.3,Flat,1
+CRD-6122,41,M,Non-Anginal Pain,139,243,0,ST-T Wave Abnormality,143,N,0.5,Flat,0
+CRD-6123,38,F,Non-Anginal Pain,115,258,1,Normal,173,N,0.3,Flat,0
+CRD-6124,56,M,Asymptomatic,147,209,0,Normal,140,N,2.2,Flat,0
+CRD-6125,36,F,Atypical Angina,131,293,0,Normal,196,N,2.2,Down,0
+CRD-6126,65,M,Atypical Angina,134,211,0,Normal,134,Y,0.1,Up,0
+CRD-6127,61,M,Atypical Angina,172,302,1,Normal,164,Y,1.2,Flat,1
+CRD-6128,63,M,Typical Angina,128,203,0,Normal,172,Y,0.2,Flat,0
+CRD-6129,53,M,Atypical Angina,116,239,1,ST-T Wave Abnormality,169,Y,0.1,Flat,0
+CRD-6130,35,M,Non-Anginal Pain,138,306,0,ST-T Wave Abnormality,183,Y,2.5,Flat,1
+CRD-6131,37,F,Typical Angina,111,274,0,Normal,185,N,0.5,Down,0
+CRD-6132,44,F,Atypical Angina,161,334,1,Normal,177,N,4.1,Flat,0
+CRD-6133,50,M,Atypical Angina,147,248,0,Left Ventricular Hypertrophy,146,N,0.3,Up,0
+CRD-6134,72,M,Typical Angina,113,338,0,Normal,173,N,1.5,Up,0
+CRD-6135,59,M,Non-Anginal Pain,147,290,1,Normal,161,N,0.2,Flat,0
+CRD-6136,31,M,Non-Anginal Pain,142,190,0,Left Ventricular Hypertrophy,199,N,0.6,Up,0
+CRD-6137,31,F,Typical Angina,118,273,1,Normal,169,N,0.4,Up,0
+CRD-6138,39,F,Asymptomatic,145,255,1,Left Ventricular Hypertrophy,187,N,5.0,Down,1
+CRD-6139,64,M,Atypical Angina,108,285,0,ST-T Wave Abnormality,175,Y,0.1,Flat,1
+CRD-6140,67,F,Asymptomatic,112,138,0,Normal,159,N,1.7,Flat,0
+CRD-6141,61,M,Atypical Angina,112,221,0,Normal,155,N,0.3,Flat,0
+CRD-6142,36,M,Atypical Angina,148,256,0,Normal,179,N,0.3,Up,0
+CRD-6143,56,F,Asymptomatic,136,299,0,Normal,164,N,0.8,Up,0
+CRD-6144,60,M,Typical Angina,113,246,0,Left Ventricular Hypertrophy,147,N,0.5,Up,0
+CRD-6145,70,F,Atypical Angina,116,205,0,Normal,159,Y,0.2,Flat,1
+CRD-6146,67,M,Asymptomatic,135,244,0,ST-T Wave Abnormality,187,Y,0.8,Up,1
+CRD-6147,74,M,Non-Anginal Pain,128,154,0,ST-T Wave Abnormality,147,N,5.5,Up,0
+CRD-6148,44,F,Asymptomatic,106,233,0,Normal,149,N,1.8,Flat,0
+CRD-6149,52,M,Asymptomatic,123,260,1,Left Ventricular Hypertrophy,151,Y,2.9,Flat,1
+CRD-6150,76,M,Non-Anginal Pain,135,256,1,Normal,147,N,0.6,Flat,0
+CRD-6151,49,F,Atypical Angina,147,279,0,Normal,179,N,1.2,Flat,1
+CRD-6152,34,F,Asymptomatic,141,252,1,Normal,202,Y,1.0,Flat,0
+CRD-6153,71,M,Non-Anginal Pain,119,272,0,Left Ventricular Hypertrophy,167,N,4.1,Flat,0
+CRD-6154,57,M,Typical Angina,114,194,0,ST-T Wave Abnormality,142,N,1.0,Flat,0
+CRD-6155,43,M,Asymptomatic,145,304,0,Normal,177,N,0.6,Up,0
+CRD-6156,74,F,Atypical Angina,122,202,0,Normal,136,Y,0.6,Up,0
+CRD-6157,67,M,Asymptomatic,136,254,0,ST-T Wave Abnormality,181,N,0.3,Flat,0
+CRD-6158,66,M,Non-Anginal Pain,123,290,0,ST-T Wave Abnormality,131,N,3.4,Up,1
+CRD-6159,29,M,Asymptomatic,138,225,0,ST-T Wave Abnormality,185,Y,1.2,Up,0
+CRD-6160,62,F,Typical Angina,131,225,0,ST-T Wave Abnormality,190,N,1.4,Flat,0
+CRD-6161,56,M,Asymptomatic,126,264,1,ST-T Wave Abnormality,156,N,0.5,Flat,0
+CRD-6162,66,M,Typical Angina,134,173,0,ST-T Wave Abnormality,173,Y,0.3,Up,0
+CRD-6163,56,M,Typical Angina,107,270,0,Normal,158,Y,1.0,Up,0
+CRD-6164,51,M,Non-Anginal Pain,117,236,0,Normal,159,N,0.2,Up,0
+CRD-6165,59,M,Asymptomatic,116,302,0,ST-T Wave Abnormality,175,N,1.3,Flat,0
+CRD-6166,44,F,Non-Anginal Pain,102,217,0,Left Ventricular Hypertrophy,141,N,2.6,Flat,0
+CRD-6167,45,M,Asymptomatic,145,139,0,ST-T Wave Abnormality,190,N,0.0,Flat,0
+CRD-6168,75,M,Atypical Angina,150,279,0,ST-T Wave Abnormality,163,N,1.5,Down,1
+CRD-6169,62,M,Atypical Angina,133,243,0,Normal,153,N,1.2,Flat,0
+CRD-6170,50,F,Asymptomatic,151,254,0,Normal,174,Y,0.3,Flat,0
+CRD-6171,47,M,Asymptomatic,147,216,1,ST-T Wave Abnormality,202,N,2.1,Down,0
+CRD-6172,32,F,Non-Anginal Pain,157,233,1,Normal,183,N,0.5,Flat,0
+CRD-6173,51,M,Asymptomatic,149,219,0,ST-T Wave Abnormality,166,Y,1.2,Up,0
+CRD-6174,36,M,Typical Angina,135,309,0,ST-T Wave Abnormality,154,Y,2.8,Up,1
+CRD-6175,77,M,Non-Anginal Pain,158,242,1,ST-T Wave Abnormality,146,Y,0.8,Up,1
+CRD-6176,61,M,Asymptomatic,135,274,0,Normal,170,Y,0.1,Up,1
+CRD-6177,77,M,Non-Anginal Pain,140,252,0,Normal,166,Y,0.3,Flat,1
+CRD-6178,60,M,Non-Anginal Pain,120,196,0,Normal,186,N,1.0,Up,0
+CRD-6179,64,M,Atypical Angina,149,125,0,Normal,161,Y,1.6,Flat,0
+CRD-6180,54,M,Asymptomatic,116,239,1,ST-T Wave Abnormality,142,Y,2.1,Flat,1
+CRD-6181,49,M,Typical Angina,141,234,0,Normal,144,N,0.8,Flat,0
+CRD-6182,76,F,Asymptomatic,137,304,0,Normal,126,N,0.1,Down,1
+CRD-6183,34,M,Non-Anginal Pain,124,189,0,Normal,196,N,0.3,Down,0
+CRD-6184,61,F,Non-Anginal Pain,151,244,0,Normal,194,N,0.1,Up,0
+CRD-6185,46,M,Non-Anginal Pain,115,215,1,Normal,178,Y,0.1,Flat,1
+CRD-6186,64,M,Atypical Angina,148,293,0,ST-T Wave Abnormality,179,N,5.5,Down,0
+CRD-6187,68,M,Atypical Angina,111,150,0,Normal,140,N,0.5,Up,1
+CRD-6188,75,M,Non-Anginal Pain,105,257,1,ST-T Wave Abnormality,152,N,0.6,Flat,0
+CRD-6189,33,M,Atypical Angina,97,181,1,Normal,202,Y,1.5,Flat,0
+CRD-6190,48,M,Atypical Angina,135,293,0,Normal,148,Y,1.0,Up,0
+CRD-6191,77,M,Atypical Angina,129,178,0,Normal,130,N,0.8,Flat,1
+CRD-6192,36,F,Non-Anginal Pain,136,285,0,Normal,186,Y,0.4,Flat,0
+CRD-6193,29,M,Atypical Angina,132,186,0,Left Ventricular Hypertrophy,190,N,0.2,Up,0
+CRD-6194,35,M,Typical Angina,124,232,0,ST-T Wave Abnormality,199,Y,1.8,Up,0
+CRD-6195,65,M,Asymptomatic,139,167,1,Left Ventricular Hypertrophy,153,N,0.2,Flat,1
+CRD-6196,55,M,Atypical Angina,129,268,0,Left Ventricular Hypertrophy,189,N,0.9,Up,0
+CRD-6197,38,F,Non-Anginal Pain,144,239,1,ST-T Wave Abnormality,202,N,0.9,Flat,0
+CRD-6198,38,M,Asymptomatic,126,173,0,ST-T Wave Abnormality,202,Y,2.0,Flat,0
+CRD-6199,37,M,Asymptomatic,155,208,0,Normal,187,Y,1.0,Up,1
+CRD-6200,71,F,Typical Angina,134,240,0,Normal,162,N,0.1,Up,0
+CRD-6201,73,M,Atypical Angina,140,291,0,Normal,171,N,0.3,Flat,1
+CRD-6202,44,M,Non-Anginal Pain,137,204,0,ST-T Wave Abnormality,164,N,0.7,Up,0
+CRD-6203,52,M,Non-Anginal Pain,109,225,0,Normal,184,N,0.0,Up,0
+CRD-6204,30,M,Typical Angina,112,322,1,ST-T Wave Abnormality,202,N,2.6,Up,1
+CRD-6205,29,M,Atypical Angina,140,189,0,ST-T Wave Abnormality,183,Y,1.1,Flat,0
+CRD-6206,57,M,Asymptomatic,123,210,0,ST-T Wave Abnormality,200,N,0.5,Up,0
+CRD-6207,55,F,Asymptomatic,146,303,0,Left Ventricular Hypertrophy,161,N,1.2,Up,1
+CRD-6208,35,M,Atypical Angina,143,265,0,ST-T Wave Abnormality,202,N,1.0,Down,0
+CRD-6209,58,M,Typical Angina,116,257,0,Normal,170,N,2.3,Flat,1
+CRD-6210,76,M,Typical Angina,106,238,0,Left Ventricular Hypertrophy,142,Y,1.1,Flat,1
+CRD-6211,60,M,Non-Anginal Pain,107,251,0,Normal,137,N,0.4,Down,0
+CRD-6212,55,M,Atypical Angina,140,213,1,ST-T Wave Abnormality,145,Y,3.1,Flat,1
+CRD-6213,29,M,Non-Anginal Pain,120,252,0,ST-T Wave Abnormality,201,Y,1.1,Up,0
+CRD-6214,76,M,Asymptomatic,164,197,0,Normal,159,Y,0.6,Up,1
+CRD-6215,42,M,Non-Anginal Pain,156,222,0,Normal,188,N,1.0,Flat,0
+CRD-6216,35,M,Non-Anginal Pain,115,206,0,Left Ventricular Hypertrophy,195,Y,0.2,Up,0
+CRD-6217,71,F,Asymptomatic,118,236,0,ST-T Wave Abnormality,181,Y,2.6,Flat,1
+CRD-6218,67,M,Atypical Angina,137,242,0,ST-T Wave Abnormality,113,Y,0.3,Down,1
+CRD-6219,57,M,Atypical Angina,144,261,0,ST-T Wave Abnormality,157,Y,0.4,Flat,1
+CRD-6220,66,M,Asymptomatic,128,223,0,Left Ventricular Hypertrophy,171,Y,1.0,Down,1
+CRD-6221,62,M,Asymptomatic,115,266,0,ST-T Wave Abnormality,202,Y,0.4,Flat,1
+CRD-6222,55,M,Asymptomatic,125,244,0,Left Ventricular Hypertrophy,165,Y,0.0,Up,1
+CRD-6223,53,M,Atypical Angina,132,187,0,ST-T Wave Abnormality,194,N,0.1,Up,0
+CRD-6224,67,F,Typical Angina,142,225,0,ST-T Wave Abnormality,145,Y,0.2,Up,0
+CRD-6225,36,M,Asymptomatic,151,273,1,ST-T Wave Abnormality,194,N,0.8,Flat,0
+CRD-6226,67,M,Asymptomatic,149,297,0,Left Ventricular Hypertrophy,177,N,0.2,Up,0
+CRD-6227,54,M,Asymptomatic,145,238,0,Normal,159,N,0.0,Flat,1
+CRD-6228,67,F,Typical Angina,137,235,0,Left Ventricular Hypertrophy,196,N,0.3,Up,0
+CRD-6229,52,M,Asymptomatic,161,229,0,Left Ventricular Hypertrophy,179,Y,1.2,Up,1
+CRD-6230,40,F,Asymptomatic,139,157,1,Left Ventricular Hypertrophy,192,N,2.8,Up,0
+CRD-6231,52,F,Asymptomatic,139,242,0,ST-T Wave Abnormality,175,N,0.2,Flat,0
+CRD-6232,34,F,Non-Anginal Pain,100,214,0,Normal,202,N,0.1,Flat,0
+CRD-6233,46,M,Non-Anginal Pain,122,275,0,ST-T Wave Abnormality,169,N,1.0,Flat,0
+CRD-6234,37,F,Atypical Angina,131,211,1,Normal,196,Y,0.7,Up,0
+CRD-6235,33,F,Atypical Angina,94,292,1,Normal,202,Y,0.1,Flat,0
+CRD-6236,74,F,Atypical Angina,111,294,0,ST-T Wave Abnormality,105,Y,0.7,Flat,0
+CRD-6237,70,M,Asymptomatic,112,323,0,Normal,175,N,0.8,Flat,1
+CRD-6238,74,M,Atypical Angina,103,243,0,Left Ventricular Hypertrophy,173,N,1.2,Up,0
+CRD-6239,69,M,Atypical Angina,130,235,0,Normal,168,Y,1.2,Up,0
+CRD-6240,31,F,Asymptomatic,143,236,0,Left Ventricular Hypertrophy,200,N,0.9,Flat,0
+CRD-6241,41,M,Non-Anginal Pain,132,209,1,Normal,171,Y,0.1,Flat,0
+CRD-6242,50,M,Asymptomatic,118,357,1,Normal,138,N,0.2,Up,1
+CRD-6243,34,F,Non-Anginal Pain,157,210,0,Normal,202,Y,0.7,Flat,0
+CRD-6244,69,M,Non-Anginal Pain,120,210,0,Normal,170,Y,0.7,Flat,0
+CRD-6245,62,M,Asymptomatic,110,275,0,Left Ventricular Hypertrophy,197,N,0.1,Flat,0
+CRD-6246,55,M,Asymptomatic,137,223,0,Normal,164,Y,0.6,Up,1
+CRD-6247,47,F,Typical Angina,101,172,1,Left Ventricular Hypertrophy,174,N,0.1,Down,0
+CRD-6248,32,M,Atypical Angina,127,266,0,ST-T Wave Abnormality,171,N,3.2,Up,0
+CRD-6249,43,F,Typical Angina,149,212,0,ST-T Wave Abnormality,198,N,1.0,Up,0
+CRD-6250,70,M,Atypical Angina,137,235,1,Normal,168,N,0.9,Up,1
+CRD-6251,75,F,Atypical Angina,145,242,0,Normal,167,N,0.1,Flat,1
+CRD-6252,49,F,Non-Anginal Pain,148,291,0,ST-T Wave Abnormality,154,Y,0.1,Up,0
+CRD-6253,42,M,Non-Anginal Pain,161,212,1,Normal,202,N,0.7,Up,0
+CRD-6254,73,F,Atypical Angina,133,191,0,ST-T Wave Abnormality,160,N,1.8,Up,0
+CRD-6255,44,M,Asymptomatic,121,333,0,Normal,178,N,0.1,Flat,0
+CRD-6256,65,M,Atypical Angina,117,211,1,Normal,148,N,2.2,Down,0
+CRD-6257,46,M,Asymptomatic,117,196,0,Normal,184,Y,0.5,Flat,1
+CRD-6258,47,F,Atypical Angina,130,185,1,Normal,177,Y,0.4,Up,0
+CRD-6259,33,F,Atypical Angina,101,215,0,Normal,194,N,0.1,Up,0
+CRD-6260,70,F,Asymptomatic,139,250,0,ST-T Wave Abnormality,160,Y,0.1,Flat,1
+CRD-6261,56,M,Atypical Angina,123,144,0,Normal,158,N,3.6,Up,1
+CRD-6262,71,M,Non-Anginal Pain,94,266,0,ST-T Wave Abnormality,156,N,1.4,Up,0
+CRD-6263,39,F,Non-Anginal Pain,123,261,0,Normal,174,N,0.4,Flat,0
+CRD-6264,40,M,Non-Anginal Pain,153,221,0,Normal,159,N,0.7,Up,0
+CRD-6265,65,M,Asymptomatic,127,262,0,Left Ventricular Hypertrophy,202,N,0.7,Flat,0
+CRD-6266,29,M,Asymptomatic,163,141,0,Left Ventricular Hypertrophy,176,N,0.1,Flat,0
+CRD-6267,54,F,Asymptomatic,120,223,0,Normal,179,N,1.8,Down,0
+CRD-6268,32,M,Asymptomatic,150,285,0,Normal,184,N,0.1,Up,0
+CRD-6269,56,F,Asymptomatic,132,192,0,Left Ventricular Hypertrophy,172,Y,0.9,Flat,1
+CRD-6270,35,M,Asymptomatic,163,293,0,Normal,183,N,1.0,Up,0
+CRD-6271,71,M,Typical Angina,147,204,0,Normal,163,Y,0.7,Up,0
+CRD-6272,70,M,Asymptomatic,141,272,1,Normal,166,N,0.3,Down,1
+CRD-6273,66,F,Non-Anginal Pain,127,200,0,Left Ventricular Hypertrophy,158,N,0.2,Flat,0
+CRD-6274,71,F,Atypical Angina,123,199,1,Left Ventricular Hypertrophy,160,N,0.2,Up,0
+CRD-6275,37,M,Atypical Angina,101,248,0,ST-T Wave Abnormality,180,N,0.3,Flat,0
+CRD-6276,34,M,Typical Angina,133,245,0,Left Ventricular Hypertrophy,180,N,0.6,Up,0
+CRD-6277,59,M,Typical Angina,130,216,0,Left Ventricular Hypertrophy,195,Y,0.9,Down,1
+CRD-6278,52,M,Non-Anginal Pain,132,242,0,Left Ventricular Hypertrophy,199,Y,0.2,Down,0
+CRD-6279,76,M,Atypical Angina,126,291,0,Left Ventricular Hypertrophy,148,N,0.7,Up,0
+CRD-6280,44,M,Asymptomatic,137,273,0,Normal,182,N,1.1,Up,0
+CRD-6281,32,F,Asymptomatic,121,257,0,Normal,202,N,0.6,Flat,0
+CRD-6282,52,M,Atypical Angina,112,261,0,Left Ventricular Hypertrophy,165,N,0.2,Down,0
+CRD-6283,50,F,Atypical Angina,141,294,0,Left Ventricular Hypertrophy,170,N,0.3,Flat,1
+CRD-6284,58,M,Atypical Angina,128,199,0,Normal,161,N,3.3,Down,1
+CRD-6285,32,M,Typical Angina,137,259,0,Left Ventricular Hypertrophy,167,Y,0.5,Flat,0
+CRD-6286,67,M,Asymptomatic,106,169,0,Normal,167,N,2.0,Flat,0
+CRD-6287,77,M,Atypical Angina,101,269,0,ST-T Wave Abnormality,144,N,0.4,Flat,0
+CRD-6288,34,F,Atypical Angina,115,159,0,Normal,200,Y,0.0,Up,0
+CRD-6289,52,M,Atypical Angina,132,352,1,ST-T Wave Abnormality,195,N,0.1,Flat,0
+CRD-6290,62,F,Asymptomatic,150,261,0,ST-T Wave Abnormality,186,Y,0.0,Down,0
+CRD-6291,69,F,Typical Angina,145,187,0,Normal,156,Y,0.4,Up,0
+CRD-6292,57,M,Non-Anginal Pain,143,163,0,Normal,165,N,1.4,Flat,1
+CRD-6293,49,F,Typical Angina,123,242,0,Normal,167,Y,0.4,Flat,0
+CRD-6294,72,M,Non-Anginal Pain,152,192,0,Normal,112,N,2.1,Flat,0
+CRD-6295,76,M,Non-Anginal Pain,137,249,1,Normal,140,N,0.5,Flat,0
+CRD-6296,35,F,Non-Anginal Pain,145,214,1,Normal,163,N,0.6,Up,0
+CRD-6297,58,M,Atypical Angina,121,347,0,Normal,168,N,0.1,Flat,0
+CRD-6298,34,M,Atypical Angina,110,215,0,ST-T Wave Abnormality,162,Y,3.8,Up,0
+CRD-6299,45,M,Non-Anginal Pain,149,213,0,ST-T Wave Abnormality,171,Y,2.1,Up,0
+CRD-6300,50,M,Atypical Angina,153,296,0,Left Ventricular Hypertrophy,146,Y,0.7,Down,1
+CRD-6301,69,F,Non-Anginal Pain,168,244,0,ST-T Wave Abnormality,164,N,1.4,Up,0
+CRD-6302,63,M,Asymptomatic,104,184,0,Normal,159,Y,1.1,Flat,1
+CRD-6303,68,M,Atypical Angina,118,226,0,Left Ventricular Hypertrophy,168,N,1.4,Flat,0
+CRD-6304,77,M,Non-Anginal Pain,110,259,0,ST-T Wave Abnormality,148,Y,1.0,Up,0
+CRD-6305,45,M,Typical Angina,119,185,0,ST-T Wave Abnormality,191,N,0.2,Down,0
+CRD-6306,61,M,Atypical Angina,120,236,1,Normal,189,Y,0.8,Flat,1
+CRD-6307,66,M,Asymptomatic,112,240,0,Normal,184,N,0.1,Down,0
+CRD-6308,54,F,Asymptomatic,118,281,1,ST-T Wave Abnormality,136,N,0.4,Flat,0
+CRD-6309,70,M,Typical Angina,111,236,0,Normal,181,Y,0.7,Up,0
+CRD-6310,41,M,Asymptomatic,109,211,0,Normal,144,N,0.6,Flat,0
+CRD-6311,48,M,Non-Anginal Pain,145,218,0,Normal,195,N,0.0,Up,0
+CRD-6312,73,M,Asymptomatic,148,239,0,ST-T Wave Abnormality,131,N,1.3,Flat,1
+CRD-6313,48,M,Non-Anginal Pain,117,199,0,Normal,157,Y,0.6,Flat,0
+CRD-6314,37,M,Non-Anginal Pain,119,274,1,Left Ventricular Hypertrophy,176,Y,2.7,Flat,1
+CRD-6315,43,F,Asymptomatic,127,236,0,Normal,155,N,1.9,Up,0
+CRD-6316,73,M,Typical Angina,137,248,0,Left Ventricular Hypertrophy,115,Y,1.9,Up,0
+CRD-6317,53,F,Asymptomatic,141,184,0,Normal,182,N,0.5,Up,0
+CRD-6318,47,F,Non-Anginal Pain,102,165,0,Normal,202,N,2.2,Up,0
+CRD-6319,77,M,Asymptomatic,106,207,0,Normal,129,N,1.0,Flat,1
+CRD-6320,65,M,Non-Anginal Pain,159,229,0,Normal,133,N,0.2,Flat,1
+CRD-6321,64,M,Typical Angina,140,276,0,Normal,160,N,0.4,Up,0
+CRD-6322,47,M,Typical Angina,122,175,0,Normal,193,Y,0.0,Up,0
+CRD-6323,73,M,Atypical Angina,111,277,0,ST-T Wave Abnormality,133,N,0.7,Down,0
+CRD-6324,61,F,Non-Anginal Pain,132,194,0,Normal,193,N,0.0,Down,0
+CRD-6325,68,M,Non-Anginal Pain,105,168,0,Normal,140,N,0.9,Flat,0
+CRD-6326,46,M,Asymptomatic,108,239,0,Normal,201,N,0.7,Flat,1
+CRD-6327,42,M,Asymptomatic,136,288,0,Normal,190,N,0.4,Up,0
+CRD-6328,54,F,Typical Angina,122,216,1,Normal,172,N,0.8,Up,0
+CRD-6329,53,F,Non-Anginal Pain,140,250,0,Left Ventricular Hypertrophy,191,Y,5.5,Down,1
+CRD-6330,75,M,Atypical Angina,116,258,0,Normal,160,N,0.4,Down,0
+CRD-6331,65,M,Asymptomatic,148,244,1,Normal,195,Y,1.1,Flat,1
+CRD-6332,58,M,Non-Anginal Pain,133,239,0,Normal,145,N,0.4,Flat,0
+CRD-6333,50,F,Typical Angina,161,217,0,Normal,182,N,0.5,Up,0
+CRD-6334,34,F,Typical Angina,138,262,0,Normal,180,Y,1.7,Up,0
+CRD-6335,34,M,Atypical Angina,159,244,0,Normal,201,N,0.2,Flat,0
+CRD-6336,73,M,Typical Angina,134,228,1,ST-T Wave Abnormality,143,N,1.3,Up,0
+CRD-6337,40,F,Non-Anginal Pain,150,244,0,Left Ventricular Hypertrophy,185,N,1.2,Up,0
+CRD-6338,41,M,Asymptomatic,168,339,1,Left Ventricular Hypertrophy,174,Y,0.4,Up,1
+CRD-6339,54,M,Non-Anginal Pain,135,228,0,Left Ventricular Hypertrophy,179,Y,1.3,Up,0
+CRD-6340,61,F,Typical Angina,188,234,0,Normal,132,N,0.3,Flat,0
+CRD-6341,47,M,Atypical Angina,149,184,0,Normal,150,Y,0.4,Flat,0
+CRD-6342,53,M,Atypical Angina,133,254,0,Normal,161,Y,0.9,Flat,0
+CRD-6343,41,M,Non-Anginal Pain,149,209,0,Left Ventricular Hypertrophy,170,N,0.7,Up,0
+CRD-6344,32,M,Typical Angina,102,307,0,ST-T Wave Abnormality,179,N,1.6,Up,0
+CRD-6345,45,F,Asymptomatic,136,252,0,Normal,202,Y,0.4,Flat,0
+CRD-6346,71,M,Asymptomatic,124,295,0,Normal,149,N,1.3,Up,0
+CRD-6347,42,F,Asymptomatic,112,280,1,ST-T Wave Abnormality,159,N,0.8,Flat,0
+CRD-6348,42,M,Non-Anginal Pain,135,278,0,Normal,196,Y,0.3,Flat,0
+CRD-6349,42,F,Typical Angina,95,184,0,Normal,173,N,0.6,Flat,0
+CRD-6350,48,M,Asymptomatic,102,253,0,Normal,199,N,0.2,Down,0
+CRD-6351,30,F,Non-Anginal Pain,130,226,0,Normal,202,N,1.7,Flat,0
+CRD-6352,40,M,Asymptomatic,112,317,1,Normal,168,Y,0.3,Flat,1
+CRD-6353,76,F,Atypical Angina,137,278,0,Normal,174,N,0.4,Up,0
+CRD-6354,69,F,Asymptomatic,156,231,0,Left Ventricular Hypertrophy,173,N,1.9,Down,1
+CRD-6355,29,F,Atypical Angina,154,177,0,Normal,193,N,0.6,Up,0
+CRD-6356,68,M,Atypical Angina,104,216,0,ST-T Wave Abnormality,146,Y,2.1,Up,1
+CRD-6357,43,M,Non-Anginal Pain,100,206,0,ST-T Wave Abnormality,202,N,3.2,Down,0
+CRD-6358,62,F,Atypical Angina,140,226,0,Left Ventricular Hypertrophy,180,Y,0.4,Down,0
+CRD-6359,69,M,Non-Anginal Pain,127,251,0,Normal,113,Y,0.7,Flat,1
+CRD-6360,65,M,Asymptomatic,131,277,0,Normal,163,N,1.7,Flat,1
+CRD-6361,74,M,Atypical Angina,125,282,0,ST-T Wave Abnormality,128,N,2.6,Flat,1
+CRD-6362,29,F,Atypical Angina,128,244,0,Normal,198,Y,0.3,Up,0
+CRD-6363,65,M,Non-Anginal Pain,147,289,1,ST-T Wave Abnormality,157,N,1.6,Up,0
+CRD-6364,32,M,Asymptomatic,127,226,0,ST-T Wave Abnormality,202,N,0.6,Up,0
+CRD-6365,61,F,Atypical Angina,132,381,1,Left Ventricular Hypertrophy,153,N,2.3,Flat,0
+CRD-6366,32,F,Atypical Angina,119,358,0,Normal,179,N,1.4,Up,0
+CRD-6367,56,M,Atypical Angina,145,274,0,Normal,169,N,2.5,Up,0
+CRD-6368,69,F,Atypical Angina,107,261,1,ST-T Wave Abnormality,176,N,0.3,Flat,0
+CRD-6369,74,M,Asymptomatic,129,232,0,Left Ventricular Hypertrophy,145,N,0.1,Up,0
+CRD-6370,53,M,Asymptomatic,121,227,0,ST-T Wave Abnormality,185,N,1.6,Up,0
+CRD-6371,70,F,Non-Anginal Pain,133,198,0,Normal,165,N,0.6,Flat,0
+CRD-6372,39,M,Asymptomatic,157,325,1,Normal,176,Y,0.0,Flat,1
+CRD-6373,40,F,Atypical Angina,113,150,0,Left Ventricular Hypertrophy,164,N,0.0,Flat,0
+CRD-6374,43,M,Atypical Angina,110,292,0,Normal,165,N,0.0,Flat,0
+CRD-6375,48,M,Asymptomatic,115,196,0,Normal,202,Y,0.7,Up,0
+CRD-6376,30,M,Typical Angina,118,246,1,ST-T Wave Abnormality,185,N,3.2,Flat,0
+CRD-6377,32,M,Atypical Angina,120,207,1,Normal,185,N,2.9,Up,0
+CRD-6378,76,M,Typical Angina,115,292,1,Normal,171,N,0.1,Down,0
+CRD-6379,30,F,Asymptomatic,113,224,0,Normal,170,Y,1.2,Flat,0
+CRD-6380,51,F,Atypical Angina,148,300,0,Normal,186,N,0.6,Up,0
+CRD-6381,38,F,Asymptomatic,136,298,1,ST-T Wave Abnormality,189,N,0.4,Down,1
+CRD-6382,53,F,Asymptomatic,152,280,0,Normal,172,N,0.1,Down,0
+CRD-6383,33,M,Asymptomatic,169,267,0,Normal,193,Y,0.3,Flat,0
+CRD-6384,52,M,Non-Anginal Pain,103,240,0,Normal,149,N,0.6,Flat,0
+CRD-6385,30,M,Asymptomatic,136,305,1,Normal,178,Y,2.2,Flat,0
+CRD-6386,68,M,Non-Anginal Pain,109,195,0,Left Ventricular Hypertrophy,163,Y,0.1,Flat,1
+CRD-6387,63,M,Non-Anginal Pain,138,203,0,Normal,170,N,0.0,Flat,0
+CRD-6388,31,F,Asymptomatic,139,220,1,ST-T Wave Abnormality,190,N,0.1,Flat,0
+CRD-6389,30,M,Asymptomatic,143,236,0,Normal,202,Y,3.6,Down,1
+CRD-6390,47,F,Asymptomatic,126,248,0,Left Ventricular Hypertrophy,160,Y,1.5,Up,1
+CRD-6391,37,M,Atypical Angina,125,343,0,Left Ventricular Hypertrophy,187,Y,0.0,Up,0
+CRD-6392,55,M,Atypical Angina,111,233,0,Normal,184,N,3.3,Up,0
+CRD-6393,59,F,Asymptomatic,147,289,0,Normal,189,Y,0.3,Up,0
+CRD-6394,64,M,Atypical Angina,94,147,0,Normal,159,N,0.1,Up,0
+CRD-6395,68,M,Asymptomatic,146,237,0,Normal,109,N,1.2,Down,1
+CRD-6396,57,F,Non-Anginal Pain,123,272,0,Normal,179,N,0.1,Up,0
+CRD-6397,58,M,Typical Angina,127,204,0,ST-T Wave Abnormality,182,N,2.6,Up,0
+CRD-6398,74,M,Asymptomatic,163,244,1,Normal,114,Y,1.8,Down,1
+CRD-6399,70,M,Asymptomatic,108,276,0,ST-T Wave Abnormality,160,Y,0.6,Up,0
+CRD-6400,75,F,Asymptomatic,147,189,0,Normal,149,Y,1.4,Down,1
+CRD-6401,41,M,Asymptomatic,111,222,0,ST-T Wave Abnormality,146,N,0.1,Up,0
+CRD-6402,77,F,Asymptomatic,117,244,0,Normal,163,Y,0.1,Up,1
+CRD-6403,54,M,Non-Anginal Pain,121,204,0,Normal,167,N,1.3,Down,0
+CRD-6404,41,M,Non-Anginal Pain,135,245,1,Normal,179,Y,0.1,Down,0
+CRD-6405,52,F,Typical Angina,123,264,0,Normal,144,N,1.1,Flat,0
+CRD-6406,36,M,Asymptomatic,117,264,0,Normal,175,N,0.7,Flat,1
+CRD-6407,51,F,Atypical Angina,135,233,0,ST-T Wave Abnormality,164,N,0.8,Up,0
+CRD-6408,40,M,Typical Angina,137,249,0,Normal,189,N,0.1,Down,0
+CRD-6409,61,M,Non-Anginal Pain,106,187,0,Normal,187,Y,2.7,Flat,0
+CRD-6410,40,M,Non-Anginal Pain,138,214,0,ST-T Wave Abnormality,175,N,1.0,Up,0
+CRD-6411,55,M,Non-Anginal Pain,130,258,0,ST-T Wave Abnormality,170,N,1.0,Down,1
+CRD-6412,70,M,Typical Angina,121,242,0,Normal,181,N,1.4,Flat,0
+CRD-6413,46,M,Typical Angina,145,176,0,Normal,182,N,0.7,Down,0
+CRD-6414,34,F,Asymptomatic,146,225,0,Normal,202,Y,0.3,Flat,0
+CRD-6415,70,M,Asymptomatic,151,214,0,ST-T Wave Abnormality,159,Y,0.1,Down,1
+CRD-6416,31,M,Typical Angina,124,178,0,Normal,200,N,0.8,Up,0
+CRD-6417,53,F,Atypical Angina,143,263,0,ST-T Wave Abnormality,196,Y,0.4,Up,0
+CRD-6418,75,F,Non-Anginal Pain,133,237,0,Left Ventricular Hypertrophy,139,Y,0.3,Down,1
+CRD-6419,65,M,Asymptomatic,117,173,0,ST-T Wave Abnormality,141,N,2.0,Flat,1
+CRD-6420,39,M,Atypical Angina,130,331,0,ST-T Wave Abnormality,188,Y,0.8,Up,0
+CRD-6421,38,M,Typical Angina,140,359,1,Left Ventricular Hypertrophy,179,N,0.7,Flat,0
+CRD-6422,42,M,Non-Anginal Pain,186,206,0,Normal,190,Y,0.5,Up,0
+CRD-6423,30,M,Non-Anginal Pain,114,277,0,Normal,170,N,0.9,Up,0
+CRD-6424,34,M,Typical Angina,127,273,0,ST-T Wave Abnormality,178,N,0.1,Flat,0
+CRD-6425,73,M,Non-Anginal Pain,128,188,0,Normal,145,Y,0.6,Flat,0
+CRD-6426,76,M,Asymptomatic,127,209,0,Left Ventricular Hypertrophy,181,Y,0.0,Flat,1
+CRD-6427,31,M,Asymptomatic,153,305,0,Normal,169,Y,0.6,Up,0
+CRD-6428,29,M,Typical Angina,96,274,0,Normal,172,N,1.2,Up,0
+CRD-6429,51,M,Typical Angina,100,222,0,Left Ventricular Hypertrophy,159,N,0.8,Down,0
+CRD-6430,65,M,Atypical Angina,151,271,0,Left Ventricular Hypertrophy,135,N,2.3,Flat,1
+CRD-6431,31,F,Non-Anginal Pain,159,248,1,Normal,158,N,0.6,Up,0
+CRD-6432,47,M,Non-Anginal Pain,116,292,0,ST-T Wave Abnormality,192,N,0.8,Down,0
+CRD-6433,73,F,Asymptomatic,150,216,1,Normal,182,N,0.3,Up,0
+CRD-6434,32,M,Non-Anginal Pain,145,262,1,Left Ventricular Hypertrophy,168,Y,5.3,Flat,1
+CRD-6435,66,M,Typical Angina,136,281,0,Left Ventricular Hypertrophy,187,Y,1.3,Flat,0
+CRD-6436,75,F,Non-Anginal Pain,125,236,1,Left Ventricular Hypertrophy,164,N,1.5,Up,0
+CRD-6437,56,M,Non-Anginal Pain,145,256,0,ST-T Wave Abnormality,141,N,0.1,Flat,1
+CRD-6438,37,F,Non-Anginal Pain,171,283,0,Normal,174,N,0.4,Down,0
+CRD-6439,43,M,Asymptomatic,171,257,0,Left Ventricular Hypertrophy,198,N,0.8,Flat,0
+CRD-6440,73,F,Non-Anginal Pain,143,263,1,ST-T Wave Abnormality,138,N,1.1,Flat,1
+CRD-6441,72,M,Asymptomatic,132,214,0,Left Ventricular Hypertrophy,173,Y,0.8,Flat,0
+CRD-6442,46,M,Asymptomatic,128,289,0,Left Ventricular Hypertrophy,173,Y,0.7,Flat,1
+CRD-6443,38,M,Typical Angina,107,239,1,Normal,168,N,0.2,Down,0
+CRD-6444,36,M,Non-Anginal Pain,130,291,0,Normal,193,N,0.6,Up,0
+CRD-6445,48,M,Asymptomatic,116,327,0,ST-T Wave Abnormality,189,Y,1.0,Up,0
+CRD-6446,75,M,Non-Anginal Pain,127,264,0,ST-T Wave Abnormality,141,N,0.3,Flat,1
+CRD-6447,74,M,Typical Angina,138,194,0,Left Ventricular Hypertrophy,154,Y,0.4,Flat,1
+CRD-6448,33,M,Non-Anginal Pain,142,337,0,Left Ventricular Hypertrophy,173,N,0.8,Flat,0
+CRD-6449,56,F,Typical Angina,121,242,1,ST-T Wave Abnormality,181,N,2.9,Up,0
+CRD-6450,74,M,Atypical Angina,107,279,0,Left Ventricular Hypertrophy,196,N,0.8,Up,1
+CRD-6451,43,M,Non-Anginal Pain,135,239,0,Normal,155,N,0.6,Flat,0
+CRD-6452,30,M,Asymptomatic,133,170,0,Normal,156,N,0.9,Flat,0
+CRD-6453,52,F,Atypical Angina,140,173,0,Normal,189,Y,0.3,Down,0
+CRD-6454,70,M,Non-Anginal Pain,135,211,1,Normal,181,Y,1.9,Up,0
+CRD-6455,57,F,Non-Anginal Pain,101,200,0,Normal,175,N,0.5,Up,0
+CRD-6456,36,M,Typical Angina,127,187,1,ST-T Wave Abnormality,187,N,0.6,Flat,0
+CRD-6457,44,F,Atypical Angina,131,269,0,Normal,185,N,0.7,Flat,0
+CRD-6458,37,F,Non-Anginal Pain,132,147,0,Normal,202,Y,2.5,Up,0
+CRD-6459,46,F,Non-Anginal Pain,152,243,0,Normal,195,N,0.6,Down,0
+CRD-6460,42,M,Asymptomatic,146,237,1,Normal,187,N,0.7,Flat,0
+CRD-6461,36,M,Asymptomatic,130,237,0,Left Ventricular Hypertrophy,179,N,1.6,Flat,0
+CRD-6462,74,M,Atypical Angina,126,205,0,Normal,167,N,1.5,Flat,0
+CRD-6463,76,M,Atypical Angina,145,245,1,ST-T Wave Abnormality,134,Y,0.4,Flat,0
+CRD-6464,36,F,Typical Angina,150,313,0,Normal,161,N,2.4,Flat,0
+CRD-6465,71,M,Asymptomatic,103,242,0,Normal,116,Y,0.3,Up,1
+CRD-6466,76,M,Typical Angina,123,259,0,ST-T Wave Abnormality,192,N,0.3,Flat,0
+CRD-6467,31,M,Non-Anginal Pain,130,209,0,Normal,194,N,0.3,Flat,0
+CRD-6468,33,M,Atypical Angina,150,240,0,ST-T Wave Abnormality,168,N,1.0,Up,0
+CRD-6469,70,F,Asymptomatic,145,274,0,ST-T Wave Abnormality,155,Y,0.8,Flat,1
+CRD-6470,53,M,Atypical Angina,109,264,0,Normal,185,Y,0.5,Up,0
+CRD-6471,41,M,Typical Angina,125,253,0,Normal,188,N,3.0,Down,0
+CRD-6472,46,M,Asymptomatic,143,299,0,ST-T Wave Abnormality,181,N,0.6,Flat,0
+CRD-6473,73,M,Non-Anginal Pain,111,248,0,Normal,143,N,0.7,Down,0
+CRD-6474,34,M,Atypical Angina,146,208,0,Normal,172,Y,2.2,Flat,0
+CRD-6475,77,F,Atypical Angina,164,286,0,Normal,161,Y,2.0,Flat,1
+CRD-6476,50,F,Typical Angina,133,258,0,Left Ventricular Hypertrophy,161,N,1.6,Up,0
+CRD-6477,53,F,Asymptomatic,121,198,1,Normal,171,Y,0.0,Up,0
+CRD-6478,42,F,Typical Angina,95,291,0,Normal,194,N,0.2,Down,0
+CRD-6479,59,F,Asymptomatic,121,195,1,Left Ventricular Hypertrophy,171,N,0.5,Flat,0
+CRD-6480,58,F,Typical Angina,146,167,1,ST-T Wave Abnormality,187,Y,1.6,Up,0
+CRD-6481,34,M,Non-Anginal Pain,125,242,0,Normal,161,N,0.9,Up,0
+CRD-6482,66,F,Typical Angina,126,257,1,Normal,148,N,0.2,Up,0
+CRD-6483,66,M,Typical Angina,130,215,0,Normal,133,N,0.7,Flat,1
+CRD-6484,35,M,Asymptomatic,115,280,0,Normal,190,N,1.5,Down,0
+CRD-6485,40,M,Atypical Angina,116,233,0,Normal,174,N,1.5,Up,0
+CRD-6486,62,F,Asymptomatic,161,309,0,Normal,171,N,1.9,Up,0
+CRD-6487,48,M,Asymptomatic,118,136,1,Left Ventricular Hypertrophy,202,Y,0.4,Flat,0
+CRD-6488,45,M,Non-Anginal Pain,145,193,0,Left Ventricular Hypertrophy,171,Y,0.1,Down,0
+CRD-6489,54,M,Typical Angina,138,239,0,Normal,188,N,1.6,Flat,1
+CRD-6490,65,M,Asymptomatic,122,179,0,Normal,172,N,1.0,Flat,0
+CRD-6491,69,M,Asymptomatic,126,286,0,ST-T Wave Abnormality,164,N,0.8,Up,0
+CRD-6492,54,M,Typical Angina,110,256,0,Normal,165,N,1.3,Flat,1
+CRD-6493,40,F,Typical Angina,143,160,0,Normal,185,N,0.9,Down,0
+CRD-6494,69,M,Typical Angina,107,327,0,Normal,132,N,0.3,Up,0
+CRD-6495,71,F,Non-Anginal Pain,137,178,1,Left Ventricular Hypertrophy,182,N,0.1,Flat,0
+CRD-6496,51,F,Non-Anginal Pain,132,178,0,Left Ventricular Hypertrophy,165,Y,0.7,Flat,0
+CRD-6497,58,F,Non-Anginal Pain,106,301,0,Normal,153,N,0.6,Down,0
+CRD-6498,56,M,Typical Angina,153,233,1,Left Ventricular Hypertrophy,149,N,2.0,Flat,0
+CRD-6499,75,F,Typical Angina,131,237,0,Normal,176,Y,1.1,Up,0
+CRD-6500,58,F,Asymptomatic,128,291,0,ST-T Wave Abnormality,142,N,0.3,Down,1
+CRD-6501,42,M,Non-Anginal Pain,147,183,0,Normal,178,N,1.4,Up,0
+CRD-6502,29,M,Asymptomatic,138,231,0,Normal,191,Y,0.8,Flat,0
+CRD-6503,29,M,Non-Anginal Pain,122,220,0,Left Ventricular Hypertrophy,180,N,0.3,Flat,0
+CRD-6504,62,M,Atypical Angina,123,130,0,ST-T Wave Abnormality,155,N,1.8,Up,0
+CRD-6505,60,M,Atypical Angina,155,246,0,Normal,152,N,2.3,Flat,0
+CRD-6506,57,M,Asymptomatic,124,209,1,Normal,151,Y,0.2,Flat,1
+CRD-6507,68,M,Typical Angina,174,208,0,Normal,172,N,0.5,Up,0
+CRD-6508,30,M,Non-Anginal Pain,120,220,0,Normal,169,N,1.3,Up,0
+CRD-6509,65,F,Atypical Angina,108,406,0,Normal,193,Y,1.0,Flat,1
+CRD-6510,63,M,Atypical Angina,140,240,1,Left Ventricular Hypertrophy,155,N,2.1,Up,0
+CRD-6511,39,M,Non-Anginal Pain,108,204,0,Normal,164,N,3.2,Up,0
+CRD-6512,54,M,Typical Angina,108,125,0,Normal,188,Y,2.0,Down,1
+CRD-6513,77,M,Atypical Angina,112,179,0,Normal,166,N,3.1,Flat,1
+CRD-6514,34,M,Non-Anginal Pain,138,154,0,ST-T Wave Abnormality,155,Y,1.9,Down,0
+CRD-6515,50,F,Asymptomatic,117,248,0,ST-T Wave Abnormality,202,N,1.6,Up,0
+CRD-6516,65,M,Typical Angina,115,210,0,ST-T Wave Abnormality,141,N,1.4,Flat,0
+CRD-6517,77,F,Typical Angina,118,214,1,ST-T Wave Abnormality,149,Y,0.8,Flat,1
+CRD-6518,77,M,Non-Anginal Pain,138,368,0,ST-T Wave Abnormality,158,N,0.5,Down,0
+CRD-6519,54,M,Asymptomatic,128,264,1,ST-T Wave Abnormality,157,N,0.7,Up,0
+CRD-6520,74,M,Typical Angina,115,178,1,Normal,141,N,1.1,Up,0
+CRD-6521,38,M,Asymptomatic,124,186,0,Normal,180,N,2.1,Up,0
+CRD-6522,65,M,Atypical Angina,147,238,0,Normal,164,Y,2.0,Flat,1
+CRD-6523,60,M,Atypical Angina,147,252,0,ST-T Wave Abnormality,169,N,2.6,Flat,0
+CRD-6524,50,F,Non-Anginal Pain,94,125,0,Normal,176,Y,1.0,Up,0
+CRD-6525,38,M,Asymptomatic,137,155,1,Normal,192,Y,0.4,Up,0
+CRD-6526,39,M,Asymptomatic,135,204,0,Left Ventricular Hypertrophy,186,Y,0.2,Up,1
+CRD-6527,33,M,Non-Anginal Pain,155,260,0,Normal,178,N,1.3,Up,0
+CRD-6528,47,F,Non-Anginal Pain,117,324,0,Normal,176,N,2.8,Up,0
+CRD-6529,65,M,Asymptomatic,116,288,0,Normal,145,N,0.1,Flat,1
+CRD-6530,59,M,Asymptomatic,137,211,0,Normal,161,Y,0.0,Down,1
+CRD-6531,38,M,Non-Anginal Pain,140,165,1,Normal,183,N,0.8,Flat,0
+CRD-6532,55,M,Typical Angina,117,217,0,ST-T Wave Abnormality,163,Y,0.7,Down,1
+CRD-6533,29,F,Atypical Angina,122,301,0,Normal,183,N,1.3,Down,0
+CRD-6534,63,F,Asymptomatic,124,321,0,Normal,150,N,0.1,Down,0
+CRD-6535,44,F,Atypical Angina,157,263,0,Left Ventricular Hypertrophy,149,N,0.2,Up,0
+CRD-6536,51,F,Non-Anginal Pain,131,315,0,Left Ventricular Hypertrophy,166,N,0.4,Up,0
+CRD-6537,47,F,Non-Anginal Pain,96,282,0,Normal,202,N,0.6,Flat,0
+CRD-6538,67,F,Atypical Angina,137,251,0,ST-T Wave Abnormality,149,Y,0.7,Up,0
+CRD-6539,35,F,Non-Anginal Pain,118,203,0,Left Ventricular Hypertrophy,179,N,1.1,Flat,0
+CRD-6540,75,F,Typical Angina,175,201,1,Normal,201,N,0.1,Flat,0
+CRD-6541,51,M,Non-Anginal Pain,167,199,0,Left Ventricular Hypertrophy,191,Y,0.2,Flat,0
+CRD-6542,53,M,Non-Anginal Pain,106,283,0,Normal,158,Y,0.6,Up,0
+CRD-6543,66,F,Typical Angina,149,343,0,ST-T Wave Abnormality,193,N,0.1,Flat,0
+CRD-6544,71,M,Non-Anginal Pain,135,317,1,Left Ventricular Hypertrophy,131,N,2.9,Up,0
+CRD-6545,74,M,Typical Angina,149,212,0,Normal,152,N,1.5,Flat,0
+CRD-6546,59,F,Non-Anginal Pain,144,163,0,Left Ventricular Hypertrophy,132,Y,1.5,Flat,1
+CRD-6547,37,M,Asymptomatic,160,263,1,ST-T Wave Abnormality,200,N,0.1,Flat,1
+CRD-6548,42,M,Typical Angina,124,142,0,Normal,143,Y,0.7,Flat,0
+CRD-6549,72,M,Typical Angina,148,228,0,Normal,180,Y,2.0,Down,0
+CRD-6550,76,M,Atypical Angina,117,219,1,Left Ventricular Hypertrophy,177,Y,0.2,Up,1
+CRD-6551,56,M,Asymptomatic,156,202,0,Left Ventricular Hypertrophy,167,N,1.3,Flat,0
+CRD-6552,75,F,Typical Angina,154,264,0,ST-T Wave Abnormality,162,N,0.3,Flat,1
+CRD-6553,51,M,Non-Anginal Pain,127,265,0,Normal,176,Y,0.8,Up,0
+CRD-6554,67,M,Asymptomatic,143,220,1,Normal,136,Y,1.7,Flat,1
+CRD-6555,30,M,Typical Angina,128,229,0,Left Ventricular Hypertrophy,202,Y,0.9,Flat,0
+CRD-6556,51,M,Typical Angina,117,151,0,Normal,135,N,1.1,Flat,1
+CRD-6557,64,M,Asymptomatic,111,245,1,Normal,158,N,0.0,Up,1
+CRD-6558,34,F,Typical Angina,132,249,1,Normal,202,N,1.0,Up,0
+CRD-6559,48,M,Typical Angina,123,237,1,Left Ventricular Hypertrophy,159,Y,1.2,Flat,1
+CRD-6560,63,M,Asymptomatic,139,271,0,Normal,132,Y,2.1,Up,1
+CRD-6561,45,M,Typical Angina,157,195,0,Normal,176,Y,0.2,Up,1
+CRD-6562,50,M,Non-Anginal Pain,134,154,0,Left Ventricular Hypertrophy,171,N,0.1,Flat,0
+CRD-6563,44,F,Typical Angina,132,181,0,ST-T Wave Abnormality,192,N,0.1,Up,0
+CRD-6564,42,M,Non-Anginal Pain,133,318,1,Normal,174,N,1.1,Up,0
+CRD-6565,43,F,Asymptomatic,105,288,0,Left Ventricular Hypertrophy,202,N,1.3,Up,0
+CRD-6566,36,M,Asymptomatic,128,294,0,ST-T Wave Abnormality,202,Y,0.9,Flat,0
+CRD-6567,72,M,Atypical Angina,141,210,0,Normal,161,N,1.5,Up,0
+CRD-6568,68,F,Atypical Angina,135,174,1,ST-T Wave Abnormality,188,N,0.0,Flat,0
+CRD-6569,35,M,Non-Anginal Pain,126,277,0,Normal,179,N,2.6,Up,0
+CRD-6570,72,F,Atypical Angina,163,294,1,Normal,165,N,0.0,Up,0
+CRD-6571,52,M,Atypical Angina,150,148,0,Normal,166,N,0.5,Flat,0
+CRD-6572,65,F,Typical Angina,135,184,0,Normal,157,Y,0.2,Flat,0
+CRD-6573,69,M,Asymptomatic,131,212,0,Normal,134,Y,0.1,Up,0
+CRD-6574,61,F,Typical Angina,143,203,0,Left Ventricular Hypertrophy,154,N,1.0,Flat,1
+CRD-6575,37,M,Asymptomatic,117,192,0,Normal,156,N,0.4,Flat,0
+CRD-6576,49,F,Typical Angina,139,229,0,Normal,165,N,0.3,Up,0
+CRD-6577,51,M,Asymptomatic,133,230,1,Normal,168,N,0.4,Up,0
+CRD-6578,36,F,Atypical Angina,113,237,0,Normal,202,Y,0.6,Up,0
+CRD-6579,41,F,Asymptomatic,139,212,1,Left Ventricular Hypertrophy,161,N,1.2,Up,0
+CRD-6580,65,F,Non-Anginal Pain,122,298,0,ST-T Wave Abnormality,156,N,0.5,Flat,1
+CRD-6581,60,M,Typical Angina,141,167,0,Normal,143,Y,0.1,Flat,0
+CRD-6582,39,M,Non-Anginal Pain,125,299,1,Normal,143,N,0.6,Up,0
+CRD-6583,51,F,Non-Anginal Pain,125,177,0,Normal,139,Y,0.2,Flat,1
+CRD-6584,77,M,Typical Angina,144,313,0,Left Ventricular Hypertrophy,130,N,1.3,Up,0
+CRD-6585,57,M,Typical Angina,141,280,0,ST-T Wave Abnormality,153,N,0.2,Up,0
+CRD-6586,76,M,Atypical Angina,141,188,0,Left Ventricular Hypertrophy,158,N,0.0,Flat,0
+CRD-6587,29,F,Non-Anginal Pain,141,327,0,Left Ventricular Hypertrophy,189,N,1.6,Up,0
+CRD-6588,72,F,Typical Angina,147,125,0,Normal,128,Y,0.9,Up,0
+CRD-6589,29,M,Atypical Angina,131,222,0,Normal,180,N,2.6,Flat,1
+CRD-6590,70,F,Asymptomatic,118,277,0,Normal,184,Y,2.5,Flat,1
+CRD-6591,71,M,Typical Angina,109,277,0,ST-T Wave Abnormality,108,Y,0.6,Flat,0
+CRD-6592,72,F,Asymptomatic,161,336,0,Left Ventricular Hypertrophy,134,N,2.9,Up,1
+CRD-6593,66,F,Asymptomatic,134,251,0,ST-T Wave Abnormality,171,N,0.5,Up,0
+CRD-6594,35,M,Atypical Angina,156,203,0,Normal,201,N,1.5,Flat,1
+CRD-6595,47,M,Atypical Angina,129,131,0,Left Ventricular Hypertrophy,148,N,0.3,Flat,0
+CRD-6596,55,M,Atypical Angina,119,295,1,Normal,186,N,0.8,Down,0
+CRD-6597,47,M,Typical Angina,119,328,0,Normal,172,N,0.2,Flat,1
+CRD-6598,31,M,Typical Angina,139,229,0,Normal,202,N,0.2,Down,0
+CRD-6599,52,M,Atypical Angina,134,280,1,Normal,159,N,2.9,Down,0
+CRD-6600,76,M,Non-Anginal Pain,113,248,1,ST-T Wave Abnormality,180,Y,0.5,Down,1
+CRD-6601,57,M,Atypical Angina,138,286,0,Left Ventricular Hypertrophy,153,N,0.2,Down,0
+CRD-6602,47,M,Atypical Angina,116,276,1,Normal,169,Y,0.7,Flat,1
+CRD-6603,57,M,Asymptomatic,99,172,0,Left Ventricular Hypertrophy,166,Y,0.2,Flat,1
+CRD-6604,71,M,Typical Angina,128,274,0,Normal,141,N,0.8,Flat,0
+CRD-6605,77,M,Non-Anginal Pain,130,323,0,Normal,154,N,0.8,Flat,0
+CRD-6606,41,F,Atypical Angina,135,210,0,Normal,191,N,0.0,Up,0
+CRD-6607,35,M,Asymptomatic,134,178,0,ST-T Wave Abnormality,173,N,0.5,Flat,0
+CRD-6608,43,M,Asymptomatic,146,246,0,Normal,193,N,2.7,Up,0
+CRD-6609,51,F,Asymptomatic,102,179,1,Left Ventricular Hypertrophy,175,N,1.0,Flat,0
+CRD-6610,43,M,Asymptomatic,151,279,0,ST-T Wave Abnormality,175,N,0.2,Flat,1
+CRD-6611,69,M,Typical Angina,112,250,0,Normal,172,N,0.4,Flat,0
+CRD-6612,54,M,Non-Anginal Pain,119,203,1,Normal,179,N,0.6,Up,1
+CRD-6613,43,F,Asymptomatic,147,265,0,Left Ventricular Hypertrophy,202,N,0.3,Flat,0
+CRD-6614,44,F,Typical Angina,113,137,1,Normal,145,Y,0.1,Up,1
+CRD-6615,34,F,Non-Anginal Pain,94,253,0,Normal,152,N,2.7,Flat,1
+CRD-6616,41,M,Asymptomatic,126,285,0,Left Ventricular Hypertrophy,181,Y,1.3,Flat,0
+CRD-6617,32,F,Asymptomatic,133,281,0,Normal,202,N,0.4,Up,0
+CRD-6618,48,F,Non-Anginal Pain,144,237,0,Normal,168,Y,2.2,Up,0
+CRD-6619,70,M,Typical Angina,118,360,0,Left Ventricular Hypertrophy,166,N,2.6,Up,0
+CRD-6620,74,M,Non-Anginal Pain,129,256,0,ST-T Wave Abnormality,148,N,0.8,Down,1
+CRD-6621,29,M,Asymptomatic,133,309,0,Normal,202,Y,0.6,Flat,0
+CRD-6622,47,M,Asymptomatic,125,271,0,ST-T Wave Abnormality,167,Y,1.3,Flat,1
+CRD-6623,35,M,Non-Anginal Pain,143,169,0,Normal,194,Y,0.2,Flat,0
+CRD-6624,65,M,Non-Anginal Pain,147,333,0,Left Ventricular Hypertrophy,170,Y,0.7,Up,1
+CRD-6625,74,M,Asymptomatic,110,279,0,Normal,139,N,1.7,Flat,1
+CRD-6626,42,M,Non-Anginal Pain,144,218,1,Left Ventricular Hypertrophy,151,N,4.7,Down,0
+CRD-6627,29,M,Typical Angina,122,264,0,Normal,176,Y,0.2,Up,0
+CRD-6628,62,M,Atypical Angina,130,295,1,Normal,145,Y,0.1,Up,0
+CRD-6629,44,F,Atypical Angina,126,276,0,ST-T Wave Abnormality,172,N,0.2,Flat,0
+CRD-6630,69,F,Asymptomatic,128,138,0,Left Ventricular Hypertrophy,170,N,0.0,Flat,1
+CRD-6631,69,F,Asymptomatic,121,281,0,ST-T Wave Abnormality,196,Y,0.3,Up,0
+CRD-6632,29,M,Asymptomatic,126,236,1,Normal,188,N,1.0,Flat,0
+CRD-6633,76,M,Typical Angina,147,196,1,Normal,126,Y,0.8,Flat,1
+CRD-6634,62,F,Asymptomatic,131,241,0,Normal,160,N,0.5,Up,0
+CRD-6635,47,M,Asymptomatic,153,171,0,Normal,173,Y,2.5,Flat,1
+CRD-6636,60,M,Typical Angina,137,182,0,Normal,131,N,0.2,Flat,0
+CRD-6637,40,M,Atypical Angina,135,227,0,Normal,202,N,2.0,Down,0
+CRD-6638,52,M,Typical Angina,117,195,0,Normal,138,N,0.2,Down,1
+CRD-6639,70,M,Typical Angina,115,243,0,Normal,162,N,0.5,Flat,0
+CRD-6640,38,F,Non-Anginal Pain,146,301,0,Normal,176,Y,0.1,Up,0
+CRD-6641,38,M,Atypical Angina,149,195,0,Normal,191,N,0.5,Up,0
+CRD-6642,63,M,Non-Anginal Pain,122,278,0,Normal,157,N,0.2,Up,0
+CRD-6643,48,M,Atypical Angina,138,220,0,Normal,156,N,1.8,Flat,1
+CRD-6644,61,F,Typical Angina,123,212,1,Normal,173,N,1.1,Up,0
+CRD-6645,40,M,Non-Anginal Pain,138,250,1,Normal,163,N,1.3,Flat,1
+CRD-6646,72,M,Typical Angina,129,254,1,ST-T Wave Abnormality,159,N,1.1,Down,0
+CRD-6647,39,M,Asymptomatic,135,268,1,ST-T Wave Abnormality,192,N,0.2,Flat,0
+CRD-6648,71,M,Non-Anginal Pain,135,262,0,Normal,163,N,0.1,Flat,0
+CRD-6649,53,F,Asymptomatic,167,204,0,Left Ventricular Hypertrophy,129,N,0.5,Flat,1
+CRD-6650,50,M,Atypical Angina,120,269,0,Normal,167,Y,0.1,Flat,0
