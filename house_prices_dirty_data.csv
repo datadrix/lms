@@ -1,0 +1,626 @@
+House_ID,Neighborhood,House_Style,Overall_Condition,Roof_Type,Living_Area_SqFt,Bedrooms,Bathrooms,Year_Built,Lot_Area_SqFt,Garage_Cars,Central_Air,Sale_Price
+HSE-2448,Oakridge,,Poor,Gable,3018,2.0,1.0,1951,17949.0,1.0,N,"$449,505"
+HSE-2486,suburbia,,Good,hip,1886 sqft,2.0,2.0,1979,15142.0,3.0,Yes,"$369,661"
+HSE-2216,Downtown,1Story,EXCELLENT,Gable,1435,2.0,,,6160.0,1.0,N,"$323,960"
+HSE-2213,downtown,,Fair,Hip,2689 sqft,2.0,2.0,1994 yr,-100.0,1.0,Y,99999999
+HSE-2481,Hillcrest,2-Story,Good,Gable,4090,3.0,2.0,2023,5102.0,0.0,yes,"$654,950"
+HSE-2516,Hillcrest,SplitLevel,Good,Flat,"2,655",2.0,,2015,4799.0,2.0,no,485142
+HSE-2164,Hillcrest,,good,Gable,2179,3.0,2.0,2008,17370.0,0.0,Y,-50000
+HSE-2078,Downtown,1Story,,Flat,4050,3.0,2.0,1997,6186.0,1.0,no,641474
+HSE-2528,Greenwood,1-Story,Excellent,hip,4064,2.0,3.0,1972,17483.0,2.0,Yes,"$591,268.00"
+HSE-2146,Hillcrest,duplex,good,Hip,1633 sqft,3.0,,1978,-100.0,0.0,1,"$347,344"
+HSE-2266,Lakeside,2-Story,good,Hip,3140 sqft,3.0,2.0,1992,12975.0,2.0,,509701
+HSE-2032,suburbia,1-Story,,Flat,977 sqft,2.0,3.0,1988,5662.0,2.0,no,276409
+HSE-2056,Suburbia,SplitLevel,Fair,,2891,1.0,2.5,1957,3063.0,1.0,Y,"$419,316"
+HSE-2091,Suburbia,Duplex,Excellent,Gable,2348,5.0,2.5,1985 yr,11430.0,3.0,1,"$470,095"
+HSE-2558,Greenwood,1-Story,Poor,Flat,1052 sqft,3.0,2.5,1960,14646.0,3.0,1,"$268,679"
+HSE-2077,Oakridge,SplitLevel,Good,gable,3092,1.0,1.0,1985,9662.0,3.0,yes,"$493,278"
+HSE-2003,downtown,1Story,Avg,Flat,1474,2.0,2.0,2038,,1.0,Y,"$336,363"
+HSE-2369,Suburbia,SplitLevel,Excellent,Flat,3572,3.0,3.5,1977,15555.0,2.0,yes,"$560,984"
+HSE-2396,Greenwood,duplex,Fair,Hip,3846 sqft,3.0,3.5,1966,12635.0,2.0,0,"$569,053"
+HSE-2287,Lakeside,2Story,EXCELLENT,Gable,993,3.0,3.0,2003,4134.0,2.0,no,300425
+HSE-2132,,1Story,,Gable,3058 sqft,5.0,1.5,1985,16865.0,1.0,No,"$517,957"
+HSE-2149,Greenwood,1Story,Excellent,Gable,"1,529",3.0,2.0,2007,14913.0,1.0,no,"$359,968"
+HSE-2050,Greenwood,1-Story,,Flat,1824 sqft,2.0,2.0,1985,13276.0,1.0,N,"$330,884"
+HSE-2193,Suburbia  ,2Story,good,Flat,3267,3.0,2.5,2000,11572.0,1.0,N,"$518,385"
+HSE-2438,suburbia,,,Hip,3008,2.0,1.0,2014 yr,10036.0,2.0,no,-50000
+HSE-2111,downtown,SplitLevel,Fair,,3604,3.0,3.0,1953,5401.0,3.0,no,"$567,351"
+HSE-2258,Greenwood,,good,hip,3231 sqft,1.0,2.0,2015,14910.0,1.0,No,"$526,869"
+HSE-2579,Hillcrest,1-Story,Fair,Gable,1093,3.0,1.5,2038,9908.0,1.0,Yes,"$285,309"
+HSE-2555,suburbia  ,1-Story,,Hip,4146,5.0,1.0,1992,5820.0,2.0,N,"$654,626"
+HSE-2257,Lakeside,Duplex,Good,gable,,2.0,,1964,16600.0,3.0,yes,363997
+HSE-2335,Oakridge,Duplex,,Flat,3255,3.0,2.0,1983,10639.0,1.0,Y,-50000
+HSE-2262,DOWNTOWN,,,Gable,3535,4.0,2.0,2020,6387.0,2.0,N,"$597,444"
+HSE-2185,downtown,,EXCELLENT,Flat,1404,3.0,,1992,15609.0,2.0,,"$332,328"
+HSE-2555,suburbia,1-Story,,Hip,4146,5.0,1.0,1992,5820.0,2.0,N,"$654,626"
+HSE-2133,DOWNTOWN,2-Story,Good,Flat,3956,1.0,2.0,1991,9004.0,1.0,No,-50000
+HSE-2488,suburbia,SplitLevel,EXCELLENT,Hip,3999,3.0,2.5,1988,14888.0,1.0,yes,99999999
+HSE-2336,oakridge ,Duplex,EXCELLENT,hip,"2,938",1.0,,2014,13463.0,2.0,no,463343
+HSE-2110,Oakridge,duplex,Poor,Flat,1568 sqft,2.0,2.0,2018,,2.0,0,99999999
+HSE-2182,Lakeside,2-Story,good,hip,1263,1.0,3.0,1987,14653.0,2.0,,270090
+HSE-2600,,SplitLevel,Fair,hip,1325,2.0,1.5,1970,5656.0,2.0,yes,"$299,367"
+HSE-2382,Suburbia,SplitLevel,Fair,Flat,,4.0,3.0,1997,3089.0,1.0,,549772
+HSE-2040,Suburbia,SplitLevel,Good,hip,2662,4.0,3.5,,7470.0,2.0,1,"$483,649"
+HSE-2087,Suburbia,SplitLevel,Good,,4106,2.0,2.0,1958,15708.0,2.0,No,"$612,009"
+HSE-2079,Suburbia,2Story,Avg,Flat,3770,,1.0,1650,16266.0,2.0,Y,"$601,190"
+HSE-2319,,duplex,Fair,Hip,4119,3.0,,1955,4658.0,0.0,Yes,"$625,388"
+HSE-2209,oakridge ,2Story,Poor,hip,1302 sqft,-1.0,1.0,1975,8814.0,2.0,No,"$309,008"
+HSE-2261,Oakridge,,Poor,Gable,,3.0,2.0,1951,8298.0,0.0,0,"$587,831"
+HSE-2514,DOWNTOWN,1-Story,,Hip,3456,3.0,3.0,1992,17003.0,2.0,1,"$564,450"
+HSE-2079,Suburbia,2Story,Avg,Flat,3770,,1.0,1650,16266.0,2.0,Y,"$601,190"
+HSE-2345,DOWNTOWN,,,,3417,1.0,1.0,1974,16067.0,2.0,,
+HSE-2557,oakridge ,,EXCELLENT,Hip,1400,4.0,2.5,2016,15313.0,3.0,0,"$346,611"
+HSE-2282,Hillcrest,duplex,EXCELLENT,Flat,2445,4.0,1.0,1999,6222.0,2.0,Y,"$476,852"
+HSE-2011,downtown,Duplex,good,,4079,2.0,3.5,1955,4785.0,,No,576558
+HSE-2260,downtown,2Story,Avg,Flat,925,2.0,1.0,1974,,0.0,,251225
+HSE-2111,downtown,SplitLevel,Fair,,3604,3.0,3.0,1953,5401.0,3.0,no,"$567,351"
+HSE-2312,Suburbia,duplex,Excellent,hip,"3,172",1.0,1.0,1997,15605.0,1.0,No,"$494,161"
+HSE-2136,DOWNTOWN,duplex,Fair,Gable,1310 sqft,2.0,3.0,1999,11917.0,2.0,,99999999
+HSE-2435,Suburbia,1-Story,good,gable,,3.0,2.0,,2989.0,,yes,-50000
+HSE-2211,oakridge ,duplex,Poor,gable,1206,3.0,2.0,1988,2777.0,2.0,1,287880
+HSE-2031,oakridge ,1-Story,Excellent,Hip,4021,2.0,1.0,2038,17234.0,0.0,,611354
+HSE-2580,oakridge ,Duplex,Avg,gable,45000,3.0,4.0,,7425.0,2.0,1,621185
+HSE-2483,Downtown,SplitLevel,,gable,"1,140",4.0,1.0,1998,10499.0,,1,"$305,789"
+HSE-2193,Suburbia,2Story,good,Flat,3267,3.0,2.5,2000,11572.0,1.0,N,"$518,385"
+HSE-2510,Lakeside,1-Story,Good,hip,"2,470",3.0,2.5,2001,15628.0,0.0,no,"$428,718.00"
+HSE-2589,Hillcrest,1-Story,Poor,Gable,-450,3.0,2.0,1973,8261.0,2.0,,249410
+HSE-2301,DOWNTOWN,1-Story,EXCELLENT,Hip,2342,3.0,2.0,1962,,2.0,no,430496
+HSE-2057,Oakridge,duplex,Poor,Flat,873,4.0,2.0,1960,12927.0,2.0,yes,270265
+HSE-2197,Suburbia,SplitLevel,Good,Hip,1359,3.0,1.0,1650,11460.0,0.0,Y,"$304,298"
+HSE-2536,,duplex,,Gable,"2,808",2.0,2.5,,10758.0,2.0,1,"$484,451.00"
+HSE-2236,downtown,2Story,good,Hip,2889,4.0,1.0,2012,17758.0,3.0,0,"$522,335.00"
+HSE-2273,Downtown,duplex,EXCELLENT,Hip,3825,4.0,1.0,1951,7841.0,1.0,,99999999
+HSE-2025,Hillcrest,2Story,good,hip,1708,4.0,4.0,2038,,2.0,0,"$395,439"
+HSE-2083,Hillcrest,1Story,Good,,,3.0,,2004,6842.0,1.0,no,"$455,607"
+HSE-2159,downtown,2Story,Fair,,3200,2.0,1.5,1952,3641.0,0.0,0,"$507,086.00"
+HSE-2544,Suburbia,1Story,EXCELLENT,hip,3074,2.0,1.0,,17531.0,1.0,,487205
+HSE-2221,Lakeside,duplex,Fair,,2486,3.0,3.0,1955,12675.0,0.0,0,-50000
+HSE-2593,oakridge ,1-Story,good,hip,3052,4.0,2.0,2011,4477.0,3.0,no,545249
+HSE-2071,Oakridge,1-Story,Excellent,,45000,2.0,1.0,,10270.0,2.0,Y,"$279,848"
+HSE-2358,Downtown,1-Story,Avg,Flat,4189,3.0,1.0,1991,9235.0,3.0,1,"$628,363"
+HSE-2513,DOWNTOWN,1-Story,Avg,,961 sqft,1.0,1.0,1993 yr,-100.0,2.0,0,253267
+HSE-2370,downtown,2-Story,good,Flat,,3.0,1.5,1971,10814.0,2.0,0,"$573,150"
+HSE-2061,Downtown,2-Story,,gable,2092,3.0,3.5,2025,8604.0,2.0,Y,"$436,710"
+HSE-2399,DOWNTOWN,duplex,Avg,Gable,1436,-1.0,-1.0,2023,3156.0,2.0,yes,"$323,428"
+HSE-2406,Suburbia,1Story,Good,hip,2489,2.0,2.0,1997,17826.0,2.0,No,"$421,587.00"
+HSE-2210,Lakeside,2-Story,Excellent,hip,970,1.0,1.0,1997,5115.0,2.0,0,265225
+HSE-2595,DOWNTOWN,duplex,good,hip,"2,981",4.0,1.0,1958,11091.0,2.0,No,482187
+HSE-2451,Downtown,Duplex,Good,Hip,,5.0,3.0,,7978.0,0.0,1,"$602,088"
+HSE-2560,Hillcrest,Duplex,Avg,hip,1953,2.0,1.5,1967,13103.0,0.0,1,334083
+HSE-2175,,2Story,Avg,Gable,2241 sqft,2.0,2.5,2020,9042.0,-1.0,0,416724
+HSE-2351,Hillcrest,Duplex,Excellent,,1341,4.0,2.0,2025,15377.0,0.0,No,"$335,940.00"
+HSE-2251,Lakeside,duplex,Excellent,Hip,3165,1.0,1.5,1951,3566.0,1.0,Y,461218
+HSE-2302,,1-Story,,Hip,"2,273",3.0,2.0,2019,10015.0,1.0,N,448373
+HSE-2030,downtown,2Story,EXCELLENT,,2015,4.0,1.5,1986,-100.0,3.0,no,99999999
+HSE-2571,Oakridge,2Story,Excellent,Gable,1453,,2.5,1973,4380.0,2.0,0,296290
+HSE-2102,Lakeside,2Story,,Flat,2553 sqft,6.0,1.0,1969,5323.0,2.0,no,
+HSE-2219,Downtown,duplex,Excellent,Hip,1356,1.0,3.0,,13732.0,1.0,yes,"$291,587"
+HSE-2293,Downtown,1Story,Poor,,"2,421",3.0,1.0,1979,10859.0,4.0,,425228
+HSE-2275,downtown,1Story,Good,Hip,1224,4.0,2.0,2010,13302.0,2.0,No,340015
+HSE-2418,suburbia,Duplex,,Flat,1322 sqft,2.0,-1.0,2004,13332.0,1.0,no,"$291,486"
+HSE-2272,Suburbia,Duplex,good,gable,3935,4.0,2.0,2013,4576.0,-1.0,,623331
+HSE-2204,Lakeside,duplex,good,gable,1581,1.0,2.5,1993,16230.0,1.0,no,300373
+HSE-2535,suburbia,Duplex,Good,gable,1718,3.0,2.0,1996,14546.0,2.0,,351447
+HSE-2422,Oakridge,2-Story,Poor,gable,3025,6.0,2.0,1960,12573.0,1.0,Y,"$529,582"
+HSE-2285,DOWNTOWN,2Story,Poor,hip,1328 sqft,3.0,2.0,1995,,3.0,yes,324634
+HSE-2232,downtown,Duplex,Good,Hip,1417 sqft,3.0,3.5,1972 yr,13801.0,2.0,Yes,"$327,601"
+HSE-2082,DOWNTOWN,duplex,Avg,Hip,1891,3.0,2.0,2022,-100.0,1.0,0,397086
+HSE-2341,suburbia,2Story,Good,hip,1461,4.0,2.0,1964 yr,8063.0,0.0,0,"$366,594"
+HSE-2110,Oakridge,duplex,Poor,Flat,1568 sqft,2.0,2.0,2018,,2.0,0,99999999
+HSE-2444,suburbia,1-Story,Excellent,hip,,4.0,1.0,,-100.0,1.0,0,"$546,257"
+HSE-2228,Downtown,duplex,EXCELLENT,hip,958,3.0,-1.0,1995,12898.0,1.0,No,284559
+HSE-2064,Downtown,duplex,Avg,Flat,1411,5.0,3.0,1970,10514.0,2.0,0,359341
+HSE-2156,Hillcrest,,Excellent,gable,986 sqft,3.0,2.0,1973,16089.0,2.0,no,273799
+HSE-2073,Lakeside,,Avg,Hip,1660,2.0,2.5,,12311.0,2.0,no,"$315,813"
+HSE-2383,Downtown,2-Story,,Hip,2601 sqft,1.0,2.5,2020,-100.0,2.0,No,457435
+HSE-2584,suburbia,SplitLevel,Poor,Gable,,4.0,2.5,1956,7675.0,1.0,,"$425,494"
+HSE-2119,Oakridge,2-Story,EXCELLENT,hip,1557,3.0,3.0,1961,12454.0,2.0,N,301772
+HSE-2585,Downtown,2-Story,Fair,Gable,891,4.0,2.0,1976,5675.0,2.0,N,"$269,327.00"
+HSE-2311,Downtown,SplitLevel,Excellent,Flat,3530 sqft,5.0,1.0,2009,6357.0,,,609982
+HSE-2581,suburbia,Duplex,,gable,822 sqft,1.0,3.0,1983,8762.0,1.0,Y,206175
+HSE-2212,Downtown,Duplex,Poor,Gable,1599,3.0,2.0,2021,10706.0,0.0,N,"$380,635"
+HSE-2141,oakridge ,2-Story,good,Flat,1266,4.0,,2008,9339.0,2.0,no,333329
+HSE-2574,Downtown,,Avg,hip,2654,5.0,2.0,2003,17057.0,1.0,N,
+HSE-2229,downtown,,,,,2.0,2.5,1995 yr,10966.0,2.0,no,390518
+HSE-2413,Downtown,1Story,EXCELLENT,,4060,5.0,3.0,,4845.0,3.0,no,"$680,118"
+HSE-2189,Hillcrest,SplitLevel,Excellent,Hip,1031,2.0,3.0,1981,-100.0,1.0,No,"$236,781"
+HSE-2515,Hillcrest,2-Story,EXCELLENT,gable,2935,,2.5,1985,4191.0,2.0,,"$489,771"
+HSE-2470,downtown,1-Story,EXCELLENT,Hip,3701,1.0,2.0,,-100.0,0.0,0,553895
+HSE-2007,,2Story,,gable,2253,4.0,3.0,2009,10685.0,1.0,Y,"$465,071"
+HSE-2105,Hillcrest,2Story,Excellent,hip,3438,4.0,3.5,1992,-100.0,3.0,Y,571390
+HSE-2115,Suburbia,2Story,Good,Hip,2396 sqft,4.0,2.0,1650,14765.0,1.0,no,430174
+HSE-2478,oakridge ,,,gable,3217,2.0,2.5,,16743.0,1.0,1,99999999
+HSE-2497,Oakridge,2Story,Fair,gable,1694 sqft,3.0,4.0,1975,5795.0,2.0,,355652
+HSE-2495,Oakridge,1Story,good,Gable,2089,2.0,2.0,2011,14089.0,3.0,,
+HSE-2569,downtown,2-Story,Avg,hip,"3,347",3.0,1.5,1977 yr,4570.0,0.0,,"$566,052"
+HSE-2429,Greenwood,1-Story,Avg,gable,942,1.0,1.5,2005,5527.0,2.0,Yes,260557
+HSE-2305,Suburbia,SplitLevel,Excellent,Hip,3178 sqft,2.0,2.0,2025,5864.0,2.0,Yes,"$523,960"
+HSE-2416,suburbia,duplex,EXCELLENT,Hip,3184,4.0,1.0,2024,3562.0,1.0,no,559146
+HSE-2400,Oakridge,2-Story,,gable,2874,,2.0,1980,11200.0,2.0,1,495696
+HSE-2291,Greenwood,SplitLevel,Avg,gable,,,,2012,5041.0,2.0,Yes,418187
+HSE-2559,Oakridge,2Story,Excellent,gable,1734,2.0,1.0,2005,4685.0,1.0,N,333185
+HSE-2178,,Duplex,good,,2722,3.0,2.5,1958,15321.0,2.0,Yes,430743
+HSE-2474,oakridge ,1-Story,Good,Gable,3218,4.0,3.5,2038,12509.0,1.0,yes,"$561,698"
+HSE-2043,,duplex,Avg,gable,"1,725",2.0,2.5,1985,15513.0,2.0,1,"$324,914"
+HSE-2074,Lakeside,1Story,Avg,Gable,2970,3.0,2.0,1951,13573.0,1.0,Yes,462699
+HSE-2542,suburbia,duplex,Poor,Hip,1235,2.0,,2021,15237.0,1.0,no,99999999
+HSE-2067,downtown,SplitLevel,Excellent,gable,4068,2.0,2.0,2020,7995.0,2.0,,648232
+HSE-2012,Lakeside,1Story,Excellent,Gable,3889 sqft,2.0,2.0,2023,9007.0,1.0,yes,"$617,634"
+HSE-2333,suburbia,1-Story,good,,3913,5.0,2.0,1958,11643.0,-1.0,No,"$598,508"
+HSE-2245,DOWNTOWN,1Story,good,gable,3456 sqft,3.0,2.0,1960,14981.0,2.0,N,"$554,719"
+HSE-2549,Lakeside,Duplex,,,980 sqft,3.0,2.5,1975,4683.0,1.0,yes,
+HSE-2200,Greenwood,2Story,Poor,Hip,"1,867",3.0,2.5,2025,17451.0,2.0,1,"$381,313"
+HSE-2084,Greenwood,duplex,Fair,gable,2448,2.0,1.0,2009,4626.0,2.0,0,"$433,014.00"
+HSE-2445,DOWNTOWN,,,hip,,2.0,,2020,4163.0,2.0,N,"$292,932"
+HSE-2364,Downtown,duplex,Fair,gable,1494,2.0,2.0,1967,7302.0,2.0,Y,"$317,731"
+HSE-2080,oakridge ,2Story,Excellent,,45000,4.0,1.0,1974,5448.0,1.0,yes,"$405,612"
+HSE-2024,suburbia,1-Story,EXCELLENT,gable,2329,-1.0,3.0,2003,5533.0,2.0,0,"$450,625"
+HSE-2391,suburbia,SplitLevel,good,Hip,2328,2.0,2.0,1965,10349.0,1.0,No,377903
+HSE-2306,Oakridge,1Story,Fair,Flat,2157 sqft,4.0,2.0,1971,5369.0,2.0,no,397532
+HSE-2166,Oakridge,2Story,Excellent,,3005,,3.0,2005,12979.0,1.0,Y,"$533,141"
+HSE-2031,oakridge ,1-Story,Excellent,Hip,4021,2.0,1.0,2038,17234.0,0.0,,611354
+HSE-2337,Downtown,1-Story,Poor,,"3,755",1.0,2.5,1998 yr,4061.0,2.0,yes,-50000
+HSE-2214,downtown,Duplex,Fair,Hip,"2,166",2.0,2.0,1977,-100.0,1.0,no,"$364,527"
+HSE-2138,Oakridge,1Story,Excellent,gable,3440,5.0,1.5,1978,12858.0,-1.0,N,"$579,942.00"
+HSE-2564,Lakeside,2Story,Excellent,gable,2466,2.0,4.0,1958,11155.0,1.0,no,391293
+HSE-2546,,1-Story,Fair,gable,831 sqft,3.0,2.5,2006,6454.0,4.0,yes,"$286,916"
+HSE-2177,Downtown,1-Story,,Flat,1913,3.0,2.5,1977,4103.0,1.0,Y,349728
+HSE-2010,suburbia,,Good,hip,4054,3.0,2.0,2025,6394.0,2.0,yes,"$662,896"
+HSE-2408,Downtown,2-Story,Good,hip,1326,3.0,2.0,2024,9969.0,0.0,yes,331191
+HSE-2239,oakridge ,2Story,Fair,Flat,2520,2.0,1.0,,15375.0,2.0,no,416170
+HSE-2409,DOWNTOWN,,Avg,Gable,2768 sqft,2.0,2.5,1993,8590.0,0.0,0,462642
+HSE-2056,Suburbia,SplitLevel,Fair,,2891,1.0,2.5,1957,3063.0,1.0,Y,"$419,316"
+HSE-2269,Suburbia,1Story,Excellent,gable,3116,3.0,2.0,1979 yr,14339.0,2.0,N,
+HSE-2085,suburbia,2Story,Good,gable,2412,3.0,1.0,,3925.0,2.0,No,438149
+HSE-2292,Oakridge,duplex,Excellent,gable,1486,4.0,3.0,1952,17946.0,2.0,Y,
+HSE-2313,Oakridge,2-Story,Poor,Flat,3728,1.0,3.0,1971,9876.0,3.0,no,"$554,023"
+HSE-2321,Lakeside,duplex,Poor,,-450,3.0,1.0,,6104.0,1.0,0,"$276,459"
+HSE-2404,Hillcrest,duplex,Excellent,Gable,2132 sqft,3.0,3.0,2002,9335.0,2.0,0,"$399,355"
+HSE-2011,downtown,Duplex,good,,4079,2.0,3.5,1955,4785.0,,No,576558
+HSE-2248,,1Story,Avg,Gable,3587 sqft,2.0,4.0,1968,-100.0,4.0,Y,"$545,493"
+HSE-2507,Greenwood,1-Story,Poor,gable,1873,3.0,3.0,1956,5935.0,2.0,no,"$366,419.00"
+HSE-2300,DOWNTOWN,SplitLevel,,gable,2115,3.0,1.0,1997,11129.0,2.0,No,399161
+HSE-2154,Oakridge,SplitLevel,Good,Hip,3056,2.0,2.0,2010,9181.0,2.0,,"$495,007.00"
+HSE-2076,Oakridge,1-Story,good,Hip,2044,5.0,4.0,2021,16227.0,-1.0,1,"$423,108"
+HSE-2093,oakridge ,2-Story,good,Hip,3455 sqft,3.0,1.5,1997,3272.0,4.0,,549640
+HSE-2322,Greenwood,2-Story,Good,gable,"1,215",4.0,1.5,2018,11271.0,0.0,0,"$325,647"
+HSE-2069,Downtown,,good,Flat,45000,2.0,2.0,1994,-100.0,2.0,Yes,"$431,492"
+HSE-2016,oakridge ,SplitLevel,Poor,Flat,3734,5.0,2.5,1993,16221.0,1.0,Y,621064
+HSE-2381,Downtown,,Fair,Flat,"4,042",1.0,1.5,1963,13950.0,0.0,yes,"$558,366"
+HSE-2205,DOWNTOWN,2-Story,Fair,hip,2075,4.0,2.0,2005,5102.0,2.0,Yes,429904
+HSE-2089,Oakridge,2-Story,Good,Hip,2117,4.0,2.0,1993,7260.0,1.0,Y,"$423,470"
+HSE-2523,Lakeside,1-Story,Excellent,hip,1743,4.0,1.5,2002,3908.0,2.0,no,"$372,437.00"
+HSE-2118,DOWNTOWN,2-Story,Poor,Gable,"2,393",2.0,2.0,1956,12132.0,0.0,No,396299
+HSE-2417,Hillcrest,2-Story,Excellent,gable,981 sqft,2.0,3.5,1985 yr,5589.0,0.0,1,"$273,631"
+HSE-2442,Downtown,duplex,good,Hip,2072,4.0,1.0,1978,6711.0,-1.0,Yes,"$415,014.00"
+HSE-2034,Suburbia,2-Story,,,,4.0,1.5,1967 yr,6305.0,1.0,No,507448
+HSE-2001,Lakeside,,Avg,Hip,3521,1.0,2.0,2017,12514.0,2.0,No,570587
+HSE-2213,downtown,,Fair,Hip,2689 sqft,2.0,2.0,1994 yr,-100.0,1.0,Y,99999999
+HSE-2334,Suburbia,,good,,1989,5.0,2.0,2007,16334.0,1.0,no,428998
+HSE-2375,Lakeside,Duplex,Fair,hip,1711 sqft,4.0,3.5,1998,7656.0,1.0,1,"$359,118"
+HSE-2361,Oakridge,1Story,Poor,,2492,5.0,1.5,2016,2709.0,1.0,Y,"$486,357"
+HSE-2453,Lakeside,duplex,EXCELLENT,Hip,"4,030",4.0,1.5,,13165.0,1.0,0,630138
+HSE-2583,Suburbia,Duplex,Poor,hip,881,2.0,1.5,2038,13489.0,0.0,,"$267,903"
+HSE-2023,Downtown,Duplex,Excellent,Gable,"3,241",3.0,2.0,2010,3348.0,2.0,Y,99999999
+HSE-2480,DOWNTOWN,Duplex,Poor,gable,3233 sqft,4.0,2.0,1982,9619.0,2.0,1,"$557,836"
+HSE-2117,Oakridge,2Story,EXCELLENT,hip,3842,1.0,2.5,1980,5472.0,2.0,N,558875
+HSE-2090,Downtown,2Story,,,1769,2.0,2.0,1650,17725.0,2.0,yes,340696
+HSE-2183,Oakridge,1Story,EXCELLENT,hip,2675,2.0,2.5,1973,5424.0,2.0,yes,"$431,812"
+HSE-2249,suburbia,2Story,good,Flat,"1,389",3.0,2.0,1985 yr,15894.0,0.0,1,312149
+HSE-2500,Suburbia,2-Story,good,Flat,2432,1.0,,1950,15540.0,2.0,N,"$387,096"
+HSE-2019,suburbia,1-Story,EXCELLENT,Gable,1886,1.0,3.5,1979,11039.0,1.0,N,"$350,844"
+HSE-2342,Oakridge,1Story,Poor,Hip,1904,2.0,2.5,1956,5642.0,2.0,Y,"$331,553"
+HSE-2389,Downtown,2-Story,Poor,gable,3376,2.0,1.5,1962,17437.0,0.0,no,-50000
+HSE-2145,suburbia,SplitLevel,Good,,"1,239",2.0,1.5,1955,17256.0,1.0,0,"$265,563"
+HSE-2449,Greenwood,duplex,Good,,3587,3.0,3.0,1996,11363.0,2.0,Yes,560695
+HSE-2299,,duplex,EXCELLENT,Gable,,4.0,2.5,1650,5080.0,2.0,1,"$515,557"
+HSE-2591,downtown,Duplex,,Flat,3569 sqft,,3.0,1985,11879.0,2.0,1,560203
+HSE-2534,Oakridge,,Avg,gable,4085,5.0,1.5,2011,10997.0,-1.0,No,"$673,706"
+HSE-2276,downtown,2-Story,Fair,Gable,3993 sqft,2.0,2.5,1988,11163.0,1.0,No,613979
+HSE-2265,,Duplex,Fair,hip,3946,2.0,3.0,2038,,2.0,0,
+HSE-2368,,2Story,EXCELLENT,,2614 sqft,4.0,4.0,1991,,2.0,No,492558
+HSE-2437,downtown,,Avg,hip,3177,2.0,1.0,2023,11883.0,1.0,1,99999999
+HSE-2168,Greenwood,2Story,Fair,Gable,2753,4.0,3.5,2012 yr,2504.0,1.0,Yes,498423
+HSE-2055,Lakeside,duplex,,Hip,1183,3.0,1.5,1999,17642.0,2.0,no,314050
+HSE-2290,Hillcrest,2-Story,EXCELLENT,Gable,2563,3.0,4.0,1963,11847.0,1.0,no,-50000
+HSE-2047,Downtown,2-Story,EXCELLENT,Hip,3025 sqft,3.0,2.0,2038,17905.0,1.0,no,"$504,180"
+HSE-2094,DOWNTOWN,2Story,Fair,Gable,3098,2.0,2.0,1950,13323.0,0.0,,454873
+HSE-2288,Suburbia,1-Story,Avg,gable,1856 sqft,2.0,1.5,1977,4153.0,1.0,,"$336,085"
+HSE-2421,oakridge ,SplitLevel,Excellent,Flat,,4.0,2.5,1975,11101.0,1.0,yes,"$351,812"
+HSE-2109,DOWNTOWN,duplex,Excellent,Hip,2479,2.0,1.5,1980,4321.0,3.0,0,"$420,340"
+HSE-2297,Hillcrest,1-Story,EXCELLENT,Hip,2917,3.0,3.0,1972,13742.0,2.0,N,"$468,390"
+HSE-2196,Greenwood,duplex,,Flat,3823 sqft,3.0,2.0,2011,4672.0,2.0,Y,"$605,542"
+HSE-2593,oakridge   ,1-Story,good,hip,3052,4.0,2.0,2011,4477.0,3.0,no,545249
+HSE-2518,downtown,1-Story,Avg,Gable,954,4.0,1.0,1982,11179.0,2.0,1,277664
+HSE-2596,Oakridge,,EXCELLENT,hip,3987,6.0,1.0,2025,11008.0,2.0,no,"$662,584"
+HSE-2365,DOWNTOWN,Duplex,Avg,gable,2765,4.0,1.5,1976,9635.0,1.0,yes,"$488,799"
+HSE-2415,Suburbia,2Story,Excellent,hip,2362,2.0,1.5,,5978.0,1.0,1,"$429,474"
+HSE-2008,,,Fair,Gable,2609,4.0,1.0,1955,16771.0,,No,467285
+HSE-2420,oakridge ,SplitLevel,Poor,Hip,1409 sqft,4.0,2.0,1963,-100.0,1.0,1,
+HSE-2431,oakridge ,1-Story,Good,Flat,3447 sqft,1.0,2.5,1985 yr,6759.0,,Y,"$519,800"
+HSE-2330,Downtown,1-Story,Poor,,45000,4.0,3.5,1994,16982.0,2.0,1,631205
+HSE-2235,downtown,duplex,good,hip,1350,3.0,2.0,1978,7255.0,2.0,yes,304848
+HSE-2279,,2Story,good,Gable,2701 sqft,5.0,2.0,1977,6858.0,2.0,0,
+HSE-2512,Downtown,1-Story,Poor,hip,3656,4.0,1.0,1968,,2.0,0,"$594,860.00"
+HSE-2070,suburbia,SplitLevel,EXCELLENT,Hip,1454,4.0,-1.0,2038,7351.0,,No,331722
+HSE-2440,Lakeside  ,,Good,Flat,1255,3.0,2.0,1976,8427.0,1.0,No,"$293,876"
+HSE-2440,Lakeside,,Good,Flat,1255,3.0,2.0,1976,8427.0,1.0,No,"$293,876"
+HSE-2303,,duplex,good,Gable,"2,867",2.0,1.0,2022,8503.0,1.0,N,511625
+HSE-2498,Hillcrest,Duplex,good,gable,1651 sqft,3.0,1.0,1972,14925.0,1.0,no,"$343,101"
+HSE-2250,suburbia,2Story,Avg,hip,"3,926",4.0,1.5,1984,3608.0,4.0,Yes,627747
+HSE-2278,Suburbia,2-Story,Poor,Gable,2175,2.0,3.0,2022,12635.0,2.0,No,434136
+HSE-2150,oakridge ,1-Story,,Hip,1128,2.0,2.0,2008,13960.0,2.0,,272255
+HSE-2125,downtown,2-Story,Good,Gable,1686,3.0,1.5,1981,,0.0,0,340031
+HSE-2466,,Duplex,Poor,hip,,2.0,1.0,1650,9158.0,2.0,yes,"$413,457"
+HSE-2506,Downtown,duplex,good,hip,1844,3.0,2.0,1976,,2.0,Yes,"$360,390"
+HSE-2186,Hillcrest,1-Story,Poor,Flat,-450,2.0,2.0,2018,13403.0,2.0,No,99999999
+HSE-2463,downtown,Duplex,Poor,Hip,3610,4.0,1.0,1650,5458.0,1.0,No,99999999
+HSE-2317,oakridge ,2Story,Poor,hip,1550,3.0,2.5,1998,7295.0,0.0,0,"$328,860"
+HSE-2235,downtown,duplex,good,hip,1350,3.0,2.0,1978,7255.0,2.0,yes,304848
+HSE-2575,oakridge ,duplex,good,gable,"4,127",3.0,,1997 yr,4975.0,0.0,no,99999999
+HSE-2494,Hillcrest,duplex,Poor,,3255,3.0,1.0,2010,3223.0,2.0,Y,"$549,106"
+HSE-2142,Oakridge,Duplex,Avg,hip,2364,4.0,3.0,1960,8536.0,0.0,Y,"$425,961"
+HSE-2020,downtown,2Story,good,,,5.0,2.0,,11647.0,3.0,1,"$615,763"
+HSE-2173,Oakridge,1-Story,good,Flat,3703,2.0,2.0,1980,8103.0,2.0,No,"$569,903"
+HSE-2491,downtown,2Story,Poor,Flat,2349,3.0,2.0,1999,12167.0,2.0,yes,"$429,487"
+HSE-2530,Hillcrest,2Story,Avg,,1045 sqft,4.0,2.0,1969,3748.0,2.0,0,261224
+HSE-2026,DOWNTOWN,1-Story,good,Hip,3189,3.0,2.0,,6075.0,2.0,,"$509,296"
+HSE-2410,Lakeside,duplex,EXCELLENT,gable,2341,4.0,3.0,1995,9313.0,0.0,yes,425312
+HSE-2482,,2-Story,Avg,,"3,845",1.0,3.0,1985,17153.0,0.0,,"$580,391"
+HSE-2378,DOWNTOWN,,,Gable,1172,2.0,2.0,2014,2704.0,2.0,no,"$296,497"
+HSE-2323,Greenwood,SplitLevel,Excellent,Hip,3198 sqft,3.0,1.0,2008,,2.0,1,"$555,275"
+HSE-2246,Lakeside,SplitLevel,Avg,Gable,45000,2.0,2.0,1978,11716.0,2.0,N,596467
+HSE-2540,Oakridge,2Story,,Flat,1166,1.0,1.0,1977,13999.0,0.0,N,"$234,853"
+HSE-2155,,SplitLevel,,Hip,,4.0,3.0,2023,9244.0,0.0,0,
+HSE-2127,,SplitLevel,good,gable,"1,025",3.0,1.5,1971 yr,13535.0,3.0,0,301178
+HSE-2119,Oakridge,2-Story,EXCELLENT,hip,1557,3.0,3.0,1961,12454.0,2.0,N,301772
+HSE-2114,oakridge ,1Story,good,,1911,1.0,2.0,1650,3674.0,2.0,0,359427
+HSE-2174,downtown,Duplex,,gable,,3.0,1.0,2038,11678.0,1.0,1,-50000
+HSE-2058,suburbia,1Story,,gable,"3,993",1.0,2.5,1964,2642.0,2.0,no,"$557,446.00"
+HSE-2350,Lakeside,duplex,good,Flat,2978 sqft,3.0,2.0,2019,17818.0,-1.0,1,"$540,330"
+HSE-2223,Hillcrest,SplitLevel,,gable,3098,1.0,2.0,1969,9845.0,1.0,no,
+HSE-2281,Downtown,,Excellent,Flat,2517,1.0,2.0,1964,14801.0,2.0,yes,"$415,996"
+HSE-2018,Greenwood,Duplex,Poor,Flat,4180,1.0,2.0,2017,6435.0,3.0,0,"$612,661"
+HSE-2405,Hillcrest,2-Story,,gable,1942,2.0,2.0,1952,3931.0,1.0,No,337509
+HSE-2256,DOWNTOWN,Duplex,Poor,Hip,3002 sqft,3.0,2.0,2020,6771.0,3.0,no,"$535,541"
+HSE-2332,,Duplex,good,Gable,3329,-1.0,1.0,,6393.0,1.0,no,531036
+HSE-2598,downtown,2Story,good,gable,3935 sqft,4.0,1.5,1985,7876.0,0.0,Yes,"$628,357"
+HSE-2191,Downtown,1Story,,gable,"2,552",1.0,,1973,8386.0,1.0,Yes,412977
+HSE-2347,Oakridge,duplex,Excellent,gable,3162,4.0,1.5,1983,3023.0,1.0,1,"$525,679"
+HSE-2548,Hillcrest,SplitLevel,Fair,Gable,,4.0,1.0,1983,7318.0,2.0,,561886
+HSE-2552,Oakridge,1Story,Poor,hip,2113,2.0,1.0,1961,6550.0,3.0,0,"$351,929"
+HSE-2095,DOWNTOWN,,Fair,gable,1918 sqft,4.0,2.5,2001,,,0,"$399,519.00"
+HSE-2181,Greenwood,duplex,Fair,,4140,3.0,1.0,2002,,3.0,no,"$661,218"
+HSE-2597,Oakridge,duplex,Avg,Gable,45000,3.0,1.0,1956,8986.0,2.0,0,590257
+HSE-2376,Suburbia,SplitLevel,,hip,1542,6.0,3.0,1980,14413.0,3.0,0,367348
+HSE-2357,suburbia,2-Story,Avg,,1449,,,1650,7455.0,3.0,yes,"$309,619"
+HSE-2339,Hillcrest,2Story,Excellent,gable,,4.0,-1.0,2014,4502.0,3.0,,430680
+HSE-2006,,,Fair,gable,813,4.0,2.0,1967,15690.0,1.0,Y,-50000
+HSE-2046,DOWNTOWN,SplitLevel,,Gable,2283 sqft,3.0,3.0,1650,12058.0,,Y,
+HSE-2320,oakridge ,1-Story,,Hip,-450,5.0,1.0,1985,11047.0,2.0,,-50000
+HSE-2424,Oakridge,Duplex,,hip,1550,4.0,1.0,1650,10233.0,2.0,No,363608
+HSE-2285,DOWNTOWN,2Story,Poor,hip,1328 sqft,3.0,2.0,1995,,3.0,yes,324634
+HSE-2017,,,Excellent,hip,808,3.0,3.0,2038,7391.0,2.0,Yes,"$249,607"
+HSE-2049,downtown,2Story,Good,gable,1741,5.0,-1.0,1981,5579.0,2.0,Y,378527
+HSE-2078,Downtown,1Story,,Flat,4050,3.0,2.0,1997,6186.0,1.0,no,641474
+HSE-2570,Lakeside,Duplex,Good,Hip,3546 sqft,4.0,1.5,1650,12074.0,1.0,1,"$586,292"
+HSE-2004,suburbia,SplitLevel,EXCELLENT,gable,"2,181",3.0,3.0,2023,11604.0,3.0,No,"$430,882"
+HSE-2355,Oakridge,,Poor,gable,"1,694",4.0,2.5,2009,8570.0,2.0,Yes,359953
+HSE-2328,Lakeside,1-Story,Poor,Gable,2735 sqft,3.0,2.0,2024,4791.0,2.0,yes,483584
+HSE-2590,suburbia,1-Story,good,,974,2.0,4.0,,15482.0,2.0,Yes,"$255,380"
+HSE-2394,Hillcrest,1-Story,EXCELLENT,Hip,-450,6.0,2.0,2021,11700.0,2.0,No,"$656,221"
+HSE-2538,Lakeside,SplitLevel,Excellent,Flat,2141,3.0,2.5,,7628.0,2.0,N,"$386,086"
+HSE-2329,Suburbia,1-Story,EXCELLENT,,3386 sqft,4.0,2.5,2008,4172.0,2.0,,569024
+HSE-2226,Lakeside,SplitLevel,Excellent,Hip,"1,202",2.0,1.0,1969,9813.0,1.0,Yes,"$282,207"
+HSE-2027,Oakridge,,Excellent,hip,-450,2.0,2.5,2004 yr,5075.0,0.0,1,427254
+HSE-2519,,,,Gable,,,3.5,1962 yr,10501.0,1.0,yes,
+HSE-2264,suburbia,,,,2675,3.0,1.5,1961,4173.0,2.0,No,"$443,380"
+HSE-2051,Lakeside,Duplex,Avg,hip,"3,011",3.0,2.0,1987,6117.0,0.0,yes,"$497,836"
+HSE-2230,,Duplex,Excellent,,3650,3.0,1.0,1950,11653.0,,yes,535623
+HSE-2038,Hillcrest,1-Story,EXCELLENT,Gable,"2,085",3.0,2.0,1993,14826.0,2.0,,"$395,764"
+HSE-2158,Hillcrest,duplex,Avg,Gable,3289 sqft,4.0,2.0,1985,9287.0,1.0,Y,"$567,810"
+HSE-2238,,,Poor,Hip,1191,-1.0,2.0,2008,8337.0,0.0,no,"$319,851"
+HSE-2599,downtown,2Story,Fair,Hip,1336,2.0,1.0,1960,15558.0,1.0,no,-50000
+HSE-2176,Hillcrest,1-Story,Fair,Gable,,4.0,1.0,1997,10224.0,1.0,1,537825
+HSE-2524,DOWNTOWN,1Story,Avg,,"2,832",2.0,3.0,2021,8274.0,0.0,Y,492370
+HSE-2531,Downtown,,,Gable,1528,2.0,3.0,2012,8077.0,2.0,Yes,-50000
+HSE-2195,Downtown,1-Story,,Flat,951,3.0,2.0,2022,7997.0,,,
+HSE-2526,Oakridge,2-Story,,,,5.0,1.0,1956,3762.0,1.0,no,366405
+HSE-2354,DOWNTOWN,duplex,Good,Flat,2601,5.0,2.0,1994,7484.0,1.0,yes,498940
+HSE-2566,Lakeside,SplitLevel,,hip,2099,3.0,,2001,5401.0,0.0,no,425592
+HSE-2532,Hillcrest,1-Story,Avg,,2826,5.0,1.5,1997,7821.0,3.0,yes,531717
+HSE-2068,downtown,1Story,good,hip,45000,2.0,3.0,2016,-100.0,2.0,1,"$412,375"
+HSE-2468,suburbia,duplex,Poor,gable,1108 sqft,4.0,1.5,2016,8937.0,,0,"$295,422"
+HSE-2169,oakridge ,1-Story,,Hip,1605 sqft,2.0,3.0,2011,17386.0,2.0,0,355435
+HSE-2353,oakridge ,2Story,good,,2973 sqft,3.0,2.0,1957,15591.0,2.0,,"$466,402"
+HSE-2163,Suburbia,duplex,EXCELLENT,,2313,5.0,3.0,2023,16283.0,1.0,Yes,478568
+HSE-2310,Lakeside,1Story,Good,,3641,1.0,2.5,1980,6807.0,2.0,,539677
+HSE-2194,suburbia,2-Story,,Flat,1463,4.0,1.0,2015,8201.0,2.0,0,"$339,564"
+HSE-2153,Suburbia,SplitLevel,good,Gable,45000,4.0,1.0,2022,7395.0,2.0,1,584517
+HSE-2356,suburbia,Duplex,Good,Gable,"3,981",6.0,2.0,2019,11844.0,1.0,0,680018
+HSE-2366,Suburbia,2Story,EXCELLENT,Gable,4169,3.0,2.0,2016,10329.0,3.0,,674280
+HSE-2227,Downtown,1Story,EXCELLENT,Gable,768,3.0,1.0,2014,5570.0,3.0,Y,"$250,462"
+HSE-2362,oakridge ,Duplex,good,,1583 sqft,3.0,2.0,2018,8721.0,3.0,0,343614
+HSE-2473,Oakridge,1Story,Good,Gable,"4,144",3.0,2.0,1968,17829.0,3.0,,"$599,593"
+HSE-2104,Downtown,1Story,Good,,2421,3.0,3.5,1956,7014.0,1.0,No,-50000
+HSE-2427,,,good,Hip,,,1.0,2015,8560.0,2.0,1,"$526,163"
+HSE-2075,DOWNTOWN,Duplex,Poor,,1292 sqft,3.0,2.5,1953,14498.0,,no,-50000
+HSE-2589,Hillcrest,1-Story,Poor,Gable,-450,3.0,2.0,1973,8261.0,2.0,,249410
+HSE-2420,oakridge ,SplitLevel,Poor,Hip,1409 sqft,4.0,2.0,1963,-100.0,1.0,1,
+HSE-2120,Suburbia,1-Story,Fair,,1433 sqft,6.0,2.0,2005,2652.0,3.0,Yes,"$399,317"
+HSE-2423,Hillcrest,Duplex,good,Hip,1449,2.0,1.0,2019,10445.0,,,"$329,308.00"
+HSE-2508,Downtown,2-Story,Poor,,1376,1.0,2.0,1981,3542.0,2.0,No,"$281,146"
+HSE-2587,Suburbia,2Story,Excellent,hip,2907,2.0,1.0,2001,16230.0,1.0,0,-50000
+HSE-2208,Suburbia,SplitLevel,Poor,Hip,1682 sqft,3.0,2.5,2004,17265.0,2.0,,373174
+HSE-2363,,,,Hip,3082 sqft,2.0,1.5,2038,15266.0,1.0,,"$496,590"
+HSE-2384,Oakridge,2Story,,Gable,2958 sqft,2.0,1.0,1967,15421.0,2.0,No,483763
+HSE-2371,,,good,Hip,1301,2.0,1.5,2002 yr,-100.0,1.0,Yes,"$311,100"
+HSE-2479,Greenwood,2-Story,EXCELLENT,Hip,"4,130",6.0,2.5,2006 yr,8268.0,2.0,,"$668,307"
+HSE-2009,Lakeside,duplex,,Flat,1375,2.0,2.0,2021,4450.0,1.0,yes,315373
+HSE-2412,suburbia,2-Story,good,Hip,"3,225",3.0,-1.0,2024,9685.0,2.0,Y,566219
+HSE-2037,Oakridge,,good,,2471,2.0,2.0,,,3.0,yes,-50000
+HSE-2140,Lakeside,1Story,EXCELLENT,hip,3174,2.0,1.0,2016,13318.0,2.0,no,"$525,127"
+HSE-2254,,1Story,,Gable,1775,1.0,3.0,1964,13170.0,0.0,Yes,
+HSE-2304,Downtown,2-Story,Excellent,Flat,2924,2.0,3.5,1985,15801.0,2.0,no,490915
+HSE-2426,Downtown,duplex,Poor,,4186,1.0,2.5,1994,15986.0,2.0,1,"$629,749"
+HSE-2060,DOWNTOWN,,,hip,"3,239",4.0,2.0,1962 yr,15870.0,1.0,0,"$539,908"
+HSE-2112,oakridge ,,Good,Flat,"1,708",3.0,4.0,1988,13776.0,2.0,yes,"$358,551"
+HSE-2533,oakridge ,2-Story,EXCELLENT,Gable,3923 sqft,3.0,2.0,1954,,2.0,0,"$581,446"
+HSE-2397,,1Story,Avg,hip,"2,049",1.0,1.5,2011,9707.0,3.0,0,"$376,521"
+HSE-2434,Lakeside,1-Story,EXCELLENT,Hip,1650,2.0,2.0,2023,6531.0,0.0,Yes,"$341,331"
+HSE-2263,,1-Story,Excellent,hip,3863,3.0,1.5,1975,4562.0,,No,"$575,434"
+HSE-2520,DOWNTOWN,2-Story,Poor,gable,2506,5.0,1.0,1965,8027.0,1.0,1,"$475,213"
+HSE-2298,Downtown,1-Story,Good,Gable,1474,4.0,2.0,2020,10049.0,1.0,N,"$375,632"
+HSE-2151,downtown,2Story,EXCELLENT,Hip,2975 sqft,5.0,2.5,1997,4848.0,2.0,0,"$518,171"
+HSE-2267,Hillcrest,2-Story,,,1100,2.0,2.5,,8712.0,3.0,,"$252,336"
+HSE-2539,Suburbia,2-Story,Avg,hip,"1,652",2.0,2.0,2038,17938.0,2.0,0,349452
+HSE-2360,Greenwood,2Story,,Gable,2303,3.0,1.0,2038,11538.0,2.0,1,407876
+HSE-2551,Suburbia,,EXCELLENT,Gable,2585,1.0,1.0,1981,4052.0,1.0,yes,"$433,319"
+HSE-2039,suburbia,1Story,good,,"3,185",3.0,2.0,1950,4815.0,2.0,No,"$518,791"
+HSE-2469,,SplitLevel,,hip,918,6.0,2.0,2002,6172.0,0.0,Yes,319213
+HSE-2308,Downtown,,Excellent,hip,1218 sqft,3.0,2.0,2011,15113.0,1.0,yes,"$290,302"
+HSE-2199,Downtown,SplitLevel,Excellent,Gable,2071,3.0,2.0,1967,6528.0,1.0,Y,"$375,736"
+HSE-2588,DOWNTOWN,Duplex,good,gable,2396 sqft,3.0,2.0,2017,12414.0,2.0,yes,"$460,892"
+HSE-2433,suburbia,1-Story,Poor,Gable,3190,3.0,2.0,1981,7312.0,2.0,N,"$510,652"
+HSE-2147,suburbia,Duplex,Avg,Gable,"3,876",3.0,1.0,2017,16570.0,2.0,1,
+HSE-2594,Hillcrest,2-Story,Avg,Flat,1340,2.0,2.0,1995,3412.0,2.0,yes,297061
+HSE-2553,Downtown,Duplex,Excellent,Flat,-450,2.0,1.0,1966,16846.0,,yes,"$497,203"
+HSE-2148,,1Story,Fair,,3642,2.0,3.0,1990 yr,12848.0,1.0,0,"$559,020"
+HSE-2457,oakridge ,1-Story,Excellent,Hip,2458 sqft,3.0,1.0,1985,14929.0,1.0,N,434409
+HSE-2349,DOWNTOWN,SplitLevel,EXCELLENT,Hip,"1,299",2.0,2.0,2038,,1.0,yes,99999999
+HSE-2326,Downtown,Duplex,Excellent,Hip,2525,4.0,2.0,1998,4759.0,2.0,1,"$452,400.00"
+HSE-2572,oakridge ,1Story,Good,gable,4139,3.0,1.0,1986,9026.0,1.0,Y,"$627,731"
+HSE-2124,,1-Story,Fair,hip,"2,563",4.0,2.0,1951,2861.0,2.0,,428694
+HSE-2525,oakridge ,1Story,EXCELLENT,Hip,4120 sqft,3.0,2.5,2038,10979.0,3.0,,"$619,067"
+HSE-2097,downtown,1-Story,Avg,Hip,3837,2.0,1.0,2005,7213.0,-1.0,Y,614511
+HSE-2144,Greenwood,Duplex,,hip,2981,4.0,3.0,1970,9556.0,2.0,no,"$510,825.00"
+HSE-2240,downtown,Duplex,Excellent,,2978,2.0,2.0,1954,17639.0,2.0,No,
+HSE-2395,Suburbia,2Story,Fair,Hip,1696,4.0,2.5,1963,,2.0,No,365821
+HSE-2454,Hillcrest,SplitLevel,Poor,,2999 sqft,3.0,1.5,1975,4582.0,1.0,1,484873
+HSE-2098,Greenwood,,,,3322,3.0,1.0,2001 yr,17294.0,1.0,0,"$562,976"
+HSE-2372,suburbia,SplitLevel,Excellent,gable,1019 sqft,2.0,2.0,1963 yr,11384.0,2.0,yes,"$253,692"
+HSE-2325,DOWNTOWN,2-Story,Poor,,3953 sqft,3.0,3.5,2038,17223.0,3.0,N,"$612,458"
+HSE-2280,Suburbia,1-Story,good,Flat,3058 sqft,2.0,2.0,1996,8812.0,1.0,No,"$512,372"
+HSE-2294,Downtown,1Story,EXCELLENT,hip,3798 sqft,3.0,1.0,2008,11776.0,1.0,No,"$613,123"
+HSE-2255,Oakridge,SplitLevel,,,4147,3.0,1.0,1980 yr,16602.0,1.0,Y,627514
+HSE-2401,,SplitLevel,good,Flat,914,2.0,1.0,,5244.0,2.0,no,"$233,907.00"
+HSE-2123,Oakridge,1Story,good,Hip,45000,2.0,2.0,2008,2739.0,2.0,No,"$308,389"
+HSE-2184,DOWNTOWN,2Story,EXCELLENT,Hip,1871,,,1979 yr,13034.0,0.0,N,"$376,621"
+HSE-2203,downtown,1Story,Poor,Flat,1825 sqft,1.0,1.0,1970,13888.0,1.0,no,"$316,668"
+HSE-2324,downtown,1-Story,Good,Hip,1148,2.0,3.0,2002,14447.0,2.0,N,"$289,580"
+HSE-2247,downtown,2-Story,,gable,1528,3.0,,2019,7789.0,2.0,No,354811
+HSE-2573,Hillcrest,1-Story,Poor,Gable,969,6.0,2.0,1969,14213.0,0.0,N,290146
+HSE-2443,oakridge ,2Story,,gable,2159 sqft,4.0,2.5,2000,11235.0,1.0,,"$445,201"
+HSE-2517,oakridge ,2-Story,Excellent,Hip,3031 sqft,3.0,3.0,1955,15548.0,3.0,Y,-50000
+HSE-2447,Hillcrest,SplitLevel,good,,1494,4.0,3.0,2006,12034.0,3.0,,
+HSE-2550,DOWNTOWN,2Story,Poor,,"2,269",3.0,2.5,2015,3740.0,2.0,0,"$435,680"
+HSE-2425,Hillcrest,SplitLevel,EXCELLENT,Flat,1405 sqft,3.0,3.5,2038,10223.0,2.0,0,315472
+HSE-2126,suburbia,SplitLevel,Poor,hip,1761,2.0,2.0,,7777.0,2.0,yes,99999999
+HSE-2403,oakridge ,,EXCELLENT,Hip,1685,-1.0,1.5,2011,13479.0,1.0,N,384576
+HSE-2464,Oakridge,,EXCELLENT,Hip,"2,619",3.0,2.0,1983,10291.0,1.0,1,-50000
+HSE-2450,Suburbia,,good,,-450,4.0,3.0,2038,4036.0,0.0,yes,595437
+HSE-2224,Suburbia,Duplex,EXCELLENT,Hip,"2,659",1.0,2.0,,9402.0,1.0,,"$426,614"
+HSE-2343,Greenwood,SplitLevel,Fair,Flat,2714,4.0,3.0,1961,-100.0,2.0,No,99999999
+HSE-2054,Hillcrest,1Story,Fair,Hip,2968,3.0,1.0,2014,5195.0,2.0,0,"$532,740"
+HSE-2220,Hillcrest,SplitLevel,Excellent,hip,1849,4.0,3.0,1996,16085.0,3.0,0,"$370,662"
+HSE-2130,Lakeside,SplitLevel,Avg,gable,1748,2.0,3.0,1991,6979.0,1.0,Y,323773
+HSE-2577,DOWNTOWN,2Story,Fair,Flat,3773 sqft,4.0,2.0,1961,10566.0,-1.0,yes,"$603,306"
+HSE-2430,DOWNTOWN,1-Story,EXCELLENT,,1343,2.0,1.5,1985,12052.0,3.0,N,"$280,087"
+HSE-2487,DOWNTOWN,2Story,Poor,Hip,2035 sqft,4.0,3.0,2007,12829.0,2.0,yes,-50000
+HSE-2568,Hillcrest,duplex,Avg,Hip,3042,3.0,3.0,1995,3101.0,3.0,yes,"$502,551.00"
+HSE-2432,Suburbia,SplitLevel,,Gable,1759,3.0,1.0,1979,3579.0,-1.0,Yes,"$351,046"
+HSE-2101,oakridge ,duplex,Avg,,"2,882",1.0,1.5,1958,16608.0,0.0,,"$439,477"
+HSE-2439,Oakridge,SplitLevel,,,,3.0,1.5,1996,16861.0,2.0,Y,"$431,247"
+HSE-2387,,1Story,Avg,gable,45000,2.0,3.0,2022,12392.0,,no,588290
+HSE-2182,Lakeside,2-Story,good,hip,1263,1.0,3.0,1987,14653.0,2.0,,270090
+HSE-2295,oakridge ,,Avg,Flat,3213 sqft,2.0,2.0,2020,9694.0,3.0,1,
+HSE-2268,oakridge ,1-Story,Poor,gable,1301,3.0,2.0,1987,9438.0,1.0,Y,"$306,726"
+HSE-2502,Downtown,1-Story,,gable,1110,,1.5,2019,8884.0,1.0,Yes,"$312,435"
+HSE-2452,Greenwood,Duplex,good,Gable,3037,4.0,,1952,7371.0,1.0,no,"$517,493.00"
+HSE-2113,oakridge ,2Story,,hip,1483 sqft,,2.0,2005,15852.0,2.0,no,316867
+HSE-2180,suburbia,1Story,Excellent,Gable,847,3.0,2.0,1967,12512.0,1.0,0,"$222,102"
+HSE-2458,Hillcrest,2-Story,good,Flat,3617 sqft,2.0,1.5,2018,9801.0,2.0,Yes,599808
+HSE-2501,Hillcrest,1-Story,EXCELLENT,gable,"2,547",2.0,1.0,1977,12254.0,0.0,1,"$447,501"
+HSE-2489,DOWNTOWN,2-Story,good,Flat,2330,2.0,1.0,1993 yr,7129.0,1.0,No,-50000
+HSE-2374,Greenwood,,Fair,Gable,2140,2.0,2.0,2000,11488.0,1.0,,404467
+HSE-2315,Lakeside,duplex,EXCELLENT,gable,3779,3.0,2.0,2011,11993.0,2.0,0,"$612,037"
+HSE-2152,,2-Story,Fair,,,3.0,2.5,1974,15165.0,2.0,Y,557660
+HSE-2172,DOWNTOWN,1Story,Fair,,2528,,4.0,2018,-100.0,1.0,1,"$447,535"
+HSE-2234,Downtown,duplex,Fair,,4120 sqft,2.0,2.0,2023,10491.0,2.0,1,639832
+HSE-2307,suburbia,1Story,Good,Flat,1281 sqft,5.0,3.0,1971,5893.0,1.0,N,"$301,016"
+HSE-2465,,Duplex,Excellent,Gable,,2.0,2.0,,5510.0,2.0,N,335207
+HSE-2165,DOWNTOWN,Duplex,EXCELLENT,gable,1778 sqft,4.0,2.0,2018 yr,-100.0,1.0,,"$373,626"
+HSE-2318,Oakridge,2Story,Poor,Gable,"1,695",4.0,2.0,1989,11689.0,1.0,Y,372409
+HSE-2137,Hillcrest,SplitLevel,Excellent,Flat,"3,817",3.0,2.5,2001,14610.0,2.0,N,625170
+HSE-2411,oakridge ,2-Story,Poor,hip,"2,547",4.0,2.0,,9461.0,2.0,yes,481513
+HSE-2198,suburbia,duplex,good,gable,4041,3.0,2.5,2006,10605.0,2.0,No,636340
+HSE-2359,DOWNTOWN,SplitLevel,EXCELLENT,,2272 sqft,5.0,1.5,1970,16177.0,2.0,Yes,442841
+HSE-2259,Hillcrest,2Story,Fair,Gable,2719,25.0,1.0,1977,12140.0,1.0,no,479011
+HSE-2233,Suburbia,,Good,Gable,1548,3.0,-1.0,2014 yr,17921.0,3.0,1,"$351,675"
+HSE-2116,Hillcrest,,Excellent,gable,1751 sqft,4.0,1.5,2014,6525.0,1.0,1,391567
+HSE-2121,,duplex,Poor,Gable,,4.0,3.0,1995,16837.0,2.0,,319234
+HSE-2471,Oakridge,,good,Flat,1737,3.0,2.5,1996,8982.0,2.0,0,
+HSE-2283,DOWNTOWN,Duplex,good,,917,1.0,2.0,2014 yr,12826.0,0.0,yes,"$239,464"
+HSE-2377,suburbia,duplex,Fair,gable,1270,3.0,2.0,2008,7315.0,2.0,,314155
+HSE-2385,Downtown,,EXCELLENT,hip,3065,4.0,2.5,1991,7509.0,3.0,yes,"$543,801"
+HSE-2225,Oakridge,,Poor,hip,1175,3.0,2.0,2011,8605.0,,1,303054
+HSE-2592,Hillcrest,duplex,EXCELLENT,hip,3756,3.0,1.5,1995,7468.0,2.0,1,"$573,863"
+HSE-2496,Downtown,1Story,,gable,2562,2.0,2.0,1995,13613.0,2.0,No,
+HSE-2348,Lakeside,,EXCELLENT,,"1,199",,1.5,1650,3697.0,0.0,yes,"$321,610.00"
+HSE-2128,Lakeside,2Story,Poor,Gable,,2.0,2.5,1996,11844.0,3.0,1,"$521,129"
+HSE-2185,downtown,,EXCELLENT,Flat,1404,3.0,,1992,15609.0,2.0,,"$332,328"
+HSE-2446,Hillcrest,1Story,Excellent,hip,"3,389",2.0,3.0,,9667.0,3.0,N,"$527,746"
+HSE-2286,Greenwood,,EXCELLENT,Flat,1933,3.0,1.5,,5590.0,1.0,Y,"$401,259"
+HSE-2576,Suburbia,,good,,2581,3.0,2.0,,15894.0,1.0,0,"$453,362"
+HSE-2044,Downtown,Duplex,Avg,Flat,1068 sqft,3.0,2.0,,4724.0,2.0,1,"$262,511"
+HSE-2108,Suburbia,2-Story,Fair,,2250,2.0,2.0,1650,2929.0,2.0,Yes,"$399,015"
+HSE-2527,,Duplex,Good,gable,930,4.0,3.0,1950,4008.0,3.0,N,254012
+HSE-2484,oakridge ,duplex,Excellent,Flat,,,2.0,2021,2551.0,0.0,yes,"$449,415"
+HSE-2134,oakridge ,,good,,1992,3.0,2.5,,17681.0,1.0,no,"$373,808"
+HSE-2441,Suburbia,2-Story,Avg,,2742,3.0,1.0,1961,10586.0,1.0,yes,"$476,503"
+HSE-2062,oakridge ,duplex,Excellent,hip,,-1.0,2.0,1979,14051.0,0.0,Y,"$349,970"
+HSE-2045,DOWNTOWN,2-Story,EXCELLENT,Flat,985 sqft,4.0,1.0,1999,11659.0,3.0,no,"$309,423"
+HSE-2170,Lakeside,SplitLevel,EXCELLENT,Hip,807,,4.0,2038,-100.0,3.0,yes,99999999
+HSE-2066,Hillcrest,1-Story,good,Gable,1103,,2.0,1972 yr,7047.0,2.0,Yes,"$286,693"
+HSE-2284,Suburbia,2-Story,Fair,hip,2633,3.0,1.5,2001,8382.0,2.0,No,99999999
+HSE-2086,oakridge ,2Story,good,Flat,"3,153",4.0,2.0,2004,13628.0,2.0,0,"$547,898.00"
+HSE-2243,Greenwood,2Story,Fair,,2604,2.0,2.0,1960,6667.0,3.0,Y,"$427,688"
+HSE-2187,oakridge ,1-Story,Avg,hip,"4,158",4.0,3.0,1978,17513.0,1.0,No,-50000
+HSE-2327,Oakridge,2Story,Avg,gable,3786 sqft,5.0,1.0,1961,14674.0,1.0,no,"$606,255"
+HSE-2160,Hillcrest,SplitLevel,good,Gable,967 sqft,2.0,3.5,1977,17586.0,1.0,1,"$261,529"
+HSE-2013,Suburbia,SplitLevel,Poor,gable,45000,4.0,1.5,2000 yr,10390.0,2.0,no,"$475,712"
+HSE-2036,Lakeside,2Story,good,hip,4058,1.0,3.0,1951,4111.0,1.0,Y,"$564,255"
+HSE-2029,Suburbia,SplitLevel,Poor,Hip,,3.0,2.5,,5103.0,1.0,no,319607
+HSE-2171,Downtown,1Story,good,hip,4125,5.0,1.5,1964,10681.0,2.0,yes,659584
+HSE-2143,Hillcrest,1Story,Poor,gable,"3,843",2.0,3.5,1960,10067.0,2.0,N,581195
+HSE-2237,Lakeside,Duplex,Poor,,1642,3.0,2.0,1951,17948.0,1.0,no,330842
+HSE-2504,Greenwood,1-Story,EXCELLENT,Gable,"2,105",4.0,,1993,5598.0,1.0,no,430199
+HSE-2541,Downtown,duplex,,Hip,1460,4.0,2.5,,5114.0,2.0,No,352064
+HSE-2586,Suburbia,1-Story,Avg,gable,-450,2.0,2.5,1964,3087.0,2.0,,"$463,951"
+HSE-2222,Hillcrest,duplex,Poor,hip,,3.0,2.5,2010,4871.0,1.0,yes,301143
+HSE-2566,Lakeside,SplitLevel,,hip,2099,3.0,,2001,5401.0,0.0,no,425592
+HSE-2096,Greenwood,2-Story,good,Hip,2610,4.0,1.5,2007 yr,13491.0,1.0,,-50000
+HSE-2052,Greenwood,1-Story,EXCELLENT,Hip,3372,-1.0,2.0,2014,12865.0,3.0,Y,558528
+HSE-2241,Suburbia,2-Story,good,Gable,1412,2.0,,1979 yr,9063.0,,No,317148
+HSE-2529,DOWNTOWN,2-Story,EXCELLENT,,"3,180",3.0,2.0,2005,,0.0,1,"$527,414"
+HSE-2352,Suburbia,2Story,Excellent,Hip,2319,3.0,2.0,2038,16928.0,0.0,Y,442918
+HSE-2537,Hillcrest,2Story,EXCELLENT,Flat,,3.0,2.5,1993,8270.0,1.0,0,"$491,743"
+HSE-2179,downtown,Duplex,Poor,gable,779 sqft,,3.0,1987,13818.0,2.0,yes,255330
+HSE-2461,Oakridge,2Story,good,,45000,4.0,3.0,1954,6449.0,2.0,1,516367
+HSE-2547,,Duplex,Fair,Gable,"3,905",1.0,2.0,1951,17966.0,2.0,,"$530,616"
+HSE-2042,Greenwood,SplitLevel,good,Flat,3772,4.0,1.0,1650,9859.0,2.0,Yes,"$596,120"
+HSE-2578,suburbia,2Story,Good,Hip,3767 sqft,3.0,2.5,1988,12425.0,3.0,N,589206
+HSE-2543,Suburbia,1Story,Fair,Hip,2455 sqft,4.0,1.5,,13249.0,3.0,No,"$468,869"
+HSE-2207,Suburbia,1-Story,EXCELLENT,Gable,"3,058",4.0,1.0,1975,8735.0,2.0,yes,"$524,284"
+HSE-2393,Hillcrest,1Story,Fair,,3963,4.0,2.5,2007,-100.0,0.0,yes,655667
+HSE-2398,Hillcrest,SplitLevel,Good,Gable,"4,107",2.0,2.0,1958,14763.0,2.0,No,609664
+HSE-2522,suburbia,1-Story,,hip,3840,4.0,1.0,1965,12450.0,1.0,Y,579319
+HSE-2218,DOWNTOWN,SplitLevel,Avg,Flat,3837,2.0,,1962,4075.0,2.0,No,
+HSE-2005,Suburbia,Duplex,Excellent,Gable,2347 sqft,2.0,1.5,1982,-100.0,2.0,,394149
+HSE-2554,downtown,1Story,,Gable,1530,1.0,-1.0,,,1.0,Y,"$304,115"
+HSE-2099,Oakridge,,good,hip,"3,459",4.0,2.0,,8427.0,,yes,"$570,744"
+HSE-2407,Greenwood,,Excellent,Gable,3756,4.0,3.0,1988,11271.0,3.0,,607272
+HSE-2503,Greenwood,,good,hip,"3,255",4.0,2.0,1980,5064.0,2.0,No,"$547,439"
+HSE-2048,Suburbia,,good,gable,867 sqft,,1.5,1962,-100.0,2.0,Yes,"$227,371"
+HSE-2033,oakridge ,1Story,Excellent,Gable,3317 sqft,3.0,2.0,1975,7555.0,0.0,N,"$514,189"
+HSE-2201,suburbia,Duplex,Poor,Flat,1533 sqft,3.0,2.5,,17724.0,2.0,no,"$334,640.00"
+HSE-2135,suburbia,2Story,,,2908,3.0,1.5,1965,11228.0,1.0,,"$489,240"
+HSE-2028,Oakridge,1-Story,,,3436,6.0,3.0,1981,7750.0,2.0,N,"$585,112"
+HSE-2545,Hillcrest,2-Story,Good,Flat,4135 sqft,,1.5,2019,13715.0,2.0,1,660576
+HSE-2231,Greenwood,2Story,Poor,Gable,-450,2.0,2.5,1986,4829.0,2.0,,"$247,583"
+HSE-2490,Hillcrest,,Good,hip,1477,3.0,2.0,1993,4500.0,4.0,1,342705
+HSE-2379,DOWNTOWN,Duplex,Avg,,2085 sqft,5.0,3.5,1966,9659.0,1.0,Yes,
+HSE-2289,Greenwood,2Story,good,Gable,867,4.0,2.0,1968,6696.0,1.0,0,-50000
+HSE-2419,Oakridge,1-Story,Avg,hip,2881 sqft,2.0,1.0,1990,8784.0,2.0,1,"$458,991"
+HSE-2392,Suburbia,,EXCELLENT,gable,"2,420",3.0,2.5,2022,6379.0,2.0,1,"$453,112"
+HSE-2499,oakridge ,SplitLevel,EXCELLENT,gable,"3,981",2.0,,1964,11789.0,1.0,Y,577332
+HSE-2139,downtown,1Story,Avg,Gable,1448,3.0,3.0,1968 yr,13616.0,1.0,0,"$331,220"
+HSE-2063,Suburbia,1-Story,,Flat,2722,3.0,3.0,1955,8159.0,1.0,N,"$442,112"
+HSE-2472,Lakeside,2Story,Good,Hip,2562,3.0,3.0,1973 yr,8844.0,2.0,,443727
+HSE-2129,Lakeside,2-Story,good,Flat,2034,2.0,2.5,1980,5918.0,1.0,No,373600
+HSE-2470,downtown,1-Story,EXCELLENT,Hip,3701,1.0,2.0,,-100.0,0.0,0,553895
+HSE-2521,Oakridge,1-Story,good,gable,-450,2.0,-1.0,1972,7876.0,2.0,,"$457,092"
+HSE-2065,downtown,SplitLevel,Good,Hip,2305 sqft,3.0,1.5,1960,9591.0,1.0,No,"$395,326"
+HSE-2015,Greenwood,2-Story,Poor,,3626,2.0,2.0,1950,15592.0,0.0,Yes,"$532,679"
+HSE-2157,Downtown,duplex,EXCELLENT,gable,825 sqft,1.0,1.0,1972,15609.0,2.0,No,208928
+HSE-2041,oakridge ,1Story,EXCELLENT,Hip,1348,2.0,2.5,1975,9917.0,2.0,0,"$281,470"
+HSE-2493,Suburbia,2-Story,Poor,Flat,3945,4.0,2.5,,10785.0,,N,
+HSE-2380,Hillcrest,2-Story,Avg,Flat,"3,781",5.0,2.0,1961,5359.0,0.0,,"$602,559.00"
+HSE-2188,suburbia,2Story,Fair,hip,3948,5.0,2.0,1991,3674.0,-1.0,no,626532
+HSE-2217,Hillcrest,duplex,EXCELLENT,Hip,4039,3.0,2.0,1991,10188.0,1.0,yes,"$606,956"
+HSE-2053,Hillcrest,1Story,,gable,-450,6.0,2.5,1951,13934.0,1.0,no,"$282,013"
+HSE-2338,oakridge ,,EXCELLENT,Flat,2518,3.0,1.5,1975,5695.0,1.0,Y,-50000
+HSE-2296,Oakridge,2Story,,gable,1069 sqft,3.0,2.0,1962,4918.0,4.0,no,246491
+HSE-2252,Lakeside,,Fair,Flat,2485,5.0,3.5,,2778.0,0.0,0,479169
+HSE-2462,oakridge ,1Story,EXCELLENT,Flat,-450,3.0,2.0,2006,17034.0,1.0,1,"$629,662"
+HSE-2456,oakridge ,1Story,Good,Hip,3922,2.0,2.5,1973,2529.0,3.0,Yes,599234
+HSE-2069,Downtown  ,,good,Flat,45000,2.0,2.0,1994,-100.0,2.0,Yes,"$431,492"
+HSE-2270,oakridge ,1Story,Fair,gable,1501 sqft,1.0,1.0,2008,5412.0,2.0,No,"$311,578"
+HSE-2202,suburbia,2-Story,,Gable,2079,,1.0,2038,-100.0,2.0,yes,398796
+HSE-2162,,SplitLevel,Avg,Gable,3552,4.0,2.5,2014 yr,3783.0,2.0,1,"$603,788"
+HSE-2556,Greenwood,1Story,,gable,3126,3.0,1.0,1975,9557.0,3.0,yes,505086
+HSE-2402,suburbia,Duplex,EXCELLENT,Flat,3027,1.0,1.0,1974,8915.0,2.0,N,478330
+HSE-2477,suburbia,2-Story,Good,Hip,-450,2.0,3.5,1987,8029.0,1.0,Yes,384807
+HSE-2106,Oakridge,SplitLevel,Fair,Hip,2607,-1.0,3.0,1963,13466.0,1.0,0,"$453,960"
+HSE-2390,Hillcrest,Duplex,Fair,hip,"2,351",6.0,2.0,1996,4756.0,2.0,Yes,"$495,256"
+HSE-2002,Lakeside,Duplex,,Hip,2654 sqft,4.0,2.5,1982,3251.0,4.0,1,"$462,624.00"
+HSE-2582,Hillcrest,2Story,Fair,hip,3377,5.0,2.0,1987 yr,-100.0,2.0,1,"$581,587"
+HSE-2562,downtown,,Poor,Hip,2935 sqft,3.0,-1.0,1959,3787.0,2.0,N,"$456,179"
+HSE-2081,Greenwood,2-Story,EXCELLENT,Flat,1549,3.0,1.5,1963 yr,15285.0,1.0,1,349032
+HSE-2206,Downtown,,Good,gable,1652 sqft,2.0,3.5,1983,9119.0,1.0,1,307039
+HSE-2035,downtown,Duplex,Good,hip,"3,893",3.0,2.0,2016,3533.0,0.0,1,604016
+HSE-2509,DOWNTOWN,2Story,Excellent,Flat,1524,5.0,-1.0,1987,,2.0,N,"$367,394"
+HSE-2428,suburbia,Duplex,,Flat,2727,4.0,2.0,1650,11404.0,4.0,no,
+HSE-2455,oakridge ,,Good,Hip,3549,4.0,2.0,2024,14944.0,2.0,N,591620
+HSE-2367,Greenwood,1-Story,Fair,,3459,2.0,2.5,1997,9166.0,1.0,No,"$525,983"
+HSE-2092,downtown,duplex,,gable,775,3.0,2.0,1986,17139.0,1.0,no,265851
+HSE-2340,suburbia,duplex,Excellent,gable,"1,812",2.0,2.0,1951,15689.0,-1.0,Yes,"$323,950"
+HSE-2565,Suburbia,duplex,Excellent,Flat,-450,2.0,1.0,1650,11474.0,1.0,no,-50000
+HSE-2346,,SplitLevel,Fair,Gable,2549,2.0,2.0,2021,6314.0,0.0,N,-50000
+HSE-2242,downtown,,Avg,Gable,3931 sqft,1.0,1.5,2020,16501.0,2.0,Y,"$595,796"
+HSE-2014,Suburbia,2Story,Poor,Flat,1570,2.0,3.0,1998,11357.0,2.0,yes,311867
+HSE-2316,Greenwood,1Story,Avg,gable,1538,1.0,1.5,2008,-100.0,2.0,0,"$301,870"
+HSE-2388,downtown,SplitLevel,EXCELLENT,Flat,"3,344",2.0,3.5,1960,7526.0,1.0,,"$492,288"
+HSE-2274,Oakridge,1-Story,Avg,,"2,142",4.0,2.0,1986,3694.0,1.0,1,"$404,362.00"
+HSE-2167,oakridge ,2-Story,Excellent,hip,"4,178",2.0,2.0,,10391.0,2.0,Y,-50000
+HSE-2087,Suburbia,SplitLevel,Good,,4106,2.0,2.0,1958,15708.0,2.0,No,"$612,009"
+HSE-2485,Oakridge,1Story,Good,Gable,3128,2.0,1.0,2019,10782.0,1.0,No,"$506,937"
+HSE-2350,Lakeside,duplex,good,Flat,2978 sqft,3.0,2.0,2019,17818.0,-1.0,1,"$540,330"
+HSE-2505,DOWNTOWN,SplitLevel,Poor,gable,"1,047",1.0,2.0,2007,14523.0,1.0,no,257142
+HSE-2244,Downtown,duplex,Good,Gable,2827 sqft,4.0,3.0,2008,,2.0,Y,"$508,258"
+HSE-2567,Lakeside,2-Story,EXCELLENT,hip,1079,3.0,2.0,1964,6692.0,2.0,N,"$276,894"
+HSE-2563,oakridge ,,good,Flat,3976,2.0,2.0,1973,12072.0,0.0,no,577455
+HSE-2190,DOWNTOWN,1-Story,good,,2785 sqft,3.0,1.0,1969,15299.0,2.0,N,"$454,380"
+HSE-2476,DOWNTOWN,2Story,Excellent,Hip,4074 sqft,3.0,2.0,2023,14671.0,1.0,No,"$667,703"
+HSE-2511,,duplex,Good,hip,,3.0,2.5,1960,13514.0,1.0,No,397991
+HSE-2059,oakridge ,2Story,Excellent,Gable,1580,5.0,2.0,1953,8347.0,2.0,No,328207
+HSE-2475,Suburbia,2Story,Good,Flat,3705,3.0,2.0,1952,-100.0,1.0,Yes,"$560,530"
+HSE-2561,suburbia,2-Story,Fair,,3324 sqft,4.0,2.5,1998,12379.0,2.0,,574265
+HSE-2253,downtown,SplitLevel,Fair,,2213,,4.0,1956,8152.0,,No,"$385,573"
+HSE-2022,Suburbia,Duplex,Avg,Hip,1834 sqft,4.0,4.0,2020,17937.0,1.0,N,397590
+HSE-2314,suburbia,Duplex,Fair,Hip,3784,3.0,1.5,,10106.0,1.0,yes,595869
+HSE-2460,Oakridge,1-Story,Avg,gable,2975,2.0,1.5,1969 yr,13055.0,2.0,Yes,489499
+HSE-2161,downtown,2-Story,Good,Hip,3494 sqft,4.0,,2015,9502.0,,0,"$600,929"
+HSE-2277,downtown,2-Story,Avg,hip,3045 sqft,3.0,1.0,2013,8975.0,1.0,1,"$540,310"
+HSE-2192,downtown,duplex,Excellent,hip,3352,2.0,3.5,1988,6968.0,2.0,Yes,549172
+HSE-2386,Downtown,SplitLevel,Good,Flat,"2,298",3.0,2.5,1999,4357.0,1.0,yes,"$431,836"
+HSE-2414,downtown,SplitLevel,Good,,"2,366",3.0,2.0,1973,13968.0,2.0,1,"$429,100"
+HSE-2492,Downtown,SplitLevel,Good,gable,3038 sqft,4.0,2.5,1986,11110.0,1.0,1,"$540,112"
+HSE-2344,DOWNTOWN,2Story,Poor,Gable,2099,,1.0,1984,16684.0,2.0,1,"$381,681"
+HSE-2309,,,Good,Gable,"1,180",2.0,1.5,1989,12592.0,1.0,No,264935
+HSE-2131,oakridge ,2-Story,,gable,"1,358",2.0,2.5,1962 yr,13899.0,3.0,No,"$280,426"
+HSE-2100,downtown,duplex,EXCELLENT,hip,-450,3.0,2.0,1650,13767.0,2.0,1,"$382,021.00"
+HSE-2373,,SplitLevel,Poor,gable,3677 sqft,4.0,1.0,1980,11676.0,3.0,No,"$593,391"
+HSE-2088,oakridge ,2-Story,Poor,hip,4121,2.0,2.0,1974,6380.0,2.0,0,"$595,482"
+HSE-2459,,Duplex,good,Gable,3524 sqft,3.0,1.5,1964,12934.0,2.0,Y,"$555,501"
+HSE-2331,DOWNTOWN,duplex,Fair,Hip,-450,2.0,2.0,1985,17672.0,1.0,,534938
+HSE-2215,Greenwood,SplitLevel,Good,,1679 sqft,3.0,1.5,1984,9015.0,1.0,Yes,"$338,481"
+HSE-2467,Greenwood,Duplex,Excellent,Hip,3213 sqft,4.0,2.5,,6045.0,2.0,1,"$542,685"
+HSE-2122,suburbia,,,Flat,"1,407",4.0,,2015,2709.0,0.0,yes,358031
+HSE-2370,downtown,2-Story,good,Flat,,3.0,1.5,1971,10814.0,2.0,0,"$573,150"
+HSE-2021,Suburbia,2Story,Fair,Gable,2112,2.0,2.0,2000 yr,14444.0,0.0,,384097
+HSE-2072,Oakridge,2Story,,Hip,-450,3.0,2.5,,6565.0,2.0,no,367604
+HSE-2107,Greenwood,SplitLevel,Excellent,Flat,"2,379",3.0,2.5,1950,16395.0,2.0,1,"$402,400"
+HSE-2271,Hillcrest,SplitLevel,Avg,,3543 sqft,3.0,2.0,1999,15469.0,2.0,1,"$566,404"
+HSE-2436,Downtown,1-Story,Fair,Gable,-450,4.0,2.5,1993,5262.0,1.0,Yes,"$553,531"
+HSE-2103,suburbia,SplitLevel,,Gable,3022,,3.0,2008,9702.0,1.0,0,"$503,691"
