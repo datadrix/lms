@@ -1,0 +1,701 @@
+Claim_ID,Customer_Age,Policy_Tenure_Months,Policy_Tier,Region,Incident_Type,Incident_Severity,Authority_Contacted,Witnesses_Count,Previous_Claims_Count,Days_To_Report,Annual_Premium_USD,Claim_Amount_USD,Fraud_Reported
+CLM-8001,59,113,Gold,Metro,Property Fire,Major Damage,None,3,1,12,2195.08,24267.6,0
+CLM-8002,44,47,Silver,Metro,Multi-Vehicle Collision,Total Loss,None,0,0,0,1733.92,82011.72,0
+CLM-8003,59,21,Platinum,Suburban,Property Fire,Minor Damage,Ambulance,0,1,0,1731.5,11583.28,0
+CLM-8004,21,35,Silver,Suburban,Parked Car Damage,Major Damage,Police,3,1,5,2161.01,18220.0,1
+CLM-8005,72,111,Silver,Suburban,Parked Car Damage,Total Loss,Police,1,2,1,1622.71,78580.1,1
+CLM-8006,45,100,Basic,Metro,Single Vehicle Collision,Total Loss,Police,0,0,2,2127.08,84488.91,0
+CLM-8007,29,100,Gold,Suburban,Multi-Vehicle Collision,Total Loss,Police,1,0,0,1529.91,33127.6,0
+CLM-8008,50,65,Gold,Rural,Single Vehicle Collision,Minor Damage,None,0,4,12,2385.29,9243.46,0
+CLM-8009,55,75,Platinum,Suburban,Multi-Vehicle Collision,Trivial Damage,Police,0,1,0,1333.16,3246.21,0
+CLM-8010,33,22,Gold,Rural,Multi-Vehicle Collision,Minor Damage,Ambulance,2,3,0,1226.01,4726.86,0
+CLM-8011,71,80,Basic,Metro,Single Vehicle Collision,Total Loss,Police,0,0,0,796.65,34418.26,0
+CLM-8012,43,55,Platinum,Rural,Single Vehicle Collision,Major Damage,Ambulance,3,0,0,1160.79,30797.74,0
+CLM-8013,21,57,Basic,Suburban,Single Vehicle Collision,Total Loss,Police,2,0,1,2274.3,37674.23,0
+CLM-8014,30,89,Basic,Rural,Multi-Vehicle Collision,Minor Damage,Police,0,2,1,705.21,9650.68,1
+CLM-8015,29,12,Silver,Metro,Property Fire,Minor Damage,Fire,3,0,1,1171.72,11206.29,0
+CLM-8016,45,79,Gold,Metro,Single Vehicle Collision,Minor Damage,Police,0,0,2,2061.63,9538.3,0
+CLM-8017,28,83,Silver,Metro,Vehicle Theft,Major Damage,Police,2,1,12,966.02,37068.49,0
+CLM-8018,32,101,Silver,Metro,Parked Car Damage,Major Damage,Police,1,3,0,2003.98,36207.65,1
+CLM-8019,72,32,Silver,Suburban,Parked Car Damage,Minor Damage,Police,0,3,5,655.64,3947.88,1
+CLM-8020,34,24,Basic,Suburban,Property Fire,Total Loss,Police,0,0,0,935.48,31986.5,0
+CLM-8021,25,74,Silver,Rural,Multi-Vehicle Collision,Major Damage,Police,0,1,1,2315.2,15747.08,0
+CLM-8022,34,86,Gold,Rural,Multi-Vehicle Collision,Minor Damage,Police,0,1,2,836.59,6699.92,0
+CLM-8023,63,102,Gold,Rural,Single Vehicle Collision,Minor Damage,Ambulance,1,0,1,1692.63,7383.76,0
+CLM-8024,20,90,Gold,Suburban,Property Fire,Minor Damage,Fire,1,1,0,2365.13,7616.93,0
+CLM-8025,41,64,Platinum,Rural,Property Fire,Minor Damage,None,0,1,1,724.04,5137.74,0
+CLM-8026,62,48,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Police,2,4,0,903.16,8828.93,0
+CLM-8027,47,30,Silver,Suburban,Single Vehicle Collision,Major Damage,Ambulance,0,4,1,1479.33,30748.36,0
+CLM-8028,25,92,Basic,Metro,Property Fire,Total Loss,Police,1,0,2,1997.54,51963.84,1
+CLM-8029,63,108,Silver,Metro,Vehicle Theft,Total Loss,Police,2,0,0,1092.65,40404.58,0
+CLM-8030,32,94,Platinum,Suburban,Property Fire,Total Loss,None,1,0,2,1276.27,34143.67,0
+CLM-8031,51,98,Basic,Metro,Multi-Vehicle Collision,Total Loss,None,2,0,5,1654.65,41895.5,0
+CLM-8032,61,26,Basic,Metro,Vehicle Theft,Total Loss,Police,0,1,1,774.75,72478.94,1
+CLM-8033,57,7,Silver,Metro,Property Fire,Minor Damage,None,1,0,0,1481.2,5840.58,0
+CLM-8034,57,35,Silver,Metro,Multi-Vehicle Collision,Major Damage,Ambulance,2,0,0,1196.62,23909.76,0
+CLM-8035,53,42,Silver,Metro,Parked Car Damage,Total Loss,Police,0,1,2,1992.14,57768.5,0
+CLM-8036,67,36,Basic,Suburban,Parked Car Damage,Minor Damage,Ambulance,1,0,1,1002.25,7955.63,0
+CLM-8037,24,41,Gold,Rural,Multi-Vehicle Collision,Major Damage,None,0,0,12,1984.68,23588.9,0
+CLM-8038,39,65,Silver,Metro,Property Fire,Major Damage,Ambulance,3,1,5,1223.4,26613.1,0
+CLM-8039,31,1,Silver,Metro,Vehicle Theft,Total Loss,Police,1,0,1,1305.96,50486.19,1
+CLM-8040,65,18,Platinum,Suburban,Property Fire,Major Damage,Police,2,1,0,1771.85,22896.35,0
+CLM-8041,46,7,Basic,Suburban,Property Fire,Trivial Damage,Police,1,0,0,1248.29,2358.79,0
+CLM-8042,34,116,Basic,Metro,Parked Car Damage,Total Loss,Fire,1,0,5,995.09,47110.99,0
+CLM-8043,34,103,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Fire,0,0,1,1474.82,34425.88,0
+CLM-8044,25,55,Silver,Suburban,Parked Car Damage,Minor Damage,Police,0,0,1,1427.19,5579.98,0
+CLM-8045,46,17,Silver,Suburban,Parked Car Damage,Trivial Damage,Ambulance,3,3,1,2328.44,3376.58,0
+CLM-8046,26,42,Silver,Rural,Property Fire,Minor Damage,None,0,0,0,2374.12,6932.49,0
+CLM-8047,33,92,Gold,Metro,Multi-Vehicle Collision,Major Damage,Police,1,1,1,1633.31,18703.36,0
+CLM-8048,57,91,Basic,Rural,Parked Car Damage,Major Damage,Police,0,3,0,2124.02,36929.88,0
+CLM-8049,37,60,Basic,Metro,Parked Car Damage,Total Loss,None,1,0,0,769.47,64123.36,0
+CLM-8050,43,91,Gold,Suburban,Vehicle Theft,Minor Damage,None,1,1,2,1362.26,5503.31,0
+CLM-8051,31,94,Silver,Metro,Single Vehicle Collision,Major Damage,Police,3,0,1,1972.39,31165.0,1
+CLM-8052,66,64,Basic,Metro,Single Vehicle Collision,Major Damage,Police,1,1,2,1316.41,14464.22,0
+CLM-8053,62,12,Gold,Rural,Property Fire,Total Loss,Ambulance,2,1,0,1857.68,53584.34,0
+CLM-8054,56,92,Basic,Suburban,Parked Car Damage,Total Loss,Police,0,0,12,2273.09,40615.65,0
+CLM-8055,34,71,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,Police,0,0,0,1322.04,11965.22,0
+CLM-8056,34,101,Silver,Metro,Parked Car Damage,Minor Damage,Ambulance,0,0,0,1821.11,9587.99,0
+CLM-8057,64,52,Basic,Metro,Vehicle Theft,Trivial Damage,Ambulance,0,0,5,1664.99,2450.48,0
+CLM-8058,68,24,Silver,Metro,Single Vehicle Collision,Total Loss,Fire,0,3,0,1363.78,53722.15,0
+CLM-8059,24,1,Gold,Metro,Parked Car Damage,Major Damage,Police,0,0,1,1056.46,33769.97,0
+CLM-8060,25,80,Platinum,Rural,Vehicle Theft,Total Loss,Police,3,1,1,1967.85,36896.1,1
+CLM-8061,41,89,Silver,Suburban,Multi-Vehicle Collision,Total Loss,Ambulance,0,1,2,980.36,57227.97,0
+CLM-8062,49,60,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,None,1,0,1,1108.16,11297.07,0
+CLM-8063,59,79,Silver,Suburban,Property Fire,Major Damage,Police,0,0,0,1532.75,17888.25,0
+CLM-8064,58,47,Basic,Suburban,Single Vehicle Collision,Minor Damage,Police,3,0,1,668.81,10252.98,0
+CLM-8065,41,110,Basic,Suburban,Vehicle Theft,Minor Damage,Police,0,0,12,2246.52,3689.91,0
+CLM-8066,61,70,Platinum,Rural,Multi-Vehicle Collision,Total Loss,None,1,1,1,1964.6,50168.22,0
+CLM-8067,58,22,Silver,Metro,Multi-Vehicle Collision,Total Loss,Ambulance,3,2,1,1992.27,72206.19,1
+CLM-8068,55,34,Silver,Rural,Multi-Vehicle Collision,Trivial Damage,Police,2,1,25,1054.88,2105.05,0
+CLM-8069,65,37,Silver,Suburban,Vehicle Theft,Major Damage,Police,0,1,0,1673.62,12131.52,0
+CLM-8070,26,28,Basic,Suburban,Vehicle Theft,Minor Damage,None,3,2,0,1398.32,5277.17,0
+CLM-8071,66,17,Basic,Suburban,Single Vehicle Collision,Total Loss,None,3,1,2,820.99,50902.99,1
+CLM-8072,70,77,Gold,Metro,Single Vehicle Collision,Major Damage,None,2,0,25,1912.76,19215.13,0
+CLM-8073,65,4,Basic,Rural,Single Vehicle Collision,Total Loss,None,0,3,1,1794.14,61700.24,1
+CLM-8074,31,23,Gold,Metro,Vehicle Theft,Total Loss,Police,1,1,0,1795.78,48039.25,0
+CLM-8075,59,82,Platinum,Metro,Parked Car Damage,Total Loss,None,2,0,2,1396.37,30855.51,0
+CLM-8076,21,18,Basic,Metro,Parked Car Damage,Major Damage,None,0,3,1,1760.47,35871.99,1
+CLM-8077,25,37,Gold,Metro,Single Vehicle Collision,Minor Damage,Ambulance,1,0,2,1529.18,8706.78,0
+CLM-8078,61,35,Basic,Suburban,Multi-Vehicle Collision,Total Loss,None,0,1,1,2136.53,106691.22,0
+CLM-8079,41,107,Basic,Metro,Vehicle Theft,Minor Damage,Police,0,1,2,1838.43,5841.91,0
+CLM-8080,36,102,Gold,Suburban,Parked Car Damage,Total Loss,Police,2,0,2,1376.31,56549.53,0
+CLM-8081,53,70,Basic,Metro,Parked Car Damage,Trivial Damage,None,1,0,0,779.51,1890.48,0
+CLM-8082,42,92,Platinum,Metro,Vehicle Theft,Minor Damage,Fire,0,1,2,983.28,5229.64,0
+CLM-8083,61,96,Basic,Metro,Single Vehicle Collision,Major Damage,Police,0,0,5,1425.84,30859.52,0
+CLM-8084,28,37,Silver,Suburban,Vehicle Theft,Total Loss,None,3,0,2,1030.41,78721.05,0
+CLM-8085,33,72,Gold,Suburban,Vehicle Theft,Minor Damage,Police,2,0,2,1526.74,8247.52,0
+CLM-8086,52,13,Gold,Metro,Vehicle Theft,Major Damage,Ambulance,0,0,0,781.75,18731.49,0
+CLM-8087,64,117,Silver,Metro,Property Fire,Major Damage,Police,1,0,0,1504.12,19517.67,0
+CLM-8088,46,12,Basic,Metro,Vehicle Theft,Total Loss,Police,0,2,0,918.4,49525.5,1
+CLM-8089,45,27,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Police,3,2,5,2116.98,3647.34,0
+CLM-8090,49,112,Silver,Metro,Multi-Vehicle Collision,Major Damage,Police,2,0,1,1413.98,15229.45,1
+CLM-8091,49,23,Gold,Suburban,Multi-Vehicle Collision,Total Loss,None,1,0,1,1983.28,53023.0,0
+CLM-8092,43,13,Gold,Suburban,Multi-Vehicle Collision,Major Damage,Police,0,1,1,2106.73,20705.7,0
+CLM-8093,32,22,Silver,Suburban,Single Vehicle Collision,Trivial Damage,None,0,0,0,1089.04,3001.09,0
+CLM-8094,56,38,Basic,Rural,Multi-Vehicle Collision,Minor Damage,None,0,0,0,1980.29,8019.57,0
+CLM-8095,36,63,Silver,Metro,Vehicle Theft,Total Loss,None,2,4,1,1636.29,55210.72,0
+CLM-8096,30,30,Basic,Suburban,Property Fire,Minor Damage,Ambulance,0,0,0,1857.04,7340.26,0
+CLM-8097,48,46,Gold,Metro,Multi-Vehicle Collision,Minor Damage,None,0,0,2,1580.31,9479.15,0
+CLM-8098,25,120,Gold,Metro,Parked Car Damage,Total Loss,Ambulance,3,0,1,1605.07,57290.6,0
+CLM-8099,40,41,Silver,Suburban,Vehicle Theft,Major Damage,Police,1,1,12,1460.18,12266.38,0
+CLM-8100,51,35,Silver,Metro,Vehicle Theft,Major Damage,None,0,0,0,651.7,31882.84,0
+CLM-8101,34,74,Basic,Suburban,Property Fire,Minor Damage,Ambulance,3,0,1,1074.88,11975.42,0
+CLM-8102,23,92,Basic,Metro,Property Fire,Minor Damage,None,1,2,1,2293.15,9512.94,0
+CLM-8103,65,108,Basic,Rural,Parked Car Damage,Major Damage,None,0,0,1,717.76,17026.06,1
+CLM-8104,23,53,Platinum,Metro,Vehicle Theft,Minor Damage,None,2,1,1,923.58,8857.41,0
+CLM-8105,61,49,Basic,Metro,Single Vehicle Collision,Trivial Damage,Police,0,0,1,1896.79,1158.63,0
+CLM-8106,66,93,Basic,Metro,Multi-Vehicle Collision,Minor Damage,Fire,2,1,12,776.99,7194.54,0
+CLM-8107,34,109,Gold,Suburban,Vehicle Theft,Major Damage,Fire,1,1,0,2201.05,17342.58,0
+CLM-8108,60,73,Silver,Suburban,Vehicle Theft,Minor Damage,Police,3,1,25,1446.77,7155.81,0
+CLM-8109,41,43,Silver,Suburban,Property Fire,Minor Damage,Police,0,1,2,2183.54,7581.81,0
+CLM-8110,39,118,Basic,Metro,Parked Car Damage,Total Loss,Police,1,0,0,878.3,52607.08,0
+CLM-8111,47,65,Basic,Metro,Single Vehicle Collision,Total Loss,Ambulance,1,1,1,1678.65,46708.45,0
+CLM-8112,68,114,Gold,Metro,Single Vehicle Collision,Minor Damage,None,1,3,1,2377.89,7905.8,0
+CLM-8113,36,58,Basic,Suburban,Parked Car Damage,Total Loss,Ambulance,0,2,1,1019.06,75135.99,0
+CLM-8114,66,40,Basic,Rural,Multi-Vehicle Collision,Total Loss,Ambulance,0,2,1,973.28,35709.85,1
+CLM-8115,21,8,Silver,Suburban,Vehicle Theft,Trivial Damage,Fire,0,1,0,2151.42,2156.89,0
+CLM-8116,43,62,Gold,Metro,Multi-Vehicle Collision,Major Damage,Police,3,0,1,795.49,15659.23,0
+CLM-8117,64,119,Silver,Rural,Multi-Vehicle Collision,Minor Damage,Police,1,1,12,2192.85,7002.62,0
+CLM-8118,51,66,Silver,Rural,Vehicle Theft,Major Damage,Police,1,3,2,1543.83,22432.04,1
+CLM-8119,71,63,Silver,Metro,Property Fire,Minor Damage,Police,2,0,25,1977.48,10144.5,0
+CLM-8120,41,84,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,Police,0,0,1,1925.88,9460.94,0
+CLM-8121,57,101,Gold,Rural,Property Fire,Total Loss,Police,0,3,1,2073.02,60023.23,1
+CLM-8122,30,38,Basic,Metro,Multi-Vehicle Collision,Major Damage,Police,3,0,1,1618.6,29988.43,1
+CLM-8123,32,53,Silver,Metro,Multi-Vehicle Collision,Major Damage,None,2,0,5,920.0,27330.93,0
+CLM-8124,25,94,Gold,Suburban,Parked Car Damage,Major Damage,Ambulance,0,2,1,1157.09,21282.28,0
+CLM-8125,21,94,Silver,Metro,Property Fire,Minor Damage,None,1,1,12,1430.16,6564.84,0
+CLM-8126,56,38,Basic,Suburban,Parked Car Damage,Minor Damage,None,0,1,1,1098.82,6501.07,0
+CLM-8127,70,70,Platinum,Metro,Vehicle Theft,Major Damage,Police,0,0,1,727.56,37912.55,1
+CLM-8128,34,9,Silver,Suburban,Single Vehicle Collision,Total Loss,Police,0,2,0,811.85,32045.3,1
+CLM-8129,47,3,Gold,Suburban,Property Fire,Total Loss,Ambulance,0,0,0,910.67,50966.47,1
+CLM-8130,61,23,Silver,Suburban,Vehicle Theft,Total Loss,None,0,2,0,2150.97,85616.82,1
+CLM-8131,22,44,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Police,1,3,0,999.47,35767.85,1
+CLM-8132,56,23,Silver,Metro,Property Fire,Major Damage,Police,1,1,5,1707.17,24850.25,0
+CLM-8133,55,107,Gold,Metro,Property Fire,Major Damage,Police,0,3,5,1141.96,37796.2,0
+CLM-8134,68,5,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Police,2,0,1,1912.7,11318.4,0
+CLM-8135,54,117,Gold,Metro,Property Fire,Minor Damage,Police,0,0,0,882.09,11231.5,0
+CLM-8136,36,53,Gold,Suburban,Property Fire,Major Damage,Police,0,0,0,958.96,22997.84,0
+CLM-8137,27,84,Silver,Metro,Multi-Vehicle Collision,Total Loss,None,2,0,1,1136.29,60229.58,0
+CLM-8138,72,60,Silver,Suburban,Property Fire,Trivial Damage,Police,0,1,12,1579.04,808.06,0
+CLM-8139,20,112,Gold,Metro,Multi-Vehicle Collision,Major Damage,None,3,3,0,958.17,23400.94,0
+CLM-8140,41,67,Gold,Rural,Vehicle Theft,Minor Damage,Police,0,1,2,1242.08,4096.49,0
+CLM-8141,45,84,Silver,Metro,Single Vehicle Collision,Minor Damage,Police,0,0,2,1451.84,8727.7,0
+CLM-8142,68,99,Platinum,Metro,Property Fire,Total Loss,None,2,0,1,1153.88,57630.43,1
+CLM-8143,23,41,Gold,Rural,Single Vehicle Collision,Total Loss,Police,0,1,1,2156.6,48986.74,1
+CLM-8144,49,98,Silver,Suburban,Single Vehicle Collision,Minor Damage,None,2,1,5,1619.97,7601.2,0
+CLM-8145,62,44,Basic,Metro,Parked Car Damage,Minor Damage,None,1,3,2,1300.38,10157.58,0
+CLM-8146,23,118,Basic,Metro,Parked Car Damage,Major Damage,Fire,0,0,5,943.91,19533.34,0
+CLM-8147,22,6,Basic,Metro,Multi-Vehicle Collision,Major Damage,Fire,2,0,1,1938.17,52701.27,0
+CLM-8148,44,78,Basic,Suburban,Property Fire,Major Damage,Fire,0,0,0,1074.66,16454.88,0
+CLM-8149,37,93,Silver,Metro,Vehicle Theft,Total Loss,None,1,3,2,847.91,58568.91,1
+CLM-8150,54,67,Gold,Metro,Property Fire,Major Damage,Police,0,0,2,1285.89,19972.33,0
+CLM-8151,68,94,Basic,Rural,Parked Car Damage,Trivial Damage,Police,2,1,2,1122.81,1361.93,0
+CLM-8152,39,87,Silver,Suburban,Vehicle Theft,Total Loss,Police,2,0,0,1902.75,84100.13,0
+CLM-8153,57,42,Basic,Metro,Multi-Vehicle Collision,Total Loss,None,0,0,1,1706.01,134739.37,1
+CLM-8154,52,80,Platinum,Rural,Property Fire,Trivial Damage,Police,3,0,0,1971.74,953.3,0
+CLM-8155,69,89,Platinum,Rural,Single Vehicle Collision,Minor Damage,None,0,0,0,1296.34,6578.31,0
+CLM-8156,52,8,Gold,Rural,Single Vehicle Collision,Minor Damage,None,0,0,5,1190.27,9593.62,0
+CLM-8157,57,120,Silver,Metro,Property Fire,Minor Damage,None,0,0,0,1091.24,9271.02,0
+CLM-8158,42,8,Silver,Rural,Parked Car Damage,Major Damage,Police,0,0,1,948.66,20991.74,0
+CLM-8159,40,66,Silver,Rural,Single Vehicle Collision,Minor Damage,Fire,1,0,0,2003.03,6901.13,0
+CLM-8160,62,86,Silver,Suburban,Property Fire,Total Loss,Police,1,1,0,1552.97,60915.82,0
+CLM-8161,27,48,Basic,Metro,Vehicle Theft,Major Damage,None,0,0,2,673.31,14545.49,0
+CLM-8162,35,102,Platinum,Suburban,Single Vehicle Collision,Total Loss,Police,1,0,2,1862.06,79947.59,0
+CLM-8163,54,88,Gold,Rural,Vehicle Theft,Major Damage,None,0,0,5,2017.16,53039.73,0
+CLM-8164,66,50,Silver,Suburban,Vehicle Theft,Trivial Damage,Fire,1,0,2,1196.35,1814.07,0
+CLM-8165,36,53,Basic,Rural,Parked Car Damage,Major Damage,None,2,0,2,1609.88,36497.96,0
+CLM-8166,62,87,Silver,Suburban,Single Vehicle Collision,Major Damage,Police,3,2,25,1456.89,29674.9,0
+CLM-8167,64,64,Gold,Metro,Single Vehicle Collision,Total Loss,Police,0,3,25,2298.59,49229.3,0
+CLM-8168,60,15,Gold,Suburban,Property Fire,Major Damage,Police,2,0,2,1786.59,13481.81,0
+CLM-8169,69,33,Basic,Suburban,Multi-Vehicle Collision,Minor Damage,Fire,0,0,25,963.59,11477.13,0
+CLM-8170,21,112,Silver,Suburban,Property Fire,Minor Damage,Police,2,0,1,1627.13,11752.61,0
+CLM-8171,53,6,Basic,Rural,Parked Car Damage,Major Damage,None,3,0,0,1828.29,23189.82,1
+CLM-8172,23,42,Silver,Metro,Multi-Vehicle Collision,Major Damage,Police,3,0,12,682.22,22190.24,0
+CLM-8173,28,59,Silver,Suburban,Parked Car Damage,Trivial Damage,Police,2,0,25,1751.91,1659.28,0
+CLM-8174,54,110,Basic,Suburban,Vehicle Theft,Total Loss,None,0,0,1,1176.07,125235.83,1
+CLM-8175,64,111,Silver,Suburban,Single Vehicle Collision,Major Damage,Fire,0,0,2,2082.22,24107.2,1
+CLM-8176,31,42,Silver,Suburban,Property Fire,Total Loss,Police,1,0,1,868.15,31660.88,0
+CLM-8177,49,18,Platinum,Suburban,Vehicle Theft,Minor Damage,Police,1,0,0,1279.14,11594.19,0
+CLM-8178,23,31,Basic,Suburban,Property Fire,Minor Damage,Police,3,0,0,1362.7,10575.99,0
+CLM-8179,37,47,Gold,Rural,Multi-Vehicle Collision,Minor Damage,Ambulance,1,1,25,1199.51,10728.34,0
+CLM-8180,68,15,Silver,Metro,Property Fire,Minor Damage,None,1,1,1,1728.13,8456.66,0
+CLM-8181,63,85,Platinum,Suburban,Vehicle Theft,Total Loss,Police,0,0,2,1923.19,30725.16,0
+CLM-8182,23,118,Platinum,Metro,Single Vehicle Collision,Major Damage,Ambulance,0,0,0,1799.59,31381.26,0
+CLM-8183,43,56,Platinum,Metro,Vehicle Theft,Minor Damage,None,0,0,0,1341.23,3416.72,0
+CLM-8184,25,33,Basic,Metro,Vehicle Theft,Major Damage,Ambulance,1,0,1,938.73,20024.03,0
+CLM-8185,41,12,Basic,Metro,Vehicle Theft,Minor Damage,None,0,1,0,1422.37,7331.45,1
+CLM-8186,68,77,Silver,Metro,Vehicle Theft,Minor Damage,Police,2,0,12,988.69,8317.78,0
+CLM-8187,31,117,Basic,Suburban,Single Vehicle Collision,Minor Damage,Police,0,1,5,729.69,11840.09,0
+CLM-8188,26,19,Silver,Metro,Single Vehicle Collision,Total Loss,None,1,1,1,2154.55,69704.52,0
+CLM-8189,54,108,Silver,Metro,Single Vehicle Collision,Minor Damage,None,3,1,1,2112.29,7276.03,0
+CLM-8190,27,76,Silver,Rural,Single Vehicle Collision,Major Damage,Ambulance,3,0,0,1894.75,18253.8,0
+CLM-8191,57,14,Basic,Suburban,Single Vehicle Collision,Major Damage,Police,1,0,5,1481.76,27678.74,0
+CLM-8192,69,38,Platinum,Suburban,Property Fire,Minor Damage,Police,2,3,1,1243.2,4127.95,1
+CLM-8193,57,106,Gold,Metro,Multi-Vehicle Collision,Minor Damage,None,1,0,12,2375.02,9878.68,0
+CLM-8194,56,4,Silver,Metro,Multi-Vehicle Collision,Major Damage,Ambulance,2,0,12,1980.72,26298.64,1
+CLM-8195,22,30,Platinum,Suburban,Multi-Vehicle Collision,Minor Damage,None,3,0,25,1185.03,5824.4,0
+CLM-8196,52,109,Gold,Metro,Parked Car Damage,Minor Damage,Ambulance,1,4,0,1830.68,5500.0,0
+CLM-8197,38,57,Silver,Suburban,Vehicle Theft,Trivial Damage,None,1,2,12,1832.8,3027.89,1
+CLM-8198,36,108,Gold,Suburban,Vehicle Theft,Minor Damage,Police,2,0,1,1526.75,7559.18,1
+CLM-8199,31,49,Silver,Metro,Vehicle Theft,Minor Damage,Ambulance,1,3,0,2209.31,11984.59,1
+CLM-8200,65,25,Platinum,Rural,Property Fire,Total Loss,Fire,0,1,2,1084.14,70082.04,0
+CLM-8201,63,71,Platinum,Metro,Vehicle Theft,Minor Damage,None,2,0,0,2092.12,9274.16,0
+CLM-8202,32,25,Platinum,Suburban,Single Vehicle Collision,Total Loss,Ambulance,1,0,1,1256.04,58947.27,0
+CLM-8203,40,29,Silver,Rural,Single Vehicle Collision,Major Damage,None,0,0,2,1611.95,31186.3,0
+CLM-8204,40,57,Silver,Metro,Vehicle Theft,Major Damage,None,1,0,0,983.79,28684.89,0
+CLM-8205,25,84,Basic,Metro,Multi-Vehicle Collision,Major Damage,Police,2,1,1,1257.14,34978.28,0
+CLM-8206,32,6,Gold,Metro,Multi-Vehicle Collision,Major Damage,Police,0,1,5,2227.23,20673.54,0
+CLM-8207,42,109,Silver,Suburban,Single Vehicle Collision,Trivial Damage,Police,3,4,12,994.53,2208.23,0
+CLM-8208,40,68,Gold,Suburban,Vehicle Theft,Minor Damage,Police,2,0,1,2245.76,7429.43,0
+CLM-8209,35,44,Gold,Metro,Multi-Vehicle Collision,Major Damage,None,2,0,2,1040.79,24659.1,0
+CLM-8210,35,71,Gold,Suburban,Property Fire,Major Damage,Fire,1,0,2,758.53,28431.54,0
+CLM-8211,31,103,Gold,Suburban,Vehicle Theft,Total Loss,Fire,2,0,1,1975.9,70380.32,0
+CLM-8212,72,78,Silver,Metro,Vehicle Theft,Major Damage,Ambulance,2,0,2,1238.98,36880.88,0
+CLM-8213,48,66,Silver,Suburban,Multi-Vehicle Collision,Major Damage,None,2,2,1,2087.5,13984.09,0
+CLM-8214,46,31,Gold,Metro,Property Fire,Minor Damage,Ambulance,2,1,1,1640.28,9093.83,0
+CLM-8215,69,96,Basic,Suburban,Property Fire,Minor Damage,Fire,0,0,1,2325.01,11724.5,0
+CLM-8216,70,24,Silver,Metro,Parked Car Damage,Minor Damage,Police,0,0,12,693.18,6025.4,0
+CLM-8217,55,53,Silver,Metro,Parked Car Damage,Minor Damage,Police,1,3,1,714.42,8063.38,0
+CLM-8218,22,63,Basic,Metro,Parked Car Damage,Trivial Damage,Police,1,0,2,1430.58,2944.79,0
+CLM-8219,40,9,Silver,Metro,Multi-Vehicle Collision,Trivial Damage,Police,0,0,0,2060.58,1049.8,0
+CLM-8220,23,34,Basic,Suburban,Property Fire,Total Loss,Fire,0,1,2,680.92,45151.88,0
+CLM-8221,28,92,Silver,Metro,Single Vehicle Collision,Total Loss,None,1,4,1,921.11,60503.84,1
+CLM-8222,26,46,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,None,0,0,2,2071.11,8046.72,0
+CLM-8223,64,65,Basic,Rural,Parked Car Damage,Total Loss,Police,0,1,1,1772.63,64700.57,0
+CLM-8224,43,36,Basic,Metro,Vehicle Theft,Total Loss,None,1,0,1,953.03,39629.61,0
+CLM-8225,56,73,Silver,Suburban,Property Fire,Minor Damage,Police,0,0,1,1730.67,3199.54,0
+CLM-8226,67,11,Gold,Rural,Parked Car Damage,Major Damage,Fire,0,0,5,1620.39,28846.84,0
+CLM-8227,62,8,Silver,Suburban,Multi-Vehicle Collision,Major Damage,Police,0,0,0,2365.08,25359.05,0
+CLM-8228,62,67,Silver,Rural,Single Vehicle Collision,Total Loss,None,0,0,0,1141.8,66259.36,0
+CLM-8229,27,106,Gold,Metro,Parked Car Damage,Minor Damage,Police,2,0,1,1749.24,11016.17,0
+CLM-8230,23,20,Basic,Metro,Property Fire,Total Loss,Police,2,0,5,1315.41,44892.64,0
+CLM-8231,31,69,Platinum,Metro,Single Vehicle Collision,Major Damage,Ambulance,0,0,5,1833.08,36701.34,0
+CLM-8232,29,117,Silver,Suburban,Property Fire,Trivial Damage,None,1,0,0,1573.74,2129.07,0
+CLM-8233,36,117,Platinum,Suburban,Vehicle Theft,Minor Damage,Ambulance,1,0,5,1440.92,9736.08,0
+CLM-8234,48,113,Gold,Suburban,Parked Car Damage,Major Damage,Police,0,2,0,1114.0,23817.96,0
+CLM-8235,69,1,Basic,Suburban,Property Fire,Major Damage,Police,2,2,0,1127.43,30161.23,0
+CLM-8236,67,23,Basic,Suburban,Property Fire,Major Damage,Police,0,2,0,2285.9,32024.95,0
+CLM-8237,44,32,Basic,Rural,Vehicle Theft,Major Damage,Ambulance,1,1,0,2357.57,31359.98,0
+CLM-8238,20,60,Basic,Suburban,Single Vehicle Collision,Total Loss,Ambulance,1,3,1,1596.1,63056.6,0
+CLM-8239,26,74,Basic,Metro,Property Fire,Minor Damage,Fire,1,1,0,712.3,3826.2,0
+CLM-8240,59,85,Basic,Metro,Single Vehicle Collision,Minor Damage,None,3,3,1,724.23,3181.95,0
+CLM-8241,21,1,Silver,Metro,Vehicle Theft,Minor Damage,Police,0,0,1,1173.93,8934.96,0
+CLM-8242,38,17,Silver,Metro,Vehicle Theft,Major Damage,Fire,0,1,0,834.9,27932.44,0
+CLM-8243,63,38,Silver,Metro,Property Fire,Minor Damage,Police,3,0,0,1331.44,4781.76,0
+CLM-8244,55,36,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,Ambulance,1,0,0,2390.96,3671.47,0
+CLM-8245,46,46,Platinum,Rural,Single Vehicle Collision,Total Loss,None,3,3,2,2058.52,61686.97,0
+CLM-8246,24,119,Silver,Suburban,Single Vehicle Collision,Total Loss,Police,1,0,1,2320.59,46264.04,0
+CLM-8247,29,105,Gold,Metro,Multi-Vehicle Collision,Minor Damage,None,0,3,25,1149.0,4062.1,0
+CLM-8248,32,44,Basic,Metro,Multi-Vehicle Collision,Trivial Damage,Police,0,0,2,827.8,1349.89,0
+CLM-8249,29,68,Gold,Suburban,Property Fire,Major Damage,Police,0,0,0,2161.36,33712.79,0
+CLM-8250,62,31,Silver,Metro,Single Vehicle Collision,Major Damage,Police,1,0,25,1725.62,25696.01,0
+CLM-8251,43,69,Basic,Rural,Vehicle Theft,Trivial Damage,Ambulance,3,0,0,1357.97,3206.66,0
+CLM-8252,39,9,Platinum,Metro,Single Vehicle Collision,Minor Damage,None,0,0,1,1000.68,7870.58,0
+CLM-8253,45,61,Gold,Metro,Vehicle Theft,Minor Damage,None,0,1,0,1466.33,11176.74,0
+CLM-8254,40,36,Basic,Suburban,Single Vehicle Collision,Minor Damage,None,2,0,0,676.39,11238.74,0
+CLM-8255,44,25,Gold,Suburban,Property Fire,Major Damage,Police,0,3,12,1648.29,18381.11,1
+CLM-8256,43,7,Basic,Metro,Property Fire,Major Damage,Police,0,1,0,1633.49,35746.93,0
+CLM-8257,25,64,Gold,Metro,Property Fire,Total Loss,Police,3,0,25,769.27,39233.42,1
+CLM-8258,71,41,Basic,Rural,Single Vehicle Collision,Major Damage,Police,1,1,1,1310.74,21447.8,0
+CLM-8259,33,33,Basic,Suburban,Multi-Vehicle Collision,Major Damage,None,2,1,0,1707.02,13850.7,0
+CLM-8260,32,8,Silver,Metro,Single Vehicle Collision,Major Damage,Police,0,0,25,741.24,27304.69,1
+CLM-8261,58,53,Silver,Metro,Parked Car Damage,Total Loss,Police,2,0,1,1208.96,82681.1,1
+CLM-8262,46,105,Gold,Metro,Property Fire,Minor Damage,None,1,0,5,2185.09,6898.18,0
+CLM-8263,22,83,Basic,Metro,Multi-Vehicle Collision,Major Damage,None,2,1,0,1012.73,13015.97,0
+CLM-8264,24,114,Silver,Suburban,Parked Car Damage,Minor Damage,None,1,1,2,1481.07,7373.23,0
+CLM-8265,51,31,Silver,Rural,Property Fire,Total Loss,Police,0,1,0,1907.43,71099.6,1
+CLM-8266,53,106,Silver,Rural,Vehicle Theft,Minor Damage,Police,3,0,0,1126.39,6677.84,0
+CLM-8267,56,106,Silver,Metro,Parked Car Damage,Total Loss,Police,0,2,0,668.24,78913.58,1
+CLM-8268,30,96,Silver,Suburban,Property Fire,Minor Damage,Police,0,3,1,2126.62,10486.18,1
+CLM-8269,31,26,Silver,Rural,Property Fire,Total Loss,Police,1,2,0,1192.59,56610.64,0
+CLM-8270,34,10,Platinum,Suburban,Vehicle Theft,Major Damage,Fire,2,0,2,2244.48,27457.7,0
+CLM-8271,62,44,Platinum,Suburban,Multi-Vehicle Collision,Minor Damage,Police,2,0,2,1081.55,3466.59,0
+CLM-8272,63,37,Platinum,Metro,Single Vehicle Collision,Major Damage,Fire,1,2,5,1123.59,30242.06,1
+CLM-8273,43,34,Basic,Suburban,Vehicle Theft,Total Loss,None,0,1,1,732.81,59674.09,0
+CLM-8274,39,59,Silver,Metro,Parked Car Damage,Minor Damage,Ambulance,2,0,0,951.0,10359.81,0
+CLM-8275,58,61,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,None,3,0,0,1038.6,3627.93,0
+CLM-8276,31,5,Silver,Suburban,Parked Car Damage,Minor Damage,Police,1,3,25,2215.14,15288.56,0
+CLM-8277,33,51,Gold,Metro,Single Vehicle Collision,Minor Damage,Police,1,2,5,1687.55,7021.22,0
+CLM-8278,60,117,Basic,Metro,Parked Car Damage,Total Loss,Ambulance,0,0,5,2281.18,76236.12,0
+CLM-8279,38,107,Basic,Metro,Parked Car Damage,Major Damage,None,3,2,2,2049.68,18064.83,0
+CLM-8280,65,29,Gold,Suburban,Parked Car Damage,Total Loss,Police,1,2,1,1722.43,75058.21,0
+CLM-8281,25,33,Gold,Metro,Parked Car Damage,Major Damage,Ambulance,2,1,1,678.65,22656.66,0
+CLM-8282,61,58,Silver,Suburban,Single Vehicle Collision,Minor Damage,Police,1,1,1,1415.75,6647.87,0
+CLM-8283,65,10,Silver,Rural,Vehicle Theft,Total Loss,Police,2,0,5,2187.57,60331.79,0
+CLM-8284,65,70,Gold,Suburban,Vehicle Theft,Major Damage,Fire,1,2,1,1434.45,30903.35,0
+CLM-8285,45,77,Basic,Rural,Property Fire,Total Loss,Police,0,0,0,1462.68,76961.17,0
+CLM-8286,72,109,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Ambulance,1,4,5,1303.58,3116.14,0
+CLM-8287,36,90,Gold,Suburban,Single Vehicle Collision,Total Loss,None,0,2,0,1425.23,79262.69,1
+CLM-8288,67,81,Silver,Suburban,Property Fire,Trivial Damage,Fire,1,1,0,1967.64,2281.37,0
+CLM-8289,72,27,Gold,Rural,Single Vehicle Collision,Total Loss,Police,0,4,0,2282.93,71618.84,0
+CLM-8290,39,54,Gold,Rural,Single Vehicle Collision,Minor Damage,Ambulance,0,1,0,1856.49,4537.58,0
+CLM-8291,29,105,Silver,Metro,Vehicle Theft,Total Loss,None,2,0,1,2394.77,44873.72,0
+CLM-8292,61,30,Basic,Rural,Single Vehicle Collision,Minor Damage,None,0,0,5,2199.27,3232.37,0
+CLM-8293,47,30,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,None,0,0,0,1512.86,9790.23,0
+CLM-8294,36,47,Silver,Metro,Single Vehicle Collision,Trivial Damage,Ambulance,1,1,12,1421.74,3400.58,0
+CLM-8295,26,7,Gold,Metro,Vehicle Theft,Total Loss,None,2,0,1,1142.62,79913.17,0
+CLM-8296,72,59,Gold,Metro,Vehicle Theft,Total Loss,Police,2,0,1,2221.54,46504.32,1
+CLM-8297,54,35,Silver,Rural,Property Fire,Major Damage,None,1,0,1,1543.98,24561.02,1
+CLM-8298,21,31,Basic,Metro,Vehicle Theft,Minor Damage,Ambulance,0,0,0,717.68,5082.13,0
+CLM-8299,72,28,Gold,Suburban,Multi-Vehicle Collision,Major Damage,Police,3,0,5,847.93,26156.27,0
+CLM-8300,23,80,Basic,Metro,Multi-Vehicle Collision,Major Damage,None,0,0,1,1371.41,46168.72,0
+CLM-8301,27,33,Silver,Metro,Multi-Vehicle Collision,Minor Damage,Police,2,1,1,1372.27,11486.9,0
+CLM-8302,22,34,Platinum,Metro,Multi-Vehicle Collision,Total Loss,Ambulance,1,3,0,2109.72,66644.22,1
+CLM-8303,23,23,Basic,Metro,Property Fire,Total Loss,None,1,1,1,763.0,46115.05,1
+CLM-8304,52,39,Silver,Metro,Vehicle Theft,Total Loss,Ambulance,3,1,5,1889.49,64558.22,0
+CLM-8305,20,31,Basic,Metro,Vehicle Theft,Major Damage,Police,1,2,25,2175.27,44760.05,0
+CLM-8306,21,113,Silver,Suburban,Property Fire,Minor Damage,Police,0,1,2,886.33,3841.48,0
+CLM-8307,38,19,Basic,Metro,Multi-Vehicle Collision,Major Damage,Ambulance,1,0,1,1895.67,33019.74,0
+CLM-8308,58,21,Basic,Metro,Vehicle Theft,Major Damage,Police,0,1,1,849.2,23412.43,0
+CLM-8309,42,54,Silver,Suburban,Single Vehicle Collision,Total Loss,None,1,0,2,1457.46,73244.71,0
+CLM-8310,58,103,Platinum,Suburban,Multi-Vehicle Collision,Major Damage,Ambulance,0,1,2,797.44,19290.74,0
+CLM-8311,69,84,Platinum,Metro,Single Vehicle Collision,Major Damage,Ambulance,0,0,0,913.88,20323.45,0
+CLM-8312,51,85,Gold,Metro,Parked Car Damage,Total Loss,None,1,0,12,974.62,46436.17,1
+CLM-8313,30,70,Basic,Metro,Single Vehicle Collision,Minor Damage,None,2,2,1,2241.54,8028.3,1
+CLM-8314,39,40,Platinum,Suburban,Vehicle Theft,Total Loss,Police,0,0,0,1857.55,56320.34,0
+CLM-8315,57,115,Gold,Suburban,Parked Car Damage,Major Damage,Ambulance,0,4,1,2037.34,33909.35,0
+CLM-8316,66,69,Silver,Metro,Parked Car Damage,Major Damage,None,2,0,0,1137.44,30137.58,0
+CLM-8317,51,92,Platinum,Metro,Vehicle Theft,Major Damage,None,1,0,0,1447.76,29037.01,0
+CLM-8318,26,58,Silver,Rural,Property Fire,Total Loss,Fire,1,1,2,1346.48,67245.02,1
+CLM-8319,25,107,Gold,Metro,Parked Car Damage,Minor Damage,None,0,0,1,1238.67,5068.29,0
+CLM-8320,62,4,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,Police,1,3,0,1620.34,9513.26,0
+CLM-8321,60,91,Silver,Metro,Vehicle Theft,Major Damage,Police,0,2,5,1550.01,22476.0,1
+CLM-8322,70,92,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Fire,3,2,2,1853.78,9238.53,0
+CLM-8323,63,47,Gold,Suburban,Property Fire,Major Damage,Police,1,0,1,989.49,21646.22,0
+CLM-8324,40,95,Silver,Metro,Multi-Vehicle Collision,Major Damage,Fire,2,2,1,1350.43,22778.89,1
+CLM-8325,52,63,Platinum,Suburban,Multi-Vehicle Collision,Major Damage,Police,0,0,5,1888.89,17343.06,0
+CLM-8326,59,23,Silver,Rural,Single Vehicle Collision,Minor Damage,None,1,0,0,1078.34,4175.36,0
+CLM-8327,48,54,Gold,Suburban,Parked Car Damage,Minor Damage,Police,0,2,0,1516.65,6511.47,0
+CLM-8328,41,30,Basic,Metro,Vehicle Theft,Trivial Damage,Fire,0,0,1,2013.53,2740.16,0
+CLM-8329,43,7,Gold,Suburban,Parked Car Damage,Minor Damage,Police,1,2,0,1662.92,8620.1,0
+CLM-8330,63,100,Basic,Suburban,Property Fire,Minor Damage,Fire,1,0,5,1360.44,3797.54,0
+CLM-8331,62,104,Basic,Metro,Parked Car Damage,Total Loss,None,1,0,25,1045.74,43642.83,0
+CLM-8332,57,62,Gold,Metro,Vehicle Theft,Major Damage,None,0,2,1,1320.41,33298.46,0
+CLM-8333,41,102,Basic,Suburban,Multi-Vehicle Collision,Minor Damage,None,3,0,1,1311.69,10087.79,0
+CLM-8334,49,98,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Ambulance,1,1,1,1943.2,21177.44,0
+CLM-8335,55,113,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,Police,0,0,2,2252.14,10304.81,0
+CLM-8336,41,58,Silver,Suburban,Parked Car Damage,Minor Damage,Ambulance,2,0,12,778.22,8670.91,0
+CLM-8337,69,46,Basic,Rural,Multi-Vehicle Collision,Major Damage,Police,0,1,2,1513.63,30705.75,0
+CLM-8338,49,28,Basic,Rural,Parked Car Damage,Minor Damage,None,0,2,12,2137.98,13993.84,0
+CLM-8339,58,120,Silver,Metro,Single Vehicle Collision,Major Damage,Fire,1,0,5,1312.27,30782.47,0
+CLM-8340,28,78,Platinum,Metro,Single Vehicle Collision,Total Loss,None,0,1,2,1984.42,83092.36,0
+CLM-8341,40,93,Platinum,Metro,Vehicle Theft,Major Damage,Police,0,0,0,1676.17,33904.08,0
+CLM-8342,25,95,Silver,Metro,Multi-Vehicle Collision,Trivial Damage,Police,2,1,0,664.8,1846.21,0
+CLM-8343,42,111,Platinum,Metro,Vehicle Theft,Major Damage,None,1,0,0,863.97,26828.06,0
+CLM-8344,66,96,Basic,Suburban,Single Vehicle Collision,Minor Damage,Police,1,0,0,1475.44,6519.74,0
+CLM-8345,61,65,Basic,Rural,Property Fire,Trivial Damage,Police,0,1,1,1758.82,3443.08,0
+CLM-8346,45,21,Basic,Metro,Single Vehicle Collision,Total Loss,Fire,0,0,2,2344.94,44483.31,0
+CLM-8347,42,32,Silver,Metro,Vehicle Theft,Major Damage,Police,0,0,0,2374.98,23857.98,0
+CLM-8348,27,30,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Police,0,4,1,2085.62,26826.67,0
+CLM-8349,58,81,Silver,Suburban,Parked Car Damage,Minor Damage,Fire,2,2,0,760.46,11142.9,0
+CLM-8350,29,104,Basic,Metro,Parked Car Damage,Major Damage,Police,2,0,0,839.36,19858.55,1
+CLM-8351,70,93,Silver,Suburban,Parked Car Damage,Major Damage,Fire,0,3,1,1769.7,28048.65,0
+CLM-8352,36,46,Silver,Metro,Multi-Vehicle Collision,Minor Damage,Ambulance,0,0,1,2221.28,9154.29,0
+CLM-8353,22,64,Silver,Suburban,Vehicle Theft,Minor Damage,Police,0,0,1,1972.34,8620.61,0
+CLM-8354,22,17,Silver,Metro,Vehicle Theft,Minor Damage,None,0,0,1,2303.62,9367.53,0
+CLM-8355,34,102,Gold,Suburban,Vehicle Theft,Major Damage,None,1,0,0,2166.23,32581.4,0
+CLM-8356,62,8,Basic,Rural,Vehicle Theft,Total Loss,None,1,0,1,1507.16,42611.89,0
+CLM-8357,32,67,Silver,Suburban,Vehicle Theft,Total Loss,Police,1,0,0,2255.23,72218.81,0
+CLM-8358,39,81,Silver,Suburban,Single Vehicle Collision,Total Loss,Police,1,0,0,1406.11,30589.11,0
+CLM-8359,33,45,Silver,Metro,Property Fire,Major Damage,None,1,3,2,1154.54,23797.14,0
+CLM-8360,68,6,Platinum,Metro,Vehicle Theft,Minor Damage,Police,0,0,1,906.08,3738.23,0
+CLM-8361,43,71,Basic,Metro,Single Vehicle Collision,Minor Damage,Police,2,0,2,1440.48,7064.04,0
+CLM-8362,23,113,Gold,Suburban,Multi-Vehicle Collision,Major Damage,Ambulance,1,3,1,1518.86,33083.43,0
+CLM-8363,49,41,Basic,Metro,Multi-Vehicle Collision,Major Damage,None,3,1,1,1632.77,32965.83,0
+CLM-8364,68,80,Silver,Suburban,Property Fire,Minor Damage,Police,1,1,2,1423.11,4572.69,0
+CLM-8365,65,84,Silver,Metro,Multi-Vehicle Collision,Minor Damage,None,2,2,0,861.73,11309.05,0
+CLM-8366,38,77,Silver,Suburban,Vehicle Theft,Major Damage,Police,1,0,5,909.0,28583.87,0
+CLM-8367,40,103,Silver,Metro,Parked Car Damage,Minor Damage,None,2,0,25,683.64,9629.3,0
+CLM-8368,38,7,Gold,Suburban,Parked Car Damage,Minor Damage,Police,1,0,1,1985.62,11295.03,0
+CLM-8369,37,99,Silver,Metro,Property Fire,Total Loss,None,2,1,5,1161.55,55001.07,0
+CLM-8370,39,57,Gold,Metro,Property Fire,Total Loss,Police,2,0,0,1138.9,41578.35,0
+CLM-8371,28,106,Platinum,Suburban,Parked Car Damage,Trivial Damage,None,1,1,0,2261.82,876.97,0
+CLM-8372,52,1,Basic,Rural,Property Fire,Major Damage,Ambulance,0,0,1,733.63,37538.66,1
+CLM-8373,66,49,Platinum,Metro,Multi-Vehicle Collision,Total Loss,Ambulance,0,1,0,1973.59,57699.2,0
+CLM-8374,41,29,Silver,Suburban,Property Fire,Trivial Damage,Fire,2,2,1,1737.18,2209.68,0
+CLM-8375,69,49,Silver,Rural,Single Vehicle Collision,Major Damage,Police,0,2,2,838.94,32085.46,0
+CLM-8376,31,62,Platinum,Metro,Multi-Vehicle Collision,Major Damage,Police,0,0,0,871.11,25513.14,0
+CLM-8377,34,80,Silver,Metro,Multi-Vehicle Collision,Trivial Damage,None,0,0,1,1126.31,905.09,0
+CLM-8378,42,52,Basic,Metro,Multi-Vehicle Collision,Total Loss,Police,0,1,0,911.82,63916.65,0
+CLM-8379,72,5,Gold,Suburban,Parked Car Damage,Total Loss,Police,0,0,0,2031.92,39424.3,0
+CLM-8380,25,52,Basic,Metro,Property Fire,Major Damage,Ambulance,0,0,1,1423.7,13381.16,0
+CLM-8381,51,67,Silver,Metro,Multi-Vehicle Collision,Total Loss,Police,1,3,0,968.32,72040.65,1
+CLM-8382,66,78,Platinum,Suburban,Property Fire,Trivial Damage,Police,1,3,1,719.45,963.57,0
+CLM-8383,59,102,Gold,Suburban,Vehicle Theft,Minor Damage,None,0,2,0,750.14,10908.54,0
+CLM-8384,42,90,Silver,Suburban,Parked Car Damage,Total Loss,Police,1,0,0,1422.78,81260.05,0
+CLM-8385,56,12,Platinum,Metro,Parked Car Damage,Major Damage,Police,1,0,5,794.89,15254.93,0
+CLM-8386,60,113,Silver,Rural,Vehicle Theft,Major Damage,Ambulance,1,0,1,1221.49,35279.32,0
+CLM-8387,47,112,Silver,Metro,Property Fire,Major Damage,Police,2,0,0,2314.39,34020.94,0
+CLM-8388,23,80,Silver,Rural,Single Vehicle Collision,Total Loss,Police,0,0,1,1688.56,40565.23,0
+CLM-8389,60,35,Gold,Metro,Vehicle Theft,Minor Damage,Police,0,0,12,1470.98,10960.57,0
+CLM-8390,23,45,Gold,Suburban,Multi-Vehicle Collision,Total Loss,Fire,1,0,0,936.44,46702.47,0
+CLM-8391,52,82,Platinum,Rural,Parked Car Damage,Major Damage,None,0,0,1,767.48,36125.73,0
+CLM-8392,39,29,Gold,Suburban,Property Fire,Minor Damage,None,0,0,0,1495.12,5188.61,0
+CLM-8393,25,52,Basic,Rural,Property Fire,Minor Damage,Ambulance,0,1,25,2390.8,6391.63,0
+CLM-8394,68,3,Silver,Rural,Vehicle Theft,Total Loss,Fire,0,1,1,1910.57,104061.86,1
+CLM-8395,38,77,Silver,Suburban,Multi-Vehicle Collision,Major Damage,Police,0,2,1,728.04,34501.74,0
+CLM-8396,70,71,Basic,Metro,Property Fire,Minor Damage,Police,0,2,1,980.64,3908.05,1
+CLM-8397,34,48,Basic,Metro,Vehicle Theft,Minor Damage,Ambulance,0,0,1,817.82,10047.34,0
+CLM-8398,21,42,Gold,Suburban,Property Fire,Total Loss,Police,1,0,1,1234.56,58553.92,0
+CLM-8399,30,104,Silver,Suburban,Parked Car Damage,Major Damage,Ambulance,1,0,1,863.2,24898.67,0
+CLM-8400,38,57,Basic,Metro,Parked Car Damage,Minor Damage,None,2,1,1,1417.81,11722.55,0
+CLM-8401,24,39,Silver,Metro,Parked Car Damage,Minor Damage,Fire,1,0,0,1827.21,4678.0,0
+CLM-8402,57,70,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,None,1,2,0,1597.5,7597.75,1
+CLM-8403,33,47,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,None,0,0,2,1183.93,3448.48,0
+CLM-8404,54,66,Gold,Rural,Vehicle Theft,Major Damage,Police,0,0,12,2108.78,32132.82,1
+CLM-8405,59,67,Basic,Metro,Vehicle Theft,Minor Damage,Ambulance,2,3,0,2207.84,11090.13,0
+CLM-8406,70,92,Gold,Suburban,Single Vehicle Collision,Minor Damage,None,0,0,0,1148.58,11756.15,0
+CLM-8407,32,86,Gold,Metro,Parked Car Damage,Total Loss,None,1,1,0,2109.66,66244.62,0
+CLM-8408,51,36,Silver,Suburban,Multi-Vehicle Collision,Trivial Damage,Police,0,0,0,1315.07,3359.64,0
+CLM-8409,70,66,Silver,Suburban,Multi-Vehicle Collision,Total Loss,Police,0,4,0,1224.42,69655.83,1
+CLM-8410,44,91,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,None,3,4,0,897.37,7751.87,0
+CLM-8411,67,38,Platinum,Suburban,Vehicle Theft,Major Damage,Police,0,0,1,1222.74,29548.57,0
+CLM-8412,49,120,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,Police,0,0,12,1401.21,4333.83,0
+CLM-8413,69,113,Gold,Metro,Parked Car Damage,Major Damage,Police,1,1,2,1064.15,29930.08,0
+CLM-8414,38,13,Silver,Suburban,Property Fire,Major Damage,None,2,0,25,2127.78,21716.79,0
+CLM-8415,40,39,Basic,Metro,Vehicle Theft,Major Damage,Police,0,4,0,1055.62,34749.96,0
+CLM-8416,63,37,Silver,Metro,Parked Car Damage,Total Loss,Ambulance,2,0,0,1999.8,53998.48,0
+CLM-8417,64,87,Silver,Suburban,Vehicle Theft,Minor Damage,Police,2,1,12,1024.14,5841.48,0
+CLM-8418,71,119,Basic,Metro,Parked Car Damage,Trivial Damage,Fire,3,1,12,1177.99,1024.25,0
+CLM-8419,40,16,Silver,Suburban,Parked Car Damage,Major Damage,Police,1,1,1,1973.89,28427.49,0
+CLM-8420,37,107,Silver,Metro,Vehicle Theft,Total Loss,Police,1,2,12,1914.31,61398.56,1
+CLM-8421,57,65,Silver,Metro,Multi-Vehicle Collision,Minor Damage,None,1,0,2,1710.74,6680.25,0
+CLM-8422,66,11,Basic,Rural,Property Fire,Minor Damage,Police,2,2,1,1252.07,11557.19,0
+CLM-8423,50,47,Gold,Suburban,Multi-Vehicle Collision,Total Loss,Fire,3,2,0,1275.95,82492.68,0
+CLM-8424,60,13,Silver,Suburban,Vehicle Theft,Minor Damage,Police,0,0,0,1506.57,7169.89,0
+CLM-8425,58,58,Gold,Metro,Multi-Vehicle Collision,Major Damage,Police,2,0,2,2152.81,26368.55,0
+CLM-8426,24,13,Silver,Metro,Vehicle Theft,Total Loss,Police,3,0,1,817.2,77234.53,0
+CLM-8427,31,66,Silver,Metro,Multi-Vehicle Collision,Trivial Damage,Police,0,0,1,887.93,3129.96,0
+CLM-8428,21,42,Silver,Rural,Multi-Vehicle Collision,Total Loss,Police,2,0,0,952.54,61035.16,0
+CLM-8429,40,112,Silver,Metro,Multi-Vehicle Collision,Total Loss,None,0,0,2,1154.57,49250.13,0
+CLM-8430,55,98,Gold,Metro,Single Vehicle Collision,Minor Damage,Police,1,0,2,2207.97,9074.33,0
+CLM-8431,29,41,Silver,Rural,Multi-Vehicle Collision,Minor Damage,Police,0,0,1,1316.69,6080.87,0
+CLM-8432,36,27,Gold,Metro,Multi-Vehicle Collision,Trivial Damage,Police,2,1,0,785.72,2550.19,0
+CLM-8433,62,108,Gold,Metro,Property Fire,Major Damage,Police,2,0,2,2164.44,32173.96,0
+CLM-8434,56,81,Basic,Suburban,Vehicle Theft,Minor Damage,Fire,0,1,25,662.49,7956.28,0
+CLM-8435,64,11,Basic,Suburban,Single Vehicle Collision,Total Loss,Police,0,0,1,1686.33,30001.05,1
+CLM-8436,25,67,Silver,Rural,Parked Car Damage,Total Loss,None,3,0,1,881.23,64827.99,0
+CLM-8437,51,61,Basic,Metro,Property Fire,Minor Damage,Ambulance,0,0,2,665.63,6209.0,0
+CLM-8438,50,110,Silver,Metro,Parked Car Damage,Total Loss,Police,1,0,2,2389.9,84782.79,0
+CLM-8439,22,1,Silver,Suburban,Parked Car Damage,Trivial Damage,Police,0,1,1,1308.44,2381.26,0
+CLM-8440,38,22,Silver,Metro,Vehicle Theft,Minor Damage,Ambulance,1,1,1,2042.95,9016.53,0
+CLM-8441,50,109,Silver,Rural,Vehicle Theft,Major Damage,Ambulance,2,0,2,2006.45,21859.38,0
+CLM-8442,35,11,Silver,Metro,Vehicle Theft,Total Loss,None,1,0,0,800.78,70611.06,0
+CLM-8443,50,88,Silver,Metro,Single Vehicle Collision,Minor Damage,Police,0,1,0,1801.54,10014.03,0
+CLM-8444,22,105,Gold,Rural,Parked Car Damage,Trivial Damage,Ambulance,2,1,1,1007.75,2951.37,0
+CLM-8445,67,118,Gold,Suburban,Single Vehicle Collision,Minor Damage,Police,0,0,2,2002.26,4500.14,0
+CLM-8446,41,1,Silver,Rural,Multi-Vehicle Collision,Major Damage,Ambulance,0,1,2,865.7,22602.15,0
+CLM-8447,60,10,Silver,Metro,Multi-Vehicle Collision,Major Damage,None,2,2,1,1789.12,22133.02,0
+CLM-8448,44,4,Silver,Metro,Vehicle Theft,Minor Damage,Ambulance,0,0,1,757.96,9878.72,0
+CLM-8449,52,67,Silver,Metro,Single Vehicle Collision,Trivial Damage,Ambulance,2,1,0,1494.45,2446.66,0
+CLM-8450,63,76,Silver,Metro,Property Fire,Trivial Damage,Police,3,1,25,2189.61,1999.54,0
+CLM-8451,59,15,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Fire,1,2,0,1599.51,17532.02,0
+CLM-8452,45,84,Gold,Metro,Single Vehicle Collision,Total Loss,Ambulance,0,1,0,2188.03,52212.3,0
+CLM-8453,52,99,Basic,Suburban,Property Fire,Minor Damage,None,2,1,1,1507.16,3514.74,0
+CLM-8454,66,104,Silver,Metro,Multi-Vehicle Collision,Trivial Damage,None,2,0,0,1891.87,2608.07,1
+CLM-8455,26,82,Platinum,Suburban,Vehicle Theft,Minor Damage,Police,2,1,1,1322.64,10055.98,1
+CLM-8456,72,71,Gold,Metro,Property Fire,Trivial Damage,Ambulance,1,0,1,1301.14,2372.52,0
+CLM-8457,45,99,Basic,Rural,Property Fire,Minor Damage,Police,0,0,1,2258.0,11202.36,0
+CLM-8458,64,32,Silver,Metro,Multi-Vehicle Collision,Total Loss,Fire,1,0,0,1715.14,56930.11,0
+CLM-8459,32,51,Platinum,Metro,Vehicle Theft,Major Damage,Fire,2,1,1,1411.59,32892.73,0
+CLM-8460,62,21,Silver,Rural,Multi-Vehicle Collision,Total Loss,Police,2,0,12,757.94,77446.25,0
+CLM-8461,45,116,Platinum,Rural,Single Vehicle Collision,Major Damage,Police,3,0,0,1908.6,21204.16,0
+CLM-8462,30,38,Basic,Metro,Property Fire,Trivial Damage,None,0,0,1,1669.04,2888.79,0
+CLM-8463,30,71,Basic,Metro,Multi-Vehicle Collision,Total Loss,Police,2,1,2,1542.25,60015.21,0
+CLM-8464,44,13,Gold,Rural,Vehicle Theft,Trivial Damage,Police,2,2,1,703.67,1243.86,0
+CLM-8465,59,44,Silver,Rural,Property Fire,Trivial Damage,Fire,0,3,5,1157.58,2154.08,0
+CLM-8466,23,100,Silver,Metro,Property Fire,Minor Damage,Ambulance,3,2,5,2018.25,7439.99,0
+CLM-8467,30,41,Basic,Suburban,Property Fire,Minor Damage,Fire,0,0,1,1546.17,6272.6,0
+CLM-8468,29,73,Gold,Rural,Vehicle Theft,Major Damage,Police,2,0,0,2346.22,24807.79,0
+CLM-8469,49,63,Silver,Metro,Multi-Vehicle Collision,Major Damage,Police,0,3,5,1278.95,34137.81,0
+CLM-8470,63,120,Basic,Metro,Multi-Vehicle Collision,Major Damage,Police,3,0,5,983.49,33750.42,0
+CLM-8471,38,31,Platinum,Metro,Multi-Vehicle Collision,Major Damage,Ambulance,1,0,0,2308.03,16439.5,0
+CLM-8472,34,98,Silver,Metro,Single Vehicle Collision,Major Damage,Police,1,0,25,1820.89,24305.47,0
+CLM-8473,34,78,Silver,Suburban,Single Vehicle Collision,Major Damage,Police,0,3,0,2253.21,25904.96,0
+CLM-8474,27,73,Silver,Metro,Single Vehicle Collision,Minor Damage,Police,2,2,0,2163.13,11998.55,1
+CLM-8475,41,50,Silver,Rural,Property Fire,Major Damage,Police,0,1,1,812.81,33985.19,0
+CLM-8476,52,23,Silver,Rural,Property Fire,Major Damage,Police,3,0,2,1172.17,37834.54,0
+CLM-8477,48,64,Basic,Rural,Single Vehicle Collision,Trivial Damage,None,0,0,2,2112.87,2406.95,0
+CLM-8478,57,111,Platinum,Metro,Single Vehicle Collision,Total Loss,Police,3,0,0,1612.41,67958.28,0
+CLM-8479,40,55,Silver,Suburban,Property Fire,Major Damage,None,2,0,12,2277.18,13167.99,0
+CLM-8480,50,112,Platinum,Suburban,Multi-Vehicle Collision,Major Damage,Police,1,4,1,1621.85,15756.92,0
+CLM-8481,46,84,Gold,Suburban,Parked Car Damage,Total Loss,Police,1,0,1,2284.98,31122.61,0
+CLM-8482,61,108,Silver,Suburban,Property Fire,Major Damage,Police,3,1,0,1631.96,20784.63,0
+CLM-8483,66,44,Basic,Metro,Single Vehicle Collision,Minor Damage,None,1,0,0,2191.82,3058.56,0
+CLM-8484,54,10,Silver,Suburban,Parked Car Damage,Major Damage,Police,0,0,1,1347.77,29507.06,0
+CLM-8485,38,85,Basic,Metro,Vehicle Theft,Minor Damage,Police,0,0,1,994.75,4943.2,0
+CLM-8486,31,39,Gold,Metro,Vehicle Theft,Minor Damage,Police,3,1,25,1361.18,10370.85,1
+CLM-8487,25,98,Silver,Metro,Property Fire,Major Damage,Police,3,4,0,1580.32,17567.02,0
+CLM-8488,72,118,Silver,Metro,Vehicle Theft,Major Damage,Ambulance,0,3,1,1339.8,35107.73,0
+CLM-8489,25,15,Gold,Suburban,Parked Car Damage,Total Loss,None,2,1,0,1130.6,72795.86,1
+CLM-8490,44,6,Platinum,Metro,Property Fire,Trivial Damage,Police,1,0,0,1488.3,2167.84,0
+CLM-8491,54,101,Gold,Metro,Vehicle Theft,Major Damage,Police,1,0,0,2058.6,30485.35,0
+CLM-8492,65,36,Silver,Metro,Vehicle Theft,Total Loss,Fire,1,0,1,2320.29,46222.0,0
+CLM-8493,42,43,Gold,Metro,Vehicle Theft,Trivial Damage,Police,0,2,1,1391.02,2061.9,0
+CLM-8494,63,76,Basic,Rural,Single Vehicle Collision,Minor Damage,Police,0,0,0,2210.59,3281.87,0
+CLM-8495,45,91,Gold,Suburban,Single Vehicle Collision,Minor Damage,Police,1,2,1,1140.25,10378.61,0
+CLM-8496,49,48,Silver,Suburban,Parked Car Damage,Minor Damage,None,1,0,2,663.49,7219.21,0
+CLM-8497,65,119,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Fire,2,1,0,2205.08,31967.34,0
+CLM-8498,41,37,Gold,Metro,Parked Car Damage,Trivial Damage,Police,1,1,2,1817.71,3013.35,0
+CLM-8499,64,103,Gold,Metro,Single Vehicle Collision,Minor Damage,Police,1,3,0,1126.35,5545.45,1
+CLM-8500,64,36,Gold,Metro,Multi-Vehicle Collision,Total Loss,Police,0,0,2,1421.94,69437.78,1
+CLM-8501,63,112,Basic,Rural,Multi-Vehicle Collision,Trivial Damage,Ambulance,1,0,0,657.73,1732.13,0
+CLM-8502,34,100,Gold,Metro,Single Vehicle Collision,Total Loss,Ambulance,0,0,1,2132.07,65243.04,0
+CLM-8503,70,114,Gold,Metro,Parked Car Damage,Total Loss,Police,1,0,0,1527.85,57038.74,0
+CLM-8504,58,114,Gold,Metro,Multi-Vehicle Collision,Total Loss,Police,1,3,0,758.42,78280.31,1
+CLM-8505,56,26,Silver,Metro,Multi-Vehicle Collision,Minor Damage,None,0,2,5,822.08,5851.22,0
+CLM-8506,49,97,Gold,Suburban,Property Fire,Major Damage,Police,0,0,5,1121.03,25325.59,0
+CLM-8507,45,102,Basic,Suburban,Property Fire,Minor Damage,Police,3,2,1,846.03,9327.15,1
+CLM-8508,39,81,Gold,Rural,Parked Car Damage,Minor Damage,Police,0,2,0,1602.44,4450.89,0
+CLM-8509,22,75,Platinum,Suburban,Vehicle Theft,Minor Damage,None,0,0,1,1985.13,11417.24,0
+CLM-8510,44,38,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,Police,0,1,25,1711.42,9783.9,1
+CLM-8511,71,36,Platinum,Metro,Property Fire,Minor Damage,Police,0,0,1,1868.52,3998.28,0
+CLM-8512,28,96,Platinum,Metro,Property Fire,Major Damage,Police,1,1,1,973.21,18706.71,0
+CLM-8513,41,101,Gold,Metro,Single Vehicle Collision,Major Damage,None,0,0,1,1085.89,20826.35,0
+CLM-8514,28,58,Platinum,Rural,Single Vehicle Collision,Minor Damage,None,2,2,0,1550.36,9949.58,0
+CLM-8515,42,58,Platinum,Metro,Property Fire,Minor Damage,Police,3,0,0,1225.31,4919.14,0
+CLM-8516,47,53,Basic,Metro,Property Fire,Total Loss,Police,0,0,0,2037.28,63783.17,0
+CLM-8517,36,76,Silver,Metro,Vehicle Theft,Total Loss,None,1,1,1,1902.4,42685.8,0
+CLM-8518,62,32,Basic,Metro,Parked Car Damage,Minor Damage,Police,0,0,5,2160.63,9115.23,0
+CLM-8519,45,91,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Police,2,0,0,1062.66,10677.08,0
+CLM-8520,65,113,Gold,Metro,Property Fire,Major Damage,None,0,2,1,1420.52,29478.53,0
+CLM-8521,57,1,Silver,Rural,Multi-Vehicle Collision,Trivial Damage,Police,2,0,0,660.35,2375.3,0
+CLM-8522,62,61,Gold,Suburban,Parked Car Damage,Major Damage,None,0,4,0,950.02,33731.74,0
+CLM-8523,27,69,Silver,Rural,Property Fire,Minor Damage,Fire,2,0,0,874.28,6105.24,0
+CLM-8524,30,108,Silver,Rural,Single Vehicle Collision,Total Loss,Police,2,2,12,1881.77,72710.63,0
+CLM-8525,21,3,Gold,Metro,Parked Car Damage,Major Damage,Fire,0,0,1,1374.21,26457.5,0
+CLM-8526,29,19,Silver,Suburban,Property Fire,Major Damage,Police,0,0,2,1641.57,16991.37,0
+CLM-8527,47,8,Basic,Metro,Single Vehicle Collision,Major Damage,Fire,0,4,1,1649.39,25812.45,0
+CLM-8528,50,80,Gold,Suburban,Parked Car Damage,Trivial Damage,Ambulance,1,0,12,1124.39,940.84,1
+CLM-8529,46,69,Silver,Metro,Parked Car Damage,Total Loss,Police,2,2,2,2001.15,63440.13,1
+CLM-8530,60,46,Gold,Metro,Property Fire,Major Damage,Police,0,0,0,1127.86,13031.26,0
+CLM-8531,69,26,Platinum,Suburban,Parked Car Damage,Minor Damage,None,0,2,0,874.14,10366.96,0
+CLM-8532,67,101,Silver,Metro,Parked Car Damage,Minor Damage,Police,0,1,0,1889.08,3449.25,0
+CLM-8533,70,12,Silver,Rural,Vehicle Theft,Major Damage,None,1,3,1,1516.12,12018.18,0
+CLM-8534,58,120,Platinum,Metro,Property Fire,Minor Damage,None,1,1,0,768.68,10829.04,0
+CLM-8535,56,103,Basic,Metro,Property Fire,Trivial Damage,Fire,3,0,1,1767.77,1857.21,0
+CLM-8536,51,11,Platinum,Rural,Single Vehicle Collision,Minor Damage,Police,1,3,0,1310.61,5694.41,1
+CLM-8537,21,85,Gold,Suburban,Vehicle Theft,Major Damage,Ambulance,0,0,2,1423.54,13251.6,0
+CLM-8538,61,32,Basic,Metro,Property Fire,Total Loss,None,1,0,1,2305.56,79873.55,0
+CLM-8539,46,59,Silver,Rural,Parked Car Damage,Major Damage,Ambulance,0,0,0,1263.12,20870.94,0
+CLM-8540,45,79,Silver,Rural,Multi-Vehicle Collision,Minor Damage,Fire,0,2,2,799.13,4691.83,0
+CLM-8541,23,22,Gold,Metro,Single Vehicle Collision,Minor Damage,Police,0,0,0,1907.34,7241.06,0
+CLM-8542,64,2,Gold,Suburban,Multi-Vehicle Collision,Total Loss,None,0,0,2,2129.66,48548.71,0
+CLM-8543,28,78,Platinum,Suburban,Multi-Vehicle Collision,Total Loss,Police,1,1,2,1444.23,31988.26,0
+CLM-8544,64,117,Silver,Metro,Parked Car Damage,Total Loss,None,0,0,2,754.05,91160.85,1
+CLM-8545,35,49,Basic,Suburban,Vehicle Theft,Total Loss,Police,0,2,0,1269.71,75941.35,1
+CLM-8546,71,92,Silver,Metro,Single Vehicle Collision,Total Loss,Police,0,1,1,1087.23,32322.07,0
+CLM-8547,54,1,Basic,Rural,Property Fire,Total Loss,Fire,0,0,2,872.15,80574.45,1
+CLM-8548,59,120,Basic,Metro,Parked Car Damage,Total Loss,Ambulance,1,2,2,809.49,31136.71,1
+CLM-8549,43,4,Silver,Metro,Single Vehicle Collision,Minor Damage,Police,3,2,0,1978.11,8298.25,0
+CLM-8550,58,91,Silver,Metro,Single Vehicle Collision,Total Loss,Fire,0,3,25,920.59,65816.37,1
+CLM-8551,49,68,Gold,Metro,Vehicle Theft,Minor Damage,Police,1,1,5,1041.55,5975.22,0
+CLM-8552,43,16,Basic,Suburban,Property Fire,Major Damage,None,0,1,1,821.74,34449.39,1
+CLM-8553,48,119,Gold,Metro,Property Fire,Minor Damage,None,1,2,2,1150.34,3999.17,0
+CLM-8554,65,22,Basic,Metro,Property Fire,Minor Damage,Police,2,0,1,1785.89,9758.19,0
+CLM-8555,68,31,Basic,Suburban,Single Vehicle Collision,Major Damage,None,0,0,2,2089.46,26545.95,1
+CLM-8556,59,68,Silver,Metro,Property Fire,Major Damage,Fire,3,0,2,1331.13,27824.52,0
+CLM-8557,20,117,Silver,Suburban,Parked Car Damage,Major Damage,Fire,0,0,1,1619.39,17631.54,0
+CLM-8558,53,61,Silver,Metro,Property Fire,Total Loss,None,0,1,12,1363.9,88345.84,1
+CLM-8559,58,43,Basic,Rural,Vehicle Theft,Major Damage,None,3,1,1,1516.54,33920.8,0
+CLM-8560,59,15,Silver,Metro,Property Fire,Minor Damage,Ambulance,0,0,25,1053.4,4723.82,0
+CLM-8561,38,26,Gold,Suburban,Property Fire,Trivial Damage,Police,0,1,12,2058.51,3279.02,0
+CLM-8562,37,105,Platinum,Metro,Single Vehicle Collision,Minor Damage,Police,0,0,1,1013.91,4986.4,0
+CLM-8563,28,44,Silver,Metro,Multi-Vehicle Collision,Minor Damage,Police,1,0,12,1330.42,4151.79,0
+CLM-8564,49,91,Platinum,Metro,Parked Car Damage,Total Loss,Police,0,0,5,1018.49,46989.92,1
+CLM-8565,38,50,Silver,Rural,Single Vehicle Collision,Major Damage,None,1,0,2,1227.09,16135.0,0
+CLM-8566,38,45,Platinum,Metro,Single Vehicle Collision,Minor Damage,Police,3,0,12,1083.23,8668.63,0
+CLM-8567,68,106,Silver,Metro,Single Vehicle Collision,Total Loss,Police,1,2,2,1551.78,36544.77,0
+CLM-8568,70,27,Gold,Metro,Single Vehicle Collision,Major Damage,Police,1,0,2,2333.94,31904.52,0
+CLM-8569,72,50,Silver,Metro,Multi-Vehicle Collision,Major Damage,Ambulance,1,0,1,1313.44,26199.61,0
+CLM-8570,69,84,Basic,Suburban,Vehicle Theft,Minor Damage,None,0,0,2,1653.72,6474.51,0
+CLM-8571,43,51,Gold,Suburban,Parked Car Damage,Total Loss,Ambulance,0,0,1,1669.84,52985.11,0
+CLM-8572,55,14,Basic,Metro,Multi-Vehicle Collision,Major Damage,Fire,0,1,2,1179.88,27154.82,0
+CLM-8573,27,111,Basic,Metro,Property Fire,Minor Damage,Police,0,1,0,2101.69,6026.69,0
+CLM-8574,43,45,Silver,Rural,Parked Car Damage,Major Damage,Police,2,0,0,1734.55,32775.97,0
+CLM-8575,62,24,Silver,Metro,Parked Car Damage,Minor Damage,Ambulance,1,1,2,724.03,9497.2,0
+CLM-8576,65,39,Gold,Suburban,Multi-Vehicle Collision,Major Damage,Police,1,0,12,821.3,20398.82,0
+CLM-8577,26,56,Basic,Metro,Property Fire,Minor Damage,Police,0,2,1,1464.47,6995.53,0
+CLM-8578,71,73,Silver,Rural,Vehicle Theft,Total Loss,Ambulance,1,1,0,1299.35,46750.65,1
+CLM-8579,45,101,Silver,Suburban,Single Vehicle Collision,Total Loss,Police,1,0,0,2305.7,44646.21,1
+CLM-8580,24,57,Platinum,Metro,Multi-Vehicle Collision,Minor Damage,Police,0,3,1,1322.49,7018.86,0
+CLM-8581,31,19,Silver,Suburban,Multi-Vehicle Collision,Minor Damage,Police,0,0,1,747.7,6891.1,0
+CLM-8582,23,75,Basic,Metro,Single Vehicle Collision,Trivial Damage,Police,1,0,0,1072.05,1772.78,0
+CLM-8583,40,10,Silver,Metro,Multi-Vehicle Collision,Major Damage,None,2,0,2,989.9,30489.87,0
+CLM-8584,40,15,Gold,Suburban,Single Vehicle Collision,Total Loss,Ambulance,2,0,1,2219.83,50004.39,1
+CLM-8585,72,101,Basic,Metro,Property Fire,Trivial Damage,Police,2,4,0,1967.22,1781.79,0
+CLM-8586,41,9,Basic,Suburban,Multi-Vehicle Collision,Major Damage,Police,0,0,0,1994.48,24124.14,0
+CLM-8587,48,56,Silver,Metro,Multi-Vehicle Collision,Total Loss,Fire,0,0,5,979.78,70261.51,0
+CLM-8588,34,61,Platinum,Metro,Property Fire,Minor Damage,None,2,0,0,1286.47,10343.77,0
+CLM-8589,21,86,Silver,Metro,Multi-Vehicle Collision,Minor Damage,Police,1,0,0,1712.85,8127.72,0
+CLM-8590,61,110,Silver,Rural,Multi-Vehicle Collision,Minor Damage,Ambulance,1,4,1,2195.89,5615.66,0
+CLM-8591,22,79,Silver,Metro,Single Vehicle Collision,Total Loss,Police,2,2,25,1548.21,50441.27,1
+CLM-8592,66,36,Basic,Metro,Single Vehicle Collision,Total Loss,None,0,0,0,2210.48,79257.3,1
+CLM-8593,45,73,Silver,Metro,Vehicle Theft,Minor Damage,Ambulance,1,1,1,1600.95,4804.4,0
+CLM-8594,32,68,Gold,Metro,Property Fire,Total Loss,None,1,1,5,1620.26,37027.7,1
+CLM-8595,28,59,Silver,Suburban,Property Fire,Trivial Damage,Police,1,1,1,1699.99,1656.36,0
+CLM-8596,28,47,Silver,Suburban,Vehicle Theft,Total Loss,Fire,0,0,0,860.48,49648.24,0
+CLM-8597,25,30,Basic,Metro,Single Vehicle Collision,Major Damage,None,2,0,1,2027.78,30154.29,1
+CLM-8598,20,104,Basic,Rural,Parked Car Damage,Total Loss,Police,0,0,1,1978.65,36605.95,0
+CLM-8599,52,52,Silver,Metro,Multi-Vehicle Collision,Major Damage,Fire,2,0,0,1920.19,29133.49,0
+CLM-8600,52,112,Basic,Metro,Single Vehicle Collision,Trivial Damage,Police,2,1,2,928.67,3060.66,0
+CLM-8601,41,26,Gold,Suburban,Single Vehicle Collision,Total Loss,None,0,1,5,2084.73,42264.75,0
+CLM-8602,50,55,Gold,Metro,Multi-Vehicle Collision,Trivial Damage,None,0,0,5,679.14,3435.07,0
+CLM-8603,70,75,Silver,Suburban,Property Fire,Major Damage,Fire,0,0,0,1240.2,29562.63,0
+CLM-8604,55,18,Gold,Metro,Single Vehicle Collision,Minor Damage,Ambulance,1,1,0,1376.51,3617.57,0
+CLM-8605,57,60,Silver,Metro,Parked Car Damage,Total Loss,Police,3,0,12,2258.72,65847.04,0
+CLM-8606,45,44,Silver,Metro,Property Fire,Trivial Damage,Ambulance,1,0,0,780.58,1684.51,0
+CLM-8607,29,38,Basic,Metro,Single Vehicle Collision,Total Loss,Ambulance,2,0,1,2179.08,58663.81,0
+CLM-8608,64,108,Silver,Suburban,Property Fire,Major Damage,None,0,0,2,2091.54,46993.68,1
+CLM-8609,65,115,Silver,Suburban,Property Fire,Total Loss,Police,0,1,25,807.95,74430.28,1
+CLM-8610,40,89,Gold,Metro,Parked Car Damage,Trivial Damage,None,1,0,1,1736.27,2743.56,0
+CLM-8611,35,67,Silver,Suburban,Single Vehicle Collision,Total Loss,Ambulance,0,2,2,911.89,57337.83,0
+CLM-8612,35,47,Platinum,Metro,Vehicle Theft,Major Damage,Police,0,0,5,2314.35,27842.91,0
+CLM-8613,32,107,Silver,Metro,Vehicle Theft,Total Loss,Police,1,2,0,1405.7,56319.22,0
+CLM-8614,23,65,Silver,Rural,Property Fire,Minor Damage,Police,0,0,5,1081.08,3355.35,0
+CLM-8615,65,32,Silver,Rural,Vehicle Theft,Total Loss,None,0,2,0,2243.44,98723.45,1
+CLM-8616,68,61,Gold,Suburban,Single Vehicle Collision,Total Loss,None,0,0,0,2017.45,120077.97,0
+CLM-8617,62,26,Gold,Metro,Parked Car Damage,Major Damage,Police,0,2,1,2325.41,12734.54,0
+CLM-8618,46,101,Silver,Metro,Property Fire,Minor Damage,Police,0,0,2,1434.79,4846.4,0
+CLM-8619,41,92,Basic,Metro,Property Fire,Minor Damage,Police,1,2,2,1659.25,8552.47,0
+CLM-8620,63,7,Basic,Suburban,Property Fire,Minor Damage,Police,1,1,0,787.28,10095.93,0
+CLM-8621,29,41,Silver,Suburban,Property Fire,Total Loss,Police,3,2,0,2216.42,83165.15,0
+CLM-8622,54,52,Gold,Suburban,Single Vehicle Collision,Total Loss,None,0,1,2,2330.56,81169.65,0
+CLM-8623,46,76,Silver,Rural,Parked Car Damage,Major Damage,None,0,0,1,856.36,33750.76,0
+CLM-8624,24,9,Silver,Suburban,Single Vehicle Collision,Total Loss,None,1,1,1,2094.26,30919.52,0
+CLM-8625,24,64,Silver,Suburban,Single Vehicle Collision,Trivial Damage,Fire,1,0,0,1266.83,1489.62,0
+CLM-8626,67,101,Silver,Metro,Vehicle Theft,Major Damage,None,0,0,0,1376.09,14743.46,0
+CLM-8627,45,72,Platinum,Metro,Parked Car Damage,Minor Damage,None,0,1,1,780.0,7257.81,0
+CLM-8628,35,106,Platinum,Rural,Multi-Vehicle Collision,Minor Damage,Ambulance,1,1,0,2148.76,10562.16,0
+CLM-8629,58,41,Gold,Rural,Multi-Vehicle Collision,Minor Damage,Police,3,0,12,1181.0,8948.09,0
+CLM-8630,26,66,Gold,Rural,Single Vehicle Collision,Trivial Damage,None,0,1,2,1987.45,3272.73,0
+CLM-8631,24,12,Gold,Metro,Single Vehicle Collision,Trivial Damage,None,1,1,2,1804.05,2590.02,0
+CLM-8632,48,37,Silver,Suburban,Parked Car Damage,Major Damage,Fire,0,3,1,1230.09,33943.16,0
+CLM-8633,56,48,Silver,Rural,Multi-Vehicle Collision,Minor Damage,Police,1,0,5,916.42,5759.76,0
+CLM-8634,21,33,Basic,Suburban,Property Fire,Minor Damage,Fire,0,0,1,2066.52,8420.17,0
+CLM-8635,20,120,Basic,Metro,Property Fire,Minor Damage,None,2,1,1,2221.62,11610.75,0
+CLM-8636,70,49,Silver,Metro,Multi-Vehicle Collision,Minor Damage,None,1,0,0,909.19,6628.47,0
+CLM-8637,22,98,Basic,Metro,Single Vehicle Collision,Major Damage,Ambulance,0,0,12,1397.85,20924.68,0
+CLM-8638,66,103,Gold,Metro,Vehicle Theft,Major Damage,Police,3,0,5,1874.5,18875.09,1
+CLM-8639,55,59,Basic,Metro,Multi-Vehicle Collision,Major Damage,Police,1,1,25,1881.03,13496.32,0
+CLM-8640,37,53,Basic,Suburban,Parked Car Damage,Major Damage,Ambulance,1,3,1,1661.61,35451.21,0
+CLM-8641,62,41,Silver,Metro,Single Vehicle Collision,Total Loss,None,0,0,0,1518.7,96326.88,0
+CLM-8642,32,76,Gold,Metro,Property Fire,Major Damage,Police,2,0,1,1451.17,20197.1,0
+CLM-8643,51,115,Gold,Metro,Multi-Vehicle Collision,Total Loss,Fire,1,3,0,1656.94,61894.78,1
+CLM-8644,25,58,Silver,Metro,Single Vehicle Collision,Total Loss,Police,2,0,0,2265.27,40995.92,0
+CLM-8645,24,93,Gold,Suburban,Parked Car Damage,Minor Damage,Police,1,0,1,741.67,3347.83,0
+CLM-8646,54,112,Silver,Rural,Parked Car Damage,Minor Damage,Police,0,0,0,1770.63,10065.23,0
+CLM-8647,33,52,Basic,Metro,Single Vehicle Collision,Major Damage,None,0,0,2,1085.21,34129.01,1
+CLM-8648,28,15,Silver,Metro,Multi-Vehicle Collision,Total Loss,Police,1,0,1,1364.29,79577.84,1
+CLM-8649,35,21,Basic,Suburban,Parked Car Damage,Major Damage,Police,0,1,0,1000.2,24442.98,0
+CLM-8650,38,56,Silver,Suburban,Single Vehicle Collision,Major Damage,Ambulance,1,1,0,988.25,22416.16,0
+CLM-8651,31,93,Silver,Metro,Parked Car Damage,Major Damage,Fire,1,0,1,2237.33,36898.3,0
+CLM-8652,41,46,Gold,Metro,Parked Car Damage,Trivial Damage,Fire,1,1,2,1872.04,908.56,0
+CLM-8653,36,89,Basic,Metro,Multi-Vehicle Collision,Total Loss,None,1,1,5,1582.42,53066.93,0
+CLM-8654,34,77,Basic,Metro,Vehicle Theft,Total Loss,None,1,2,5,1589.94,51264.78,1
+CLM-8655,66,31,Basic,Metro,Parked Car Damage,Total Loss,Fire,0,4,1,912.51,51062.77,1
+CLM-8656,28,49,Basic,Rural,Single Vehicle Collision,Total Loss,Police,1,3,25,1093.26,49294.86,0
+CLM-8657,58,90,Basic,Metro,Parked Car Damage,Major Damage,Ambulance,1,0,1,2032.1,19346.36,0
+CLM-8658,23,79,Gold,Suburban,Property Fire,Trivial Damage,Police,3,2,25,1189.47,2553.9,0
+CLM-8659,31,75,Gold,Metro,Multi-Vehicle Collision,Major Damage,Ambulance,0,2,0,1552.93,31348.05,1
+CLM-8660,72,53,Silver,Metro,Property Fire,Major Damage,None,0,0,0,1260.43,26661.14,0
+CLM-8661,28,44,Silver,Rural,Vehicle Theft,Major Damage,Police,0,4,1,2220.05,25946.55,0
+CLM-8662,33,8,Silver,Rural,Property Fire,Minor Damage,None,2,1,5,1648.89,5890.83,0
+CLM-8663,25,54,Silver,Suburban,Property Fire,Minor Damage,Police,0,1,1,1642.01,7071.39,0
+CLM-8664,35,49,Platinum,Metro,Parked Car Damage,Minor Damage,None,0,1,12,1248.88,11005.45,0
+CLM-8665,72,24,Basic,Suburban,Multi-Vehicle Collision,Minor Damage,Ambulance,1,3,1,1089.24,10181.33,0
+CLM-8666,62,62,Silver,Rural,Vehicle Theft,Total Loss,Fire,1,3,0,1123.12,72420.23,1
+CLM-8667,39,16,Silver,Suburban,Single Vehicle Collision,Minor Damage,Fire,1,0,2,1796.94,6166.79,1
+CLM-8668,59,118,Gold,Metro,Parked Car Damage,Minor Damage,Ambulance,2,2,0,1577.7,8537.1,0
+CLM-8669,62,46,Silver,Metro,Property Fire,Minor Damage,None,2,0,0,1874.84,11393.98,0
+CLM-8670,53,16,Basic,Suburban,Single Vehicle Collision,Total Loss,None,0,1,0,1590.56,116825.71,0
+CLM-8671,57,75,Gold,Metro,Vehicle Theft,Minor Damage,Ambulance,3,0,1,1483.96,7601.04,0
+CLM-8672,30,8,Gold,Metro,Single Vehicle Collision,Minor Damage,None,0,0,1,1560.6,6351.1,0
+CLM-8673,60,109,Silver,Rural,Property Fire,Major Damage,Police,0,3,1,1110.52,15172.94,0
+CLM-8674,34,42,Silver,Rural,Multi-Vehicle Collision,Major Damage,Police,0,1,2,1014.3,28845.88,0
+CLM-8675,67,26,Basic,Metro,Parked Car Damage,Major Damage,Police,2,1,5,1416.62,19976.3,0
+CLM-8676,26,76,Silver,Suburban,Vehicle Theft,Minor Damage,None,2,1,0,699.12,4934.56,0
+CLM-8677,50,32,Basic,Rural,Multi-Vehicle Collision,Total Loss,Police,0,0,2,827.46,50778.24,1
+CLM-8678,70,91,Basic,Suburban,Parked Car Damage,Minor Damage,Police,0,0,5,699.16,8299.69,0
+CLM-8679,36,104,Gold,Suburban,Multi-Vehicle Collision,Minor Damage,Police,1,0,2,2327.1,7194.03,0
+CLM-8680,33,112,Silver,Rural,Parked Car Damage,Minor Damage,None,0,0,1,948.64,5027.43,0
+CLM-8681,71,62,Silver,Suburban,Multi-Vehicle Collision,Total Loss,Police,1,0,0,1851.13,32974.88,1
+CLM-8682,53,19,Basic,Metro,Property Fire,Major Damage,Ambulance,1,0,12,842.23,13438.85,0
+CLM-8683,32,12,Gold,Metro,Multi-Vehicle Collision,Minor Damage,Fire,0,1,1,1462.26,4922.54,0
+CLM-8684,53,64,Platinum,Metro,Vehicle Theft,Minor Damage,None,2,0,1,1569.27,4863.45,0
+CLM-8685,56,67,Gold,Suburban,Parked Car Damage,Minor Damage,None,0,0,0,2126.42,5168.79,0
+CLM-8686,28,60,Gold,Metro,Parked Car Damage,Total Loss,Police,3,0,0,937.11,50013.26,0
+CLM-8687,36,10,Silver,Metro,Multi-Vehicle Collision,Minor Damage,Police,1,2,1,697.74,9725.37,0
+CLM-8688,49,71,Silver,Metro,Vehicle Theft,Major Damage,None,3,1,0,1910.42,23349.45,0
+CLM-8689,59,39,Gold,Metro,Single Vehicle Collision,Total Loss,Police,0,0,1,2311.98,64694.13,0
+CLM-8690,61,70,Silver,Metro,Parked Car Damage,Minor Damage,Police,3,2,2,1327.98,6636.85,0
+CLM-8691,35,40,Gold,Suburban,Parked Car Damage,Minor Damage,Police,0,1,2,1753.19,11068.95,0
+CLM-8692,45,13,Silver,Metro,Parked Car Damage,Total Loss,Fire,2,0,1,778.78,38052.07,0
+CLM-8693,67,36,Gold,Rural,Multi-Vehicle Collision,Total Loss,Police,0,2,1,1725.33,33427.72,0
+CLM-8694,53,11,Gold,Metro,Single Vehicle Collision,Trivial Damage,Police,1,0,5,1891.81,2426.87,0
+CLM-8695,60,3,Basic,Metro,Multi-Vehicle Collision,Trivial Damage,None,0,1,1,1531.45,3403.49,0
+CLM-8696,27,113,Gold,Suburban,Parked Car Damage,Minor Damage,None,2,1,0,1946.22,9717.1,0
+CLM-8697,22,41,Platinum,Rural,Property Fire,Minor Damage,Police,1,0,25,795.58,10510.59,0
+CLM-8698,66,77,Silver,Rural,Parked Car Damage,Minor Damage,Police,3,0,2,1106.16,8999.88,0
+CLM-8699,24,55,Gold,Suburban,Single Vehicle Collision,Major Damage,Police,0,3,5,1281.75,12053.39,1
+CLM-8700,43,77,Basic,Metro,Vehicle Theft,Minor Damage,None,0,0,1,1250.74,10366.6,0
