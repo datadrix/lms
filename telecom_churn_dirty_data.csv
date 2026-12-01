@@ -1,0 +1,676 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,OnlineSecurity,TechSupport,StreamingTV,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+TEL-7397,Male,0,yes,Yes,15,Yes,Fiber optic,Yes,N,Yes,One year,0,Mailed check,95.04,1416.2,No
+TEL-7303,,0,Yes,Y,33 months,yes,Fiber optic,no,N,Y,2 Year,0,Credit Card,42.6,531.14,0
+TEL-7434,Male,0,no,Yes,17,yes,None,,yes,yes,Month-to-month ,,,,1776.23,No
+TEL-7542,Female,0,no,,36 months,Yes,dsl,N,yes,No phone service,Monthly,No,E-Check,$79.73,962.47,No
+TEL-7378,female,0,Yes,,38,,Fiber,Y,,No internet service,Monthly,,Electronic check,$47.1,"$1,807.22",No
+TEL-7055,male,0,,N,14,No,Fiber optic,,N,Yes,Monthly,Yes,Mailed check,37.92,544.45,No
+TEL-7645,F,0,Yes,Y,38,,Fiber optic,,No,Y,1 Year,1,Electronic check,,3896.72,
+TEL-7258,F,0,,Yes,12,,No,no,,No phone service,month-to-month,0,Mailed check,69.83,,0
+TEL-7250,Female,No,yes,N,23,No,No,Yes,Y,No internet service,2 Year,1,Bank Transfer,22.25,535.64,No
+TEL-7478,male,1,no,Yes,37,No,,yes,No internet service,N,1 Year,,E-Check,56.42,,0
+TEL-7056,M,No,No,Y,-4,no,,No phone service,yes,Yes,Month-to-month,0,Mailed check,45.56,552.63,No
+TEL-7639,,No,yes,Yes,72,,Fiber optic,no,Yes,Yes,Two year,,Bank transfer (automatic),88.51,6360.69,Yes
+TEL-7481,male,0,yes,No,18,no,No,yes,Y,Yes,One year,Yes,Bank transfer (automatic),$27.02,$509.35,0
+TEL-7078,male,1,,N,480,no,,No phone service,No,Yes,Monthly,,Credit card (automatic),100.89,,No
+TEL-7236,F,0,no,N,5,yes,None,Yes,No internet service,Yes,,1,Mailed check,,,Retained
+TEL-7278,M,0,Yes,No,45 months,yes,None,Y,,No internet service,Month-to-month,Yes,Mailed check,103.65,1231.59,Yes
+TEL-7305,M,0,Yes,No,63,no,dsl,yes,Yes,no,One year,1,E-Check,35.03,2209.3,No
+TEL-7315,Male,1,no,Y,39,yes,dsl,Y,,No internet service,One year,No,Bank transfer (automatic),$31.02,,No
+TEL-7091,Male,0,Yes,,55,No,Fiber,No phone service,No phone service,Yes,2 Year,Yes,Electronic check,32.19,1792.12,Yes
+TEL-7457,F,0,Yes,,17,no,DSL,Y,No phone service,no,,1,,28.84,490.65,Yes
+TEL-7193,,0,Yes,No,65,,dsl,Yes,Yes,no,One year,0,Credit Card,,2972.24,No
+TEL-7221,Male,1,,Y,17,Yes,No,yes,,No internet service,Two year,1,Bank transfer (automatic),$27.34,452.73,No
+TEL-7548,Female,0,yes,No,56,yes,Fiber,No phone service,Y,,Month-to-month,0,,29.55,1641.6,No
+TEL-7146,Female,0,Yes,Y,40,no,None,Yes,No,yes,month-to-month,Yes,Credit Card,,"$1,634.52",No
+TEL-7165,F,0,no,Y,18,no,DSL,Y,Y,No,month-to-month,,Credit card (automatic),30.19,546.68,No
+TEL-7119,,0,Yes,Y,480,no,DSL,No internet service,Yes,Yes,1 Year,1,Credit card (automatic),95.87,"$1,169.95",No
+TEL-7010,Male,1,No,N,62,No,dsl,,,N,Month-to-month ,1,Mailed check,-15.00,1613.1,
+TEL-7519,Male,,Yes,Yes,62,,Fiber,Yes,Y,No internet service,One year,1,,29.38,"$1,814.64",No
+TEL-7275,F,0,,Y,42,no,,No,No internet service,no,2 Year,1,Mailed check,57.31,2427.09,Yes
+TEL-7448,male,0,No,N,65,,Fiber optic,Yes,,Y,Month-to-month,Yes,,88.32,5738.42,No
+TEL-7628,male,0,yes,,33,Yes,dsl,Yes,No,No phone service,Monthly,Yes,Mailed check,78.82,-100.50,No
+TEL-7082,male,0,Yes,,53 months,No,,No,yes,No,One year,1,E-Check,104.81,1274.03,Yes
+TEL-7322,M,0,Yes,,,,Fiber,N,Y,No,Month-to-month,No,E-Check,-15.00,,No
+TEL-7559,Female,0,No,No,3,yes,DSL,yes,,no,One year,No,Electronic check,$79.63,-100.50,0
+TEL-7110,F,0,No,No,60 months,yes,Fiber,N,N,N,month-to-month,Yes,Credit Card,$79.37,961.64,No
+TEL-7285,Female,0,,Y,40 months,no,Fiber,Y,yes,No internet service,month-to-month,1,Bank Transfer,$103.01,1230.06,No
+TEL-7064,Female,0,yes,,22,no,No,No phone service,No,Yes,1 Year,,Credit Card,94.54,"$2,079.67",0
+TEL-7102,F,0,yes,Y,4,No,,N,No internet service,N,Monthly,1,,98.11,400.84,No
+TEL-7280,,0,yes,N,69,Yes,,No,No,No internet service,Month-to-month ,,E-Check,$101.67,,Yes
+TEL-7077,F,1,No,No,60,yes,dsl,yes,Yes,N,One year,,Credit card (automatic),-15.00,1822.93,Yes
+TEL-7584,Male,0,no,N,,No,,Y,Yes,,,Yes,E-Check,112.96,1380.35,No
+TEL-7011,,0,no,N,15 months,yes,No,Y,Y,No,One year,1,Bank Transfer,118.28,1436.49,No
+TEL-7594,Male,0,,No,29,Yes,Fiber optic,No,N,,1 Year,0,Credit card (automatic),104.28,3038.25,No
+TEL-7261,male,0,no,Yes,47,No,None,No phone service,Yes,No internet service,2 Year,No,Electronic check,$31.77,1500.42,1
+TEL-7588,F,0,Yes,,18,No,Fiber,No internet service,No phone service,Yes,,1,Credit card (automatic),103.56,1852.71,1
+TEL-7260,Female,0,Yes,No,12,yes,Fiber optic,Yes,N,N,Month-to-month,0,Bank Transfer,21.69,$275.81,Yes
+TEL-7032,female,0,no,,0,,No,Y,No phone service,No phone service,1 Year,1,Bank transfer (automatic),63.52, ,No
+TEL-7394,M,1,No,Y,23,No,DSL,No internet service,,No phone service,Month-to-month,1,Electronic check,$111.02,2556.12,Retained
+TEL-7578,female,0,no,No,13,Yes,Fiber,No internet service,No,yes,Month-to-month,0,E-Check,49.1,648.32,No
+TEL-7354,female,0,Yes,,66,,No,no,No internet service,No phone service,Month-to-month,0,Bank Transfer,79.34,5227.46,No
+TEL-7266,female,0,,Yes,23,No,None,Y,No phone service,No,Month-to-month,,Bank Transfer,$72.99,"$1,671.86",No
+TEL-7526,F,0,yes,Yes,39,,Fiber optic,No,no,no,month-to-month,1,E-Check,87.12,3422.39,No
+TEL-7444,Female,1,yes,,51,no,No,Y,N,No,Two year,Yes,Mailed check,24.09,"$1,239.14",No
+TEL-7612,M,1,Yes,No,11,,No,Yes,no,No phone service,Monthly,No,Bank transfer (automatic),58.43,639.41,No
+TEL-7300,female,1,yes,No,10,no,Fiber optic,yes,no,yes,,,Credit Card,104.42,1047.19,
+TEL-7469,,0,,Y,54,no,DSL,Y,No phone service,Yes,Two year,1,Electronic check,$65.46,3554.44,0
+TEL-7003,male,0,,N,47,yes,DSL,yes,yes,N,month-to-month,Yes,Bank Transfer,$81.03,3809.13,Retained
+TEL-7212,female,No,,,44,yes,DSL,N,no,No internet service,2 Year,1,Mailed check,101.59,4493.22,No
+TEL-7133,male,0,,Y,71,Yes,Fiber,,No,,Monthly,Yes,Credit Card,98.89,7042.15,
+TEL-7576,Male,0,no,No,23,no,No,No internet service,Yes,No phone service,1 Year,0,E-Check,117.67,2710.06,No
+TEL-7073,Female,0,no,Y,69,yes,No,yes,Yes,no,One year,,Credit card (automatic),70.35,"$4,845.76",No
+TEL-7182,M,0,no,,59,No,,yes,N,Y,month-to-month,Yes,Credit Card,9999.00,2161.69,No
+TEL-7134,Female,0,,,58,yes,None,No phone service,Yes,No internet service,One year,Yes,Credit Card,110.6,-100.50,Yes
+TEL-7399,male,0,yes,,24,,DSL,Yes,no,No internet service,,0,Credit card (automatic),64.85,"$1,543.33",No
+TEL-7329,F,0,No,N,67,No,dsl,No internet service,no,No,month-to-month,1,Bank Transfer,34.88,"$2,335.04",No
+TEL-7396,female,1,yes,Y,0,,Fiber,N,,No phone service,2 Year,No,Credit Card,$53.03, ,Yes
+TEL-7079,female,1,No,No,2,,DSL,Y,N,yes,Month-to-month,No,E-Check,106.91,205.82,No
+TEL-7235,Female,0,yes,No,10,no,dsl,Yes,yes,yes,One year,No,Credit Card,$107.87,1094.89,No
+TEL-7560,female,0,No,,10,no,None,No internet service,no,N,1 Year,0,Credit card (automatic),55.41,578.22,No
+TEL-7121,Female,0,no,Yes,2,No,No,yes,No phone service,No phone service,Two year,No,Mailed check,57.73,115.63,No
+TEL-7200,F,0,,No,54,,None,yes,yes,No,One year,1,Electronic check,80.59,4349.47,Yes
+TEL-7292,Female,0,,N,2 months,yes,No,no,No phone service,Yes,Monthly,,Mailed check,98.35,1192.64,No
+TEL-7061,Female,0,yes,Yes,480,No,dsl,Yes,No,No phone service,One year,,Mailed check,$42.45,519.23,No
+TEL-7082,male,0,Yes,,53 months,No,,No,yes,No,One year,1,E-Check,104.81,1274.03,Yes
+TEL-7031,,0,Yes,N,66,,None,Y,no,Yes,Two year,0,Bank Transfer,$98.96,6537.72,No
+TEL-7070,Male,No,yes,,58,yes,,No phone service,No internet service,No phone service,2 Year,1,Credit card (automatic),89.58,5218.23,No
+TEL-7156,female,0,no,N,50,No,Fiber,yes,Y,No phone service,Two year,0,E-Check,$78.46,3912.36,No
+TEL-7210,male,0,,N,62,no,None,,Y,no,Two year,No,E-Check,110.14,-100.50,Churned
+TEL-7045,,0,no,N,,,dsl,Y,No phone service,No,month-to-month,1,Bank Transfer,109.83,1324.2,No
+TEL-7071,M,0,yes,N,45,yes,No,no,Yes,No phone service,month-to-month,1,Mailed check,$66.8,2993.22,No
+TEL-7482,M,1,Yes,Yes,20,No,No,,no,No,Monthly,1,Credit card (automatic),25.84,$504.71,No
+TEL-7249,Male,0,Yes,Y,44,yes,dsl,,Y,Yes,Monthly,No,,28.49,"$1,254.51",No
+TEL-7330,female,0,Yes,N,480,yes,dsl,Yes,yes,,Month-to-month,Yes,,38.23,,No
+TEL-7422,Male,0,Yes,,32 months,no,dsl,,No internet service,N,Two year,No,,22.85,276.16,Retained
+TEL-7579,M,1,yes,N,41,yes,dsl,Y,No phone service,No,One year,1,E-Check,56.37,2305.71,Yes
+TEL-7358,male,0,no,Y,39,yes,,Yes,no,No phone service,Monthly,,Bank transfer (automatic),$38.42,1518.89,No
+TEL-7183,Male,1,no,No,46,No,Fiber,Y,Yes,,1 Year,,E-Check,9999.00,2675.6,Yes
+TEL-7287,Male,No,no,Y,20,no,dsl,No internet service,no,No,Monthly,Yes,Bank transfer (automatic),36.85,739.0,No
+TEL-7066,F,0,Yes,Y,25,no,dsl,No internet service,Y,,Monthly,Yes,Credit card (automatic),76.96,"$1,938.95",No
+TEL-7282,M,1,no,,18,no,Fiber,No,No,No,2 Year,Yes,Credit card (automatic),81.37,"$1,483.63",No
+TEL-7050,,0,No,Yes,12,No,dsl,Yes,Yes,No phone service,One year,Yes,Bank Transfer,41.31,501.58,No
+TEL-7159,male,0,Yes,Y,-4,yes,Fiber optic,,Yes,No internet service,month-to-month,0,Credit card (automatic),$31.32,395.31,No
+TEL-7307,,1,yes,Y,-4,No,DSL,No,no,Y,One year,,Credit Card,32.32,-100.50,Yes
+TEL-7040,male,0,Yes,Yes,,yes,Fiber optic,No phone service,No,Y,2 Year,1,E-Check,52.47,$627.02,No
+TEL-7149,,No,no,Y,52,yes,None,yes,No,No phone service,,,E-Check,36.5,"$1,907.26",No
+TEL-7400,female,1,Yes,N,43,no,dsl,No,,Y,Month-to-month,,Bank transfer (automatic),$38.75,1656.05,1
+TEL-7007,M,0,,No,23,,Fiber,No phone service,yes,Yes,Month-to-month,0,Electronic check,$113.46,,1
+TEL-7232,M,0,yes,,37,yes,DSL,yes,,no,2 Year,,Mailed check,,3154.0,No
+TEL-7646,male,0,No,,57,Yes,None,No,no,no,Monthly,,E-Check,40.22,"$2,310.37",Yes
+TEL-7214,male,0,No,Yes,47,Yes,No,No,no,yes,Monthly,Yes,,39.51,1862.89,No
+TEL-7634,Female,1,no,No,-4,,None,No,,Y,Two year,,Electronic check,113.83,1379.32,No
+TEL-7136,Female,0,No,N,38,no,,Y,no,Y,2 Year,0,Mailed check,$80.75,-100.50,No
+TEL-7336,Female,0,no,N,15,no,dsl,Yes,No,No,Two year,1,Credit Card,,890.21,No
+TEL-7164,male,1,No,N,24,no,dsl,N,yes,,Two year,0,E-Check,75.05,1824.27,Yes
+TEL-7311,F,0,no,Y,51,no,None,no,N,N,Month-to-month,No,Credit card (automatic),113.55,5810.98,No
+TEL-7087,female,0,yes,Y,10,no,dsl,,N,yes,Two year,0,Credit Card,$54.42,537.46,No
+TEL-7177,M,No,,N,480,no,None,yes,N,,,0,Credit Card,38.07,479.94,No
+TEL-7370,M,0,No,Yes,67,yes,Fiber,,,N,,1,Bank Transfer,27.12,1818.57,No
+TEL-7597,F,0,,Yes,54,no,Fiber optic,Yes,No internet service,,Two year,,Bank transfer (automatic),82.23,,Yes
+TEL-7629,male,0,,Y,10,yes,Fiber,No,Y,No,Monthly,No,Mailed check,87.91,870.74,No
+TEL-7508,male,0,yes,No,63,no,Fiber,yes,No internet service,no,month-to-month,0,Mailed check,38.89,2463.27,Yes
+TEL-7166,Female,0,yes,Y,,yes,,No internet service,N,Y,2 Year,,E-Check,77.5,919.6,No
+TEL-7042,,0,Yes,N,59,Yes,Fiber,No,No internet service,yes,Monthly,1,Electronic check,72.29,4278.24,No
+TEL-7486,Male,0,,No,,no,None,,,No phone service,,1,E-Check,32.39,406.95,Retained
+TEL-7109,male,0,yes,No,61,Yes,Fiber optic,no,No phone service,No,One year,,E-Check,$65.6,"$4,007.06",No
+TEL-7409,male,0,yes,N,68,yes,None,yes,N,Y,One year,Yes,Mailed check,-15.00,"$7,187.49",No
+TEL-7057,F,0,yes,Yes,69,,Fiber optic,No phone service,No,No,,,Mailed check,$46.52,3217.21,Retained
+TEL-7209,M,0,no,Yes,49,no,dsl,No,no,no,One year,0,,45.92,2266.59,No
+TEL-7638,,0,No,N,42,no,Fiber optic,Yes,no,No,month-to-month,1,Bank transfer (automatic),109.1,4575.05,No
+TEL-7647,,0,,,48,No,None,No,N,No internet service,Month-to-month,,,36.65,"$1,752.31",No
+TEL-7137,F,1,No,No,60,No,None,yes,No,No phone service,,,Bank Transfer,59.98,"$3,615.76",No
+TEL-7228,Female,No,Yes,Y,45 months,yes,dsl,yes,No internet service,yes,Month-to-month,0,Bank Transfer,,1024.25,No
+TEL-7489,,0,yes,No,39,no,No,No internet service,No phone service,,,,Bank transfer (automatic),30.7,"$1,211.08",No
+TEL-7132,male,0,,Y,-4,No,Fiber,Yes,No phone service,N,Two year,1,,38.61,464.69,No
+TEL-7025,Male,0,No,,44,,DSL,No phone service,yes,yes,Two year,Yes,Mailed check,,2571.77,No
+TEL-7540,female,0,yes,,11 months,No,No,Y,,Y,Monthly,0,Mailed check,$88.93,,No
+TEL-7534,,1,Yes,Y,,,Fiber optic,no,Yes,Yes,Month-to-month,1,Mailed check,60.13,745.28,No
+TEL-7211,M,0,no,Y,27,Yes,dsl,No phone service,,Yes,Month-to-month,No,Bank transfer (automatic),$76.04,-100.50,No
+TEL-7605,female,0,no,N,13,Yes,Fiber optic,,No phone service,No internet service,Two year,No,E-Check,116.09,,No
+TEL-7111,F,0,No,N,57,yes,dsl,no,,No,Monthly,1,Credit Card,80.98,,No
+TEL-7083,M,0,Yes,No,16,Yes,Fiber,no,No,Yes,month-to-month,Yes,Electronic check,$25.67,420.83,No
+TEL-7052,F,0,no,N,52,,None,no,No,No phone service,1 Year,No,Credit card (automatic),,2352.82,No
+TEL-7205,M,0,No,,68,No,DSL,Y,Y,N,,Yes,Credit card (automatic),49.73,-100.50,No
+TEL-7544,M,0,No,Y,,No,dsl,No,,,Monthly,No,Credit card (automatic),66.21,,Yes
+TEL-7621,male,0,,Y,44,yes,dsl,No internet service,,No,2 Year,1,Mailed check,20.37,914.34,Churned
+TEL-7248,female,,no,Yes,11,yes,DSL,N,No,No phone service,month-to-month,Yes,Credit card (automatic),62.52,$677.64,Yes
+TEL-7219,,0,no,Y,27,Yes,None,no,N,no,Month-to-month,0,E-Check,$42.51,1147.66,Yes
+TEL-7019,female,0,Yes,Yes,67,No,None,Y,no,N,,,Credit card (automatic),9999.00,2727.84,No
+TEL-7546,F,,Yes,No,44,no,No,Yes,No internet service,no,One year,No,Bank Transfer,$90.07,3949.15,Yes
+TEL-7495,,1,,,40,,None,Yes,Y,No internet service,One year,No,Electronic check,54.65,2194.99,0
+TEL-7491,Male,Yes,No,Yes,,yes,DSL,yes,N,Y,Month-to-month,Yes,Credit card (automatic),42.55,525.21,No
+TEL-7062,,0,No,No,42 months,,DSL,,N,N,1 Year,1,Bank Transfer,,1316.02,No
+TEL-7297,,1,no,,63,Yes,None,no,No internet service,Yes,1 Year,0,Mailed check,85.46,5384.2,No
+TEL-7531,M,0,,,34,,Fiber optic,No phone service,N,Yes,Two year,,Mailed check,$90.97,"$3,099.41",Churned
+TEL-7030,Female,0,Yes,Yes,44,,Fiber,yes,N,yes,Two year,0,E-Check,32.48,"$1,449.76",No
+TEL-7539,,1,Yes,,21,,None,No phone service,yes,Yes,One year,1,Credit card (automatic),$76.94,-100.50,Yes
+TEL-7458,male,Yes,yes,Yes,-4,no,DSL,N,,Y,One year,,Mailed check,104.12,,No
+TEL-7550,,0,No,No,6,Yes,Fiber optic,no,no,No,Month-to-month,No,Credit Card,68.25,,No
+TEL-7313,M,0,no,Yes,21,no,Fiber,no,,,2 Year,0,E-Check,57.22,,Yes
+TEL-7413,,0,No,Y,480,No,Fiber,No,N,No internet service,One year,,Mailed check,65.88,$801.68,0
+TEL-7347,Male,0,yes,No,38 months,No,None,Y,,no,month-to-month,,,-15.00,$826.48,No
+TEL-7351,Female,0,yes,Yes,-4,,dsl,no,Yes,No,Two year,,,9999.00,862.65,Yes
+TEL-7524,Female,0,yes,N,66,Yes,Fiber,No internet service,yes,no,Two year,,,75.27,4983.17,Yes
+TEL-7613,male,0,No,Y,25 months,yes,Fiber,No internet service,,N,1 Year,No,,22.98,$297.08,Yes
+TEL-7213,female,0,,,5,No,No,yes,N,No internet service,One year,,Bank Transfer,$32.56,159.46,Yes
+TEL-7312,Female,0,Yes,Yes,25,no,Fiber,,N,N,Month-to-month,No,Credit card (automatic),65.96,"$1,672.76",0
+TEL-7345,Female,0,No,No,11,No,None,Yes,Yes,yes,2 Year,No,E-Check,9999.00,-100.50,Yes
+TEL-7606,female,0,,Yes,39,Yes,No,yes,Yes,No internet service,2 Year,1,Credit card (automatic),,2803.45,Retained
+TEL-7487,Male,0,Yes,N,61,,DSL,No phone service,Yes,no,2 Year,0,Credit card (automatic),62.39,3798.6,Yes
+TEL-7216,F,0,yes,,,Yes,dsl,N,No internet service,No,Month-to-month,0,,50.47,$603.55,No
+TEL-7635,,0,No,,55,Yes,Fiber optic,yes,no,No internet service,Monthly,Yes,Credit Card,38.34,2097.96,1
+TEL-7633,F,0,no,N,17,Yes,DSL,No,No,No phone service,,,Bank transfer (automatic),27.65,460.61,Yes
+TEL-7592,Male,0,No,Y,-4,no,Fiber optic,N,No phone service,Yes,Monthly,1,Mailed check,,1196.15,No
+TEL-7517,F,No,Yes,Y,42,No,Fiber optic,,,yes,1 Year,Yes,Electronic check,$107.4,4515.62,No
+TEL-7328,F,0,,N,-4,Yes,DSL,Yes,,no,1 Year,0,Credit card (automatic),,$467.43,No
+TEL-7449,F,0,no,No,31,,,N,yes,yes,month-to-month,,,24.78,,No
+TEL-7389,male,0,no,No,26 months,,None,No phone service,no,No internet service,Month-to-month,1,Credit Card,25.78,-100.50,0
+TEL-7105,M,0,No,Yes,-4,no,No,No phone service,No,No,Two year,0,Credit card (automatic),70.78,873.81,Retained
+TEL-7115,male,0,yes,,54,Yes,None,No phone service,No phone service,,Month-to-month,1,Mailed check,98.6,5321.64,No
+TEL-7607,,0,yes,Y,,No,No,No phone service,no,No phone service,1 Year,1,Bank transfer (automatic),89.25,1086.77,Yes
+TEL-7175,M,Yes,no,Yes,49,Yes,None,,Yes,No internet service,2 Year,Yes,Credit card (automatic),32.32,1573.8,No
+TEL-7250,Female,No,yes,N,23,No,No,Yes,Y,No internet service,2 Year,1,Bank Transfer,22.25,535.64,No
+TEL-7251,,0,No,Yes,62,yes,dsl,No phone service,no,No,Monthly,1,Bank transfer (automatic),112.82,7006.14,
+TEL-7008,M,0,Yes,Yes,43,No,None,No phone service,N,yes,1 Year,0,Mailed check,50.02,"$2,140.91",Yes
+TEL-7090,Female,No,yes,N,480,Yes,No,No phone service,Yes,No internet service,2 Year,Yes,Bank transfer (automatic),43.46,515.02,No
+TEL-7514,M,0,no,Y,0,,Fiber optic,,No internet service,,Monthly,,Bank transfer (automatic),75.57, ,No
+TEL-7362,F,1,yes,,27 months,yes,,N,No internet service,No,,Yes,Bank Transfer,51.48,$636.11,Retained
+TEL-7501,M,0,no,N,48,yes,None,Yes,No internet service,no,month-to-month,,Bank Transfer,,1882.53,No
+TEL-7355,female,0,no,No,51,no,None,no,yes,N,One year,No,Electronic check,$69.52,"$3,551.8",No
+TEL-7182,M,0,no,,59,No,,yes,N,Y,month-to-month,Yes,Credit Card,9999.00,2161.69,No
+TEL-7410,Male,0,no,Yes,-4,No,No,No phone service,no,Y,One year,,Electronic check,$117.62,1396.93,No
+TEL-7141,Female,0,Yes,Y,42 months,Yes,Fiber optic,No,Y,no,month-to-month,No,Credit Card,$29.55,367.55,Yes
+TEL-7608,F,No,yes,,42,yes,Fiber optic,yes,no,,Two year,1,Bank transfer (automatic),47.73,2024.86,No
+TEL-7044,male,0,,N,33,no,dsl,Yes,Y,N,One year,,Bank Transfer,114.97,3807.5,No
+TEL-7043,M,0,,Y,9,Yes,None,No phone service,Yes,Yes,1 Year,0,,,682.07,No
+TEL-7074,female,0,no,N,54,yes,,,Y,Y,One year,No,Mailed check,$77.14,4163.41,Yes
+TEL-7168,M,0,No,No,42 months,no,dsl,,No phone service,N,,0,,-15.00,,Retained
+TEL-7368,M,0,yes,Yes,36,,,no,no,N,1 Year,Yes,Mailed check,34.83,1262.73,No
+TEL-7590,M,0,Yes,Yes,,,Fiber,No internet service,,No phone service,Month-to-month,1,E-Check,109.91,1312.3,0
+TEL-7067,Male,,yes,Yes,46,Yes,Fiber,yes,No phone service,yes,Month-to-month,Yes,Credit Card,$31.15,1424.19,Yes
+TEL-7012,female,0,,No,44,No,DSL,No phone service,no,No phone service,2 Year,No,Bank Transfer,$57.27,2508.79,Churned
+TEL-7334,Male,0,no,Y,15,no,Fiber optic,Y,No internet service,Yes,1 Year,1,Electronic check,116.85,-100.50,0
+TEL-7551,female,0,Yes,No,50 months,yes,No,Y,yes,No internet service,1 Year,1,,$94.65,-100.50,No
+TEL-7245,female,1,,Yes,21,No,dsl,No internet service,No internet service,No,Monthly,1,Bank transfer (automatic),115.45,2428.53,Yes
+TEL-7257,male,0,,No,28,,Fiber optic,Yes,No,No,1 Year,1,Credit Card,$27.9,$804.68,No
+TEL-7529,male,0,Yes,Y,14,Yes,,,yes,No,1 Year,,Credit card (automatic),36.24,522.29,Yes
+TEL-7638,,0,No,N,42,no,Fiber optic,Yes,no,No,month-to-month,1,Bank transfer (automatic),109.1,4575.05,No
+TEL-7279,male,1,No,,66,no,dsl,Yes,,No internet service,1 Year,,E-Check,95.35,6313.53,No
+TEL-7616,M,0,yes,Y,34,yes,None,N,No,Y,Monthly,1,E-Check,23.8,$817.02,No
+TEL-7178,female,0,No,,,Yes,,No,No internet service,N,month-to-month,,Mailed check,$97.2,1157.33,No
+TEL-7431,Female,No,no,Y,-4,,Fiber optic,Y,No,No internet service,Two year,0,Credit card (automatic),73.89,876.49,No
+TEL-7465,female,0,No,Y,26,no,DSL,N,yes,No internet service,Month-to-month,No,Mailed check,39.92,,Yes
+TEL-7084,Male,0,no,Yes,480,No,DSL,No phone service,Yes,Yes,2 Year,Yes,Bank Transfer,$20.58,264.76,Retained
+TEL-7429,M,0,no,Y,60,,,,,No,2 Year,,Bank transfer (automatic),101.89,6135.61,Yes
+TEL-7337,Female,0,Yes,N,41,,None,Y,yes,No internet service,2 Year,1,Credit card (automatic),$64.08,2613.63,No
+TEL-7435,Male,1,,N,26,No,None,No,No,Y,month-to-month,No,Bank Transfer,51.52,"$1,331.4",Yes
+TEL-7080,Male,0,no,Yes,47 months,yes,DSL,No internet service,No internet service,No internet service,Two year,0,Mailed check,9999.00,"$1,195.1",Yes
+TEL-7024,Male,0,No,Yes,18,Yes,None,Yes,,,Monthly,1,,80.12,1461.97,No
+TEL-7016,F,0,yes,,58,yes,Fiber optic,N,N,Yes,Monthly,No,,110.68,"$6,425.53",Yes
+TEL-7363,Male,0,Yes,N,43,no,No,no,No,Y,Month-to-month,1,Credit card (automatic),$31.79,1384.6,No
+TEL-7290,Male,0,yes,,5,yes,Fiber optic,No,No phone service,No phone service,Monthly,1,Bank Transfer,,$475.9,Churned
+TEL-7265,Female,0,no,Yes,31,yes,None,No phone service,,No internet service,Monthly,0,Credit card (automatic),,2366.58,No
+TEL-7520,M,0,No,,49,,,Y,,No internet service,2 Year,1,Mailed check,113.76,5576.83,No
+TEL-7301,male,0,,Yes,3 months,,No,No internet service,Yes,,One year,0,Credit card (automatic),47.71,$561.42,No
+TEL-7276,Female,0,yes,N,46,yes,DSL,No,yes,N,2 Year,0,Credit card (automatic),91.05,4204.99,No
+TEL-7138,Female,1,Yes,Y,60,Yes,None,no,No phone service,No phone service,One year,,Credit Card,48.58,"$2,903.15",Retained
+TEL-7295,F,0,,Yes,60,,No,Y,No phone service,No phone service,Monthly,1,Bank Transfer,$23.81,"$1,445.37",Yes
+TEL-7034,F,0,yes,N,2,Yes,Fiber,,No phone service,No phone service,One year,No,,$78.66,171.6,No
+TEL-7483,female,0,,N,-4,No,,No phone service,No internet service,Y,Two year,,E-Check,26.55,338.69,No
+TEL-7381,Female,0,no,N,17,,,yes,N,Yes,Monthly,Yes,Electronic check,,,No
+TEL-7010,Male,1,No,N,62,No,dsl,,,N,1 Year,1,Mailed check,-15.00,1613.1,
+TEL-7023,female,1,no,,5,no,dsl,Y,N,N,2 Year,No,E-Check,$30.1,,1
+TEL-7291,female,0,yes,N,40,,Fiber,N,,N,month-to-month,0,,87.03,3473.52,No
+TEL-7222,F,0,Yes,Y,0,No,DSL,N,Yes,Yes,,1,Mailed check,, ,No
+TEL-7517,F,No,Yes,Y,42,No,Fiber optic,,,yes,1 Year,Yes,Electronic check,$107.4,4515.62,No
+TEL-7608,F,No,yes,,42,yes,Fiber optic,yes,no,,Two year,1,Bank transfer (automatic),47.73,2024.86,No
+TEL-7528,M,0,yes,Y,1 months,,dsl,Y,No internet service,No internet service,Two year,0,Credit card (automatic),$24.67,-100.50,Yes
+TEL-7085,male,0,Yes,N,23,,No,,No phone service,No phone service,,0,Mailed check,78.68,1811.98,0
+TEL-7319,male,1,no,Y,15,no,Fiber optic,No internet service,no,No internet service,One year,0,Credit Card,54.03,812.0,Yes
+TEL-7339,F,0,,No,34,no,Fiber optic,yes,yes,yes,Month-to-month,Yes,Bank Transfer,$111.02,,No
+TEL-7498,female,0,,N,13,No,DSL,yes,No phone service,No,Two year,,Credit card (automatic),,1437.48,No
+TEL-7320,Male,No,yes,No,27,,None,Yes,Yes,no,Two year,,,90.83,2464.2,Churned
+TEL-7204,female,0,No,No,32,No,No,No internet service,Yes,,Two year,No,Bank Transfer,31.58,-100.50,Yes
+TEL-7197,Male,1,No,Y,13,no,None,No internet service,yes,No internet service,Month-to-month,No,Bank transfer (automatic),72.95,$948.95,No
+TEL-7321,F,0,,Yes,30,no,DSL,No,,,Two year,1,Credit Card,89.59,-100.50,No
+TEL-7094,male,0,No,Y,21,yes,Fiber optic,No internet service,No internet service,Yes,,Yes,Mailed check,94.74,"$1,982.83",No
+TEL-7282,M,1,no,,18,no,Fiber,No,No,No,2 Year,Yes,Credit card (automatic),81.37,"$1,483.63",No
+TEL-7341,,,no,,69,yes,Fiber optic,Yes,N,yes,Month-to-month,0,Mailed check,65.83,4527.28,No
+TEL-7357,F,0,No,,35,no,No,N,yes,no,Month-to-month,,E-Check,114.94,4025.88,No
+TEL-7618,male,1,No,,15,no,Fiber,Y,No internet service,Y,Month-to-month,0,,$65.34,977.21,No
+TEL-7029,Female,1,yes,,29,no,None,No,Y,yes,Two year,No,Electronic check,67.43,1973.2,No
+TEL-7185,M,0,,Y,22,No,dsl,,no,No phone service,Monthly,Yes,Electronic check,110.38,"$2,416.68",Churned
+TEL-7545,F,0,no,Yes,63,No,dsl,yes,No,No,,,Credit Card,51.01,3220.09,No
+TEL-7293,female,1,No,Yes,36,no,,No,,Yes,,No,Credit card (automatic),31.86,1162.57,No
+TEL-7179,Female,0,,No,67,yes,dsl,Y,,No,Two year,0,,$75.2,5050.18,No
+TEL-7335,Female,0,no,Yes,9,Yes,Fiber optic,yes,yes,,month-to-month,1,,,670.79,0
+TEL-7154,Female,0,,Y,10 months,Yes,Fiber,No,Yes,Y,Month-to-month,,Electronic check,$48.93,593.08,No
+TEL-7076,F,1,yes,N,5,,None,Y,No,No internet service,Month-to-month,1,Mailed check,$50.17,257.61,No
+TEL-7070,Male,No,yes,,58,yes,,No phone service,No internet service,No phone service,2 Year,1,Credit card (automatic),89.58,5218.23,No
+TEL-7630,M,0,Yes,No,1 months,no,Fiber optic,,No phone service,Y,2 Year,1,Credit Card,104.54,1278.35,Yes
+TEL-7093,,1,No,Yes,1,Yes,DSL,No phone service,yes,No phone service,Two year,0,Credit Card,,$81.26,No
+TEL-7382,Female,0,,,59,Yes,,N,Y,N,month-to-month,,Bank transfer (automatic),110.29,"$6,493.94",Yes
+TEL-7069,male,0,no,Yes,-4,Yes,,no,yes,No,Monthly,1,E-Check,$82.52,,No
+TEL-7342,Female,0,yes,Y,14,No,Fiber optic,Y,Y,yes,,0,Bank Transfer,$30.95,$425.31,0
+TEL-7361,male,0,,Y,45,Yes,Fiber,no,No phone service,No,,No,Electronic check,99.26,4464.3,Retained
+TEL-7538,Female,0,no,Y,480,No,DSL,No phone service,Y,No phone service,2 Year,,Bank transfer (automatic),31.67,,No
+TEL-7189,F,1,No,No,1,No,No,Y,Y,Y,,1,Bank Transfer,106.54,110.63,
+TEL-7237,male,0,yes,No,24 months,No,dsl,No phone service,,no,Monthly,0,E-Check,107.7,1317.4,No
+TEL-7089,,0,Yes,N,29,Yes,dsl,Yes,N,no,Two year,0,Bank Transfer,$93.82,-100.50,0
+TEL-7571,female,0,Yes,Yes,,yes,,yes,No phone service,no,month-to-month,No,Bank Transfer,23.52,,0
+TEL-7118,female,,Yes,N,58,Yes,DSL,No internet service,,No phone service,2 Year,0,Electronic check,100.93,5848.3,Yes
+TEL-7502,F,0,,Y,48,,None,No phone service,no,No phone service,1 Year,1,E-Check,83.12,4004.64,0
+TEL-7555,F,0,,Yes,,yes,No,no,No,,Monthly,,Mailed check,53.45,666.27,Yes
+TEL-7239,Male,Yes,No,Y,480,yes,No,Yes,yes,No,Monthly,Yes,Credit card (automatic),32.95,409.94,Yes
+TEL-7001,Female,0,yes,Y,60,yes,dsl,,N,Yes,month-to-month,,Credit Card,$78.44,4727.06,No
+TEL-7644,,0,No,N,47,yes,,no,No internet service,,Month-to-month,1,Mailed check,$71.07,-100.50,No
+TEL-7272,,,no,,56,Yes,DSL,Yes,No phone service,No phone service,Month-to-month,1,Mailed check,$45.78,"$2,570.42",Yes
+TEL-7450,Female,0,yes,N,53,yes,None,,Yes,No phone service,One year,No,,69.31,3683.04,Yes
+TEL-7484,,0,yes,Yes,15 months,no,DSL,No internet service,Y,yes,2 Year,,Mailed check,35.96,430.34,No
+TEL-7117,F,0,Yes,Yes,12,yes,Fiber optic,No internet service,no,No,month-to-month,,Electronic check,110.36,1320.74,No
+TEL-7229,male,1,yes,Yes,8,,Fiber,no,,N,Two year,No,Mailed check,$87.53,688.38,0
+TEL-7600,male,1,Yes,,49,Yes,DSL,No,,No,1 Year,No,E-Check,$27.33,,No
+TEL-7650,M,1,Yes,Y,35,No,Fiber,No phone service,No phone service,,Monthly,1,Mailed check,37.62,1321.81,No
+TEL-7418,F,0,No,No,43,,Fiber,No,No phone service,Yes,,Yes,Bank transfer (automatic),-15.00,2559.03,Churned
+TEL-7145,F,0,yes,,34,Yes,Fiber optic,No phone service,No,No internet service,1 Year,0,E-Check,31.15,"$1,045.72",No
+TEL-7364,female,Yes,No,No,15,No,Fiber,No,No,No internet service,Monthly,Yes,,,1485.51,No
+TEL-7356,Male,0,yes,No,17,yes,Fiber,yes,Yes,,One year,,Credit Card,$106.23,1818.03,No
+TEL-7611,Male,0,yes,Y,53,No,No,,no,No phone service,Month-to-month,No,E-Check,104.11,5526.12,Yes
+TEL-7474,,0,yes,,,Yes,DSL,No phone service,yes,No internet service,Two year,,E-Check,115.38,1408.75,1
+TEL-7269,,1,no,N,52,no,Fiber,yes,No,Y,Monthly,No,Bank Transfer,,2541.04,Yes
+TEL-7440,Female,0,,N,54,yes,,N,Yes,,Monthly,,Bank Transfer,,5337.38,Yes
+TEL-7047,male,No,no,Y,480,Yes,,No,No phone service,no,2 Year,1,Electronic check,59.37,$708.65,0
+TEL-7262,Male,0,No,Y,63,yes,Fiber optic,No,Y,No phone service,Month-to-month,Yes,E-Check,21.7,1362.95,1
+TEL-7196,,1,No,Yes,34 months,no,None,,No,No,Two year,Yes,Bank Transfer,118.36,,No
+TEL-7381,Female,0,no,N,17,,,yes,N,Yes,Month-to-month ,Yes,Electronic check,,,No
+TEL-7626,,0,yes,No,71,Yes,None,Yes,Yes,no,month-to-month,0,Credit Card,41.25,-100.50,No
+TEL-7108,female,1,No,No,59,Yes,Fiber,,No internet service,Y,Two year,Yes,Bank transfer (automatic),39.23,"$2,333.93",No
+TEL-7437,M,0,no,Yes,62,no,No,Y,N,Y,One year,Yes,Mailed check,-15.00,4241.76,No
+TEL-7500,Male,0,yes,,-4,,DSL,Y,Yes,no,,0,Electronic check,41.19,$518.79,Yes
+TEL-7232,M,0,yes,,37,yes,DSL,yes,,no,2 Year,,Mailed check,,3154.0,No
+TEL-7101,M,Yes,,N,68,,dsl,no,N,No phone service,Month-to-month,,Bank transfer (automatic),87.77,5965.16,No
+TEL-7333,female,0,,N,47 months,no,DSL,yes,yes,No,Two year,No,Credit card (automatic),108.17,1295.63,Yes
+TEL-7604,,0,yes,No,-4,no,,Y,Y,No internet service,Month-to-month,,Bank Transfer,-15.00,1304.2,No
+TEL-7421,M,0,,,4,,Fiber optic,,N,N,month-to-month,No,,82.38,352.43,No
+TEL-7180,male,0,,Y,,,dsl,yes,,yes,1 Year,1,E-Check,$33.48,388.24,No
+TEL-7332,,0,no,Yes,37,,dsl,Y,No internet service,Yes,,1,Electronic check,63.01,2331.47,No
+TEL-7150,Female,0,,Y,55,Yes,DSL,N,yes,No,,No,,$117.75,6463.18,No
+TEL-7125,Female,,Yes,N,52,No,Fiber optic,,Yes,No,Monthly,0,Bank Transfer,111.01,5792.8,Retained
+TEL-7537,F,0,Yes,No,20,Yes,,yes,,No internet service,,No,,85.64,1727.06,No
+TEL-7585,M,0,yes,Yes,55,No,Fiber,no,Yes,Y,Monthly,0,Bank Transfer,58.82,3235.11,No
+TEL-7186,male,0,,Y,41,No,dsl,No internet service,,Yes,One year,No,Bank transfer (automatic),$67.66,"$2,798.72",No
+TEL-7406,,0,no,N,71,no,Fiber,Y,Yes,no,,0,,42.35,3007.66,0
+TEL-7376,Female,0,no,No,8 months,yes,No,Yes,Yes,No phone service,2 Year,0,Bank transfer (automatic),83.9,995.42,
+TEL-7248,female,,no,Yes,11,yes,DSL,N,No,No phone service,month-to-month,Yes,Credit card (automatic),62.52,$677.64,Yes
+TEL-7327,M,0,,Y,67,no,dsl,N,N,Yes,One year,1,E-Check,91.31,"$6,127.69",No
+TEL-7624,,0,,Yes,21 months,no,Fiber optic,,Yes,No internet service,month-to-month,,Bank transfer (automatic),9999.00,$497.25,No
+TEL-7143,Female,0,,Yes,53,No,DSL,yes,N,Yes,2 Year,No,Electronic check,87.86,4677.45,No
+TEL-7142,Female,0,no,No,18,,None,N,N,yes,Monthly,No,Credit card (automatic),,,No
+TEL-7383,male,0,yes,,60,,dsl,No,Yes,No phone service,Monthly,1,Mailed check,$45.86,2742.23,Churned
+TEL-7020,F,0,Yes,No,14,No,Fiber optic,yes,Yes,Yes,,1,Bank Transfer,73.67,1021.61,No
+TEL-7173,,0,no,N,35,no,No,no,N,yes,Month-to-month,Yes,Bank transfer (automatic),$34.38,"$1,216.9",No
+TEL-7549,Male,1,No,Y,,No,DSL,Y,yes,No,month-to-month,No,Bank Transfer,45.17,558.38,No
+TEL-7013,M,0,,N,25,yes,No,No internet service,No,Y,month-to-month,0,E-Check,73.5,,No
+TEL-7306,female,0,no,Y,70,,Fiber optic,No phone service,N,Yes,Monthly,0,Electronic check,45.19,3176.84,Yes
+TEL-7026,F,0,Yes,No,22,Yes,Fiber,No internet service,Y,no,2 Year,,Bank transfer (automatic),$90.36,2008.45,No
+TEL-7494,Male,1,yes,No,30,yes,No,No phone service,No phone service,,Monthly,1,Bank transfer (automatic),$99.65,"$3,005.67",0
+TEL-7170,male,0,no,Y,54,,Fiber,Yes,No phone service,Y,2 Year,0,Mailed check,$97.49,5283.27,Yes
+TEL-7453,Male,1,yes,,44,yes,None,No phone service,Yes,yes,,,Bank transfer (automatic),,,0
+TEL-7447,Female,0,yes,N,4,No,Fiber,no,No internet service,,Two year,Yes,Credit Card,110.94,,No
+TEL-7246,F,0,Yes,,58 months,no,,no,No internet service,yes,1 Year,Yes,,83.56,,No
+TEL-7299,male,No,no,N,63,no,DSL,yes,N,Y,Month-to-month,,Credit Card,25.04,1574.98,No
+TEL-7412,Male,0,yes,No,,no,,N,No internet service,yes,Two year,No,Credit Card,$33.11,$398.96,No
+TEL-7273,female,0,Yes,No,38,No,dsl,yes,yes,No internet service,1 Year,0,Bank Transfer,$87.31,3326.14,No
+TEL-7155,,1,No,,,,Fiber optic,,yes,No,2 Year,0,Mailed check,109.21,1299.59,No
+TEL-7127,F,0,,N,7,no,Fiber,No,No phone service,yes,Two year,0,E-Check,23.31,168.49,No
+TEL-7446,male,0,Yes,Yes,29,,DSL,No phone service,Y,No internet service,One year,Yes,Credit card (automatic),49.31,1447.53,0
+TEL-7288,Female,1,yes,N,33,No,,No internet service,yes,yes,month-to-month,1,,$78.27,2603.93,Yes
+TEL-7114,M,0,no,,68,No,DSL,Yes,N,Yes,Monthly,0,Bank Transfer,$23.16,,0
+TEL-7350,Female,0,Yes,Yes,35,,DSL,No internet service,yes,,month-to-month,0,Credit card (automatic),112.06,3922.45,No
+TEL-7174,male,0,no,,18 months,No,DSL,,No internet service,,month-to-month,,Electronic check,76.6,$915.02,Yes
+TEL-7488,Male,0,,N,61,No,,No,Yes,,month-to-month,Yes,Credit card (automatic),$115.73,7071.84,0
+TEL-7058,,0,Yes,N,22,,dsl,No,yes,No phone service,1 Year,No,Bank transfer (automatic),22.26,$508.74,No
+TEL-7581,F,1,Yes,Y,44,no,dsl,no,yes,N,1 Year,Yes,Credit Card,$82.39,3613.59,No
+TEL-7223,F,0,no,Yes,35,yes,Fiber optic,yes,N,No,,Yes,,97.45,3402.68,No
+TEL-7281,female,0,,Y,49,Yes,Fiber optic,Yes,no,Y,Monthly,1,Electronic check,$84.43,4134.8,No
+TEL-7018,M,0,yes,Yes,70,yes,No,Yes,Yes,No,,1,Credit card (automatic),109.55,7676.26,No
+TEL-7516,female,0,,No,-4,Yes,Fiber,no,no,No,1 Year,1,Credit Card,9999.00,1350.61,No
+TEL-7323,male,1,Yes,No,32,,,yes,Yes,Yes,1 Year,0,E-Check,$99.91,"$3,211.13",No
+TEL-7256,F,0,no,Yes,-4,no,DSL,yes,Yes,,Two year,0,,97.25,"$1,174.5",1
+TEL-7479,female,0,,Y,20 months,Yes,,No,yes,yes,,Yes,Electronic check,102.37,1216.92,Yes
+TEL-7648,M,0,No,Yes,32,no,None,N,No internet service,No internet service,Month-to-month,0,Bank Transfer,,3196.41,No
+TEL-7191,male,0,Yes,Y,31,,DSL,Yes,No phone service,No internet service,One year,0,Mailed check,93.08,2871.58,Retained
+TEL-7445,Female,1,yes,No,,yes,Fiber optic,No,No,,Two year,No,Electronic check,$91.28,1113.5,No
+TEL-7596,female,0,Yes,,-4,yes,DSL,No internet service,No,no,Two year,No,Bank transfer (automatic),$21.98,277.12,No
+TEL-7353,F,0,yes,,22,no,Fiber optic,Y,yes,No,,0,Credit Card,98.43,2166.35,No
+TEL-7095,male,0,Yes,,,No,dsl,,N,Yes,1 Year,,Bank transfer (automatic),72.4,877.12,Yes
+TEL-7181,male,0,,Y,69,yes,Fiber optic,yes,No internet service,Y,Two year,,Credit Card,105.08,,0
+TEL-7302,female,0,no,Y,33,,No,N,N,Yes,Monthly,0,Credit Card,99.94,,Yes
+TEL-7405,Male,0,yes,Y,36,Yes,,,No internet service,no,,1,Credit card (automatic),66.94,"$2,406.59",No
+TEL-7507,F,0,,,14,no,None,N,No phone service,No internet service,month-to-month,No,Credit Card,53.28,$743.77,No
+TEL-7430,F,0,No,N,64,no,,Yes,Yes,Y,2 Year,1,E-Check,$86.21,5526.03,No
+TEL-7427,Female,0,Yes,N,480,no,Fiber,yes,Y,yes,2 Year,1,Credit card (automatic),101.07,1216.1,Yes
+TEL-7553,F,0,no,No,33 months,No,,No internet service,N,N,1 Year,1,,$93.24,1134.01,No
+TEL-7006,M,0,no,,56,Yes,Fiber,,no,,month-to-month,Yes,,38.66,2177.32,No
+TEL-7046,female,0,no,N,68,yes,No,no,Yes,Y,,1,Mailed check,69.08,"$4,712.52",No
+TEL-7595,male,1,no,Yes,24,yes,,Yes,yes,Y,2 Year,0,,$36.29,,No
+TEL-7518,female,0,yes,,15,,Fiber optic,yes,no,yes,2 Year,1,Credit card (automatic),105.18,1602.4,Yes
+TEL-7583,female,0,Yes,No,29,No,None,yes,No phone service,yes,,0,E-Check,82.74,2406.08,Yes
+TEL-7017,M,1,no,,9,,No,,Y,Yes,Two year,0,Credit card (automatic),$38.37,356.95,Yes
+TEL-7049,Male,0,,No,41,yes,Fiber optic,N,,no,1 Year,,E-Check,$64.61,2643.37,Yes
+TEL-7327,M,0,,Y,67,no,dsl,N,N,Yes,One year,1,E-Check,91.31,"$6,127.69",No
+TEL-7619,M,0,No,No,32,,,No phone service,Yes,N,1 Year,0,Electronic check,$91.97,2953.21,No
+TEL-7004,male,0,,N,,no,No,Y,No phone service,no,Two year,0,Mailed check,88.99,1088.53,No
+TEL-7425,female,0,Yes,N,,Yes,Fiber,yes,Yes,Yes,Month-to-month,0,Bank Transfer,38.74,468.37,No
+TEL-7391,male,0,No,Y,34,,None,no,N,Yes,One year,0,Mailed check,,3245.12,Yes
+TEL-7317,M,,,No,47,No,DSL,No internet service,No internet service,Y,2 Year,,Mailed check,$33.41,1588.22,No
+TEL-7623,male,0,,,63,no,None,N,Y,Yes,Two year,No,Mailed check,111.3,"$7,033.39",No
+TEL-7284,male,Yes,Yes,Y,16,yes,DSL,N,No internet service,No internet service,Two year,0,,,1332.29,0
+TEL-7643,M,0,,,65,Yes,None,No internet service,,No phone service,Monthly,Yes,Mailed check,99.64,6479.86,0
+TEL-7286,M,0,no,N,69,Yes,No,N,N,No internet service,2 Year,1,Electronic check,$77.92,5390.4,No
+TEL-7582,M,0,no,N,55,no,dsl,no,N,No phone service,Month-to-month,,Electronic check,49.98,2755.18,No
+TEL-7226,M,0,No,Y,54,Yes,Fiber optic,,yes,no,One year,1,Electronic check,$37.53,"$2,025.92",Yes
+TEL-7027,male,0,yes,N,5,Yes,Fiber optic,Yes,no,,Monthly,0,Electronic check,$65.51,323.35,No
+TEL-7533,M,1,No,Y,23,yes,None,N,N,Yes,month-to-month,1,,$100.75,2336.66,Yes
+TEL-7264,female,1,yes,N,12,no,,No,no,N,2 Year,Yes,E-Check,,937.22,0
+TEL-7051,Male,1,Yes,No,9,yes,dsl,no,N,no,2 Year,,Bank Transfer,75.67,$694.6,Yes
+TEL-7365,M,Yes,yes,No,65,no,DSL,no,no,no,1 Year,1,Electronic check,28.27,,No
+TEL-7230,female,0,No,,55,no,DSL,yes,No,No internet service,month-to-month,,Bank transfer (automatic),$70.35,"$3,887.23",No
+TEL-7038,female,0,No,Yes,63,No,Fiber,N,No phone service,Yes,month-to-month,No,Credit card (automatic),68.67,-100.50,0
+TEL-7158,male,0,Yes,N,39,,Fiber,,yes,No phone service,2 Year,No,,36.85,1450.86,No
+TEL-7238,,0,yes,No,18,yes,dsl,Y,No phone service,Y,Two year,0,Credit card (automatic),40.39,-100.50,No
+TEL-7649,Female,0,Yes,Y,57,Yes,dsl,Yes,yes,No internet service,1 Year,,Mailed check,84.79,4854.45,No
+TEL-7375,female,,Yes,Y,60,Yes,Fiber optic,N,no,N,2 Year,0,Bank transfer (automatic),117.3,"$7,031.24",Yes
+TEL-7371,M,0,No,Yes,46,yes,No,no,No phone service,,2 Year,0,Bank Transfer,114.21,5249.71,No
+TEL-7176,Male,0,Yes,Y,55,No,,No,N,yes,Monthly,,,$97.33,5353.02,No
+TEL-7572,F,0,no,No,12 months,no,,No internet service,No internet service,,Month-to-month,1,Bank transfer (automatic),40.17,,No
+TEL-7454,Female,0,,N,,no,dsl,yes,No internet service,No internet service,One year,No,Mailed check,43.28,$518.15,No
+TEL-7195,Female,1,Yes,,62,,Fiber,N,no,Y,Monthly,Yes,,33.56,"$2,102.12",No
+TEL-7574,M,1,,N,36,yes,Fiber optic,no,yes,no,Monthly,1,Credit card (automatic),95.09,"$3,418.55",No
+TEL-7471,,1,Yes,Yes,35,no,No,Y,no,No phone service,month-to-month,0,Mailed check,$33.96,1185.03,No
+TEL-7622,,0,No,No,68,no,Fiber,No phone service,yes,no,Monthly,No,Bank Transfer,$54.45,,No
+TEL-7429,M,0,no,Y,60,,,,,No,2 Year,,Bank transfer (automatic),101.89,6135.61,Yes
+TEL-7580,M,0,,Yes,11,,Fiber,N,Y,No,Month-to-month,No,E-Check,85.46,948.39,No
+TEL-7068,F,0,,N,56,,DSL,No,No,No internet service,month-to-month,Yes,Credit Card,77.51,4361.67,Yes
+TEL-7530,,0,yes,N,,,DSL,No,No internet service,yes,Two year,,Credit Card,-15.00,414.84,No
+TEL-7169,male,0,yes,Yes,20,No,None,Yes,yes,Yes,1 Year,No,Electronic check,23.23,479.2,No
+TEL-7423,male,0,No,Y,65,,No,No phone service,yes,No phone service,Monthly,0,Bank transfer (automatic),$36.23,"$2,341.98",No
+TEL-7163,F,0,yes,,38 months,no,dsl,No,,N,Two year,0,Credit Card,36.29,454.01,Yes
+TEL-7310,Female,0,,No,9,,dsl,Y,N,yes,One year,Yes,Bank transfer (automatic),107.13,,0
+TEL-7194,F,0,no,Y,480,,None,,Y,No,Month-to-month,Yes,Mailed check,9999.00,322.55,No
+TEL-7452,male,0,no,Yes,,Yes,Fiber,Yes,no,,,1,Credit Card,25.79,,No
+TEL-7366,Female,0,Yes,No,70,yes,dsl,,No phone service,no,,1,,,1969.39,0
+TEL-7384,Female,0,yes,,48,Yes,No,No,No internet service,Y,One year,Yes,Bank transfer (automatic),$115.22,"$5,524.93",No
+TEL-7609,F,1,yes,Yes,33,Yes,Fiber,No internet service,N,No phone service,Two year,1,Mailed check,86.18,"$2,831.95",0
+TEL-7480,Female,0,yes,Y,41,no,DSL,N,Yes,No internet service,Monthly,1,Mailed check,85.02,"$3,483.81",No
+TEL-7153,M,1,,Yes,70,no,,No phone service,Yes,No internet service,Monthly,Yes,Electronic check,97.17,"$6,786.93",Churned
+TEL-7426,male,0,,N,68,no,dsl,no,N,No internet service,2 Year,,Credit card (automatic),78.54,"$5,342.61",No
+TEL-7438,Female,0,Yes,Y,43,yes,No,no,yes,,One year,Yes,Bank transfer (automatic),9999.00,"$3,872.67",No
+TEL-7227,female,0,no,N,40,no,Fiber,N,Yes,Y,1 Year,Yes,Bank Transfer,108.52,4337.33,No
+TEL-7432,male,1,,Y,11,No,dsl,No,No internet service,No internet service,2 Year,0,Bank Transfer,100.04,1099.75,No
+TEL-7543,male,1,yes,,56,No,DSL,Y,N,No,2 Year,Yes,E-Check,32.1,1818.53,No
+TEL-7104,F,1,,,-4,no,DSL,No internet service,Yes,No internet service,month-to-month,No,Credit Card,$56.07,676.7,No
+TEL-7513,M,Yes,No,,4,no,,Y,Yes,Y,month-to-month,,Electronic check,86.02,353.79,No
+TEL-7075,male,1,no,N,22,No,None,,N,No internet service,Month-to-month,,,$26.82,599.53,Yes
+TEL-7116,M,0,Yes,Yes,50 months,yes,No,no,,yes,Month-to-month,,E-Check,112.02,1330.47,No
+TEL-7408,Male,0,No,N,17,Yes,dsl,No phone service,,yes,One year,Yes,,111.79,,Yes
+TEL-7221,Male,1,,Y,17,Yes,No,yes,,No internet service,Two year,1,Bank transfer (automatic),$27.34,452.73,No
+TEL-7120,Male,0,,Yes,20,Yes,,no,No phone service,,Two year,0,Credit card (automatic),-15.00,"$1,281.68",0
+TEL-7620,F,1,No,Yes,44,yes,No,Y,,No phone service,1 Year,1,E-Check,$62.69,2753.07,No
+TEL-7152,M,0,no,,19,No,DSL,,N,,One year,,Credit Card,,$809.73,No
+TEL-7404,F,0,yes,,6,yes,Fiber optic,No,Y,Yes,,,E-Check,,$603.06,No
+TEL-7637,M,0,no,Yes,480,no,No,No,Yes,no,month-to-month,Yes,Bank Transfer,$62.6,769.42,Yes
+TEL-7208,Female,0,yes,,1,Yes,dsl,yes,N,No internet service,1 Year,,Credit card (automatic),32.56,26.05,No
+TEL-7433,,0,yes,Y,,Yes,,yes,No,No internet service,Monthly,0,Electronic check,9999.00,$872.59,Yes
+TEL-7557,Female,0,no,N,9,No,Fiber optic,No internet service,Yes,No phone service,month-to-month,0,Electronic check,69.87,618.53,No
+TEL-7466,Male,0,No,Yes,4,,DSL,No,no,yes,Month-to-month,No,E-Check,$74.88,313.58,Yes
+TEL-7523,male,0,no,N,54,Yes,No,yes,Yes,,Two year,1,Bank Transfer,$67.61,3662.83,Churned
+TEL-7009,,0,,No,57,No,Fiber optic,no,N,,1 Year,Yes,Mailed check,110.19,6289.84,0
+TEL-7589,,1,No,No,25,Yes,Fiber,no,No internet service,Yes,2 Year,Yes,,21.64,531.88,No
+TEL-7037,male,0,yes,,,yes,,Y,no,Y,Month-to-month,0,Credit card (automatic),95.72,"$1,164.81",No
+TEL-7140,Female,,yes,Yes,7,Yes,dsl,,no,No phone service,1 Year,1,Credit Card,$110.4,790.65,No
+TEL-7254,M,0,yes,,45,No,No,No,No internet service,N,month-to-month,0,Mailed check,-15.00,1054.86,No
+TEL-7304,F,0,,,17,yes,,No internet service,Y,No phone service,Month-to-month,No,Electronic check,60.91,,Yes
+TEL-7504,female,0,no,Yes,50,Yes,No,No internet service,,No,month-to-month,,E-Check,81.13,4047.59,
+TEL-7512,M,0,yes,N,480,Yes,Fiber,yes,No internet service,yes,Month-to-month,Yes,E-Check,66.94,,Retained
+TEL-7369,female,0,,N,16,No,DSL,yes,no,no,One year,Yes,Bank Transfer,53.74,$865.16,No
+TEL-7060,,0,Yes,Yes,51,No,Fiber optic,No internet service,Y,No internet service,1 Year,No,,$87.24,4472.78,Yes
+TEL-7112,Male,0,Yes,Y,-4,No,Fiber,no,No,no,Monthly,Yes,Credit card (automatic),40.08,487.86,No
+TEL-7463,F,0,Yes,No,52,,dsl,no,Yes,No phone service,Monthly,0,Bank Transfer,59.46,"$3,086.83",No
+TEL-7610,F,0,no,No,23,yes,None,N,no,Y,2 Year,No,,29.45,-100.50,0
+TEL-7364,female,Yes,No,No,15,No,Fiber,No,No,No internet service,Monthly,Yes,,,1485.51,No
+TEL-7263,,0,no,No,2,No,dsl,,yes,No,1 Year,Yes,Bank transfer (automatic),9999.00,,No
+TEL-7568,Male,0,No,No,,no,No,Yes,Y,No,1 Year,,,58.03,687.05,No
+TEL-7298,,0,no,N,7,yes,DSL,N,No phone service,no,1 Year,1,Electronic check,$118.3,822.52,Yes
+TEL-7415,Male,0,No,Yes,50,Yes,,no,No phone service,No,One year,,Credit Card,$115.56,5785.67,Yes
+TEL-7151,,,yes,,23,No,,Y,,no,Two year,0,Credit card (automatic),$94.54,2191.0,Yes
+TEL-7434,Male,0,no,Yes,17,yes,None,,yes,yes,,,,,1776.23,No
+TEL-7441,M,0,,No,12,no,Fiber optic,N,Y,yes,Month-to-month,No,,$53.75,644.4,No
+TEL-7267,,0,yes,Yes,0,No,DSL,No phone service,no,no,month-to-month,0,Credit card (automatic),$81.69,81.13,Yes
+TEL-7587,Male,No,yes,Yes,34,no,None,Y,No phone service,Yes,Monthly,0,Mailed check,97.94,"$3,344.7",No
+TEL-7360,F,0,no,Yes,68,No,None,No phone service,Yes,No internet service,Month-to-month,1,Mailed check,,5152.47,0
+TEL-7599,,0,No,No,10,No,,No,No phone service,No,Monthly,Yes,Bank transfer (automatic),75.19,751.96,No
+TEL-7039,Male,0,Yes,No,34,yes,dsl,No,N,No,Two year,0,Bank transfer (automatic),36.76,1238.16,1
+TEL-7128,Male,0,no,Y,6,,dsl,no,,No,,No,E-Check,73.79,461.12,Yes
+TEL-7424,F,0,Yes,No,41,no,Fiber optic,No internet service,Y,N,,0,Mailed check,62.82,2591.14,No
+TEL-7417,female,0,,,24,yes,None,No phone service,No phone service,no,2 Year,Yes,Bank Transfer,107.24,2575.21,No
+TEL-7308,Male,0,Yes,,,no,Fiber optic,No,no,,Two year,0,Electronic check,58.54,692.85,No
+TEL-7199,female,0,,N,21,no,None,,No internet service,No,2 Year,Yes,E-Check,84.13,1789.21,Yes
+TEL-7352,M,0,,N,34,Yes,Fiber optic,No internet service,No internet service,yes,1 Year,Yes,Bank Transfer,106.49,,Yes
+TEL-7468,female,0,yes,No,46,Yes,Fiber optic,Yes,No phone service,No internet service,1 Year,0,,30.5,"$1,427.29",Yes
+TEL-7147,Male,0,,Y,22,Yes,DSL,Yes,No phone service,,,No,Credit card (automatic),103.04,2270.15,
+TEL-7451,male,No,Yes,No,31,,Fiber,Y,no,Yes,One year,1,,83.44,2593.02,Yes
+TEL-7627,Male,0,,No,53,,Fiber,No internet service,yes,N,month-to-month,Yes,Bank transfer (automatic),$114.08,,No
+TEL-7641,Female,0,yes,,7,no,Fiber optic,Yes,Yes,,1 Year,0,Bank transfer (automatic),35.55,248.89,No
+TEL-7420,F,0,,Yes,10,yes,Fiber optic,yes,no,No,Month-to-month,Yes,Bank Transfer,68.69,695.72,Yes
+TEL-7443,Male,0,,Yes,45,,,no,Y,no,One year,No,,39.52,1765.18,No
+TEL-7631,,1,No,No,16 months,Yes,No,N,yes,no,Two year,,Credit Card,54.1,662.33,
+TEL-7148,,0,,N,20 months,Yes,DSL,yes,,yes,Month-to-month,Yes,Credit card (automatic),,,0
+TEL-7532,F,Yes,yes,,67,yes,DSL,No internet service,No,No phone service,1 Year,1,E-Check,83.54,5595.73,Yes
+TEL-7349,Male,0,no,Y,32,No,Fiber optic,,Y,No phone service,One year,1,E-Check,$41.27,-100.50,Yes
+TEL-7464,male,0,,,15 months,,None,Y,,No,1 Year,1,E-Check,$41.83,496.56,No
+TEL-7326,,0,Yes,N,,,Fiber optic,Yes,Y,No phone service,One year,1,,$44.48,519.1,Yes
+TEL-7187,male,1,,,46 months,No,Fiber optic,Y,yes,No internet service,,0,Bank transfer (automatic),-15.00,"$1,321.65",No
+TEL-7124,female,0,yes,N,56,yes,,Yes,,Y,2 Year,0,Bank Transfer,45.28,"$2,540.79",Churned
+TEL-7573,female,0,Yes,No,44,yes,Fiber,N,No,Yes,Month-to-month,1,Bank transfer (automatic),67.23,2974.37,No
+TEL-7097,Male,0,yes,Yes,58 months,No,No,No phone service,yes,N,Month-to-month,0,Credit Card,31.98,378.79,No
+TEL-7144,female,No,,Y,22,No,Fiber optic,Yes,yes,Yes,month-to-month,Yes,Bank transfer (automatic),-15.00,2012.18,
+TEL-7240,male,No,Yes,N,,Yes,dsl,Y,No phone service,No,Monthly,1,Mailed check,9999.00,614.78,No
+TEL-7395,M,0,Yes,Y,36 months,,dsl,yes,Yes,no,One year,1,Credit card (automatic),38.3,464.93,Yes
+TEL-7470,Female,0,no,Y,43 months,No,,,,N,Two year,,Credit Card,$50.92,613.95,No
+TEL-7496,,1,,,,No,,yes,No internet service,No,2 Year,1,Credit Card,29.81,370.64,1
+TEL-7098,F,1,no,No,16 months,No,,Yes,N,Y,Two year,No,Bank Transfer,9999.00,"$1,276.16",Retained
+TEL-7372,male,0,yes,Yes,59,no,None,No,No internet service,Yes,2 Year,Yes,Bank transfer (automatic),70.88,-100.50,No
+TEL-7325,,0,no,Y,61,,DSL,No,No phone service,No,2 Year,No,E-Check,74.36,,No
+TEL-7280,,0,yes,N,69,Yes,,No,No,No internet service,month-to-month,,E-Check,$101.67,,Yes
+TEL-7294,M,0,no,,,no,DSL,no,Yes,Yes,Two year,No,Credit Card,22.39,279.68,Churned
+TEL-7255,Female,1,No,N,-4,,Fiber optic,yes,,no,Two year,1,Mailed check,$53.45,664.66,Yes
+TEL-7401,male,0,,N,7 months,yes,No,N,yes,No,,1,Electronic check,85.62,"$1,022.65",Retained
+TEL-7123,M,1,,No,18,No,Fiber optic,no,no,Y,1 Year,,,9999.00,1409.13,No
+TEL-7184,F,No,Yes,N,22,No,dsl,Yes,No,no,month-to-month,0,Bank Transfer,83.79,1832.14,1
+TEL-7203,Male,0,No,N,36,,dsl,No,yes,No internet service,Monthly,No,Bank transfer (automatic),103.29,3735.67,No
+TEL-7439,male,0,yes,N,,no,Fiber optic,Y,yes,yes,month-to-month,0,Bank Transfer,64.06,792.93,Yes
+TEL-7324,Male,0,Yes,Yes,57,,None,No,N,yes,Monthly,,Electronic check,22.97,"$1,316.87",No
+TEL-7247,,0,No,,52,,DSL,no,No phone service,N,1 Year,0,Bank transfer (automatic),,2599.49,No
+TEL-7416,female,0,yes,Y,62,Yes,No,no,no,No internet service,One year,,Credit Card,$92.08,-100.50,No
+TEL-7198,M,0,Yes,N,68,Yes,,yes,Yes,,2 Year,Yes,E-Check,60.76,4120.76,Yes
+TEL-7640,F,0,Yes,No,70,,No,No,yes,,2 Year,1,,57.03,"$3,992.56",Yes
+TEL-7564,Female,0,Yes,N,11,Yes,dsl,no,yes,yes,2 Year,No,Mailed check,91.9,1008.42,No
+TEL-7172,F,0,yes,N,23 months,yes,DSL,,Yes,Yes,Monthly,,Credit Card,$35.63,$441.91,No
+TEL-7598,F,0,yes,,35,no,Fiber,no,N,Y,month-to-month,0,Bank transfer (automatic),116.47,,No
+TEL-7644,,0,No,N,47,yes,,no,No internet service,,Month-to-month,1,Mailed check,$71.07,-100.50,No
+TEL-7126,Male,0,No,Y,56,,Fiber,no,No,Yes,2 Year,,Electronic check,57.89,3253.62,No
+TEL-7403,female,0,,,25,yes,DSL,yes,No internet service,Y,1 Year,1,E-Check,113.21,2822.14,No
+TEL-7535,Female,0,,Yes,9 months,Yes,dsl,N,Y,No,2 Year,No,Credit card (automatic),97.51,1155.31,Retained
+TEL-7527,F,0,Yes,No,59 months,yes,Fiber optic,Yes,No phone service,No internet service,One year,,,24.7,294.28,No
+TEL-7224,F,0,Yes,Y,66,No,Fiber,No internet service,Yes,No phone service,Two year,1,Bank transfer (automatic),112.71,7425.9,Yes
+TEL-7558,female,0,yes,Y,-4,,Fiber,no,No phone service,,month-to-month,No,,30.12,356.33,1
+TEL-7343,,0,yes,No,19,no,,,No phone service,No phone service,Monthly,1,Electronic check,$46.92,,Yes
+TEL-7054,F,0,yes,N,480,Yes,DSL,No,Yes,No internet service,One year,0,Credit Card,79.47,970.5,Yes
+TEL-7220,Female,0,No,N,,yes,dsl,Yes,No,no,month-to-month,1,,71.85,$885.27,No
+TEL-7130,,0,yes,,69,No,None,No phone service,No internet service,,Monthly,Yes,Credit Card,$20.52,,No
+TEL-7614,,1,No,N,-4,No,No,no,No,No phone service,One year,1,Bank Transfer,$108.85,1318.72,No
+TEL-7515,Male,0,Yes,,58 months,no,Fiber optic,No phone service,Yes,,Month-to-month,,Electronic check,22.48,,No
+TEL-7617,,0,Yes,Yes,,,,no,No internet service,Y,2 Year,,Bank Transfer,$53.15,634.73,1
+TEL-7522,Female,0,No,N,66,,None,yes,N,N,Month-to-month,Yes,Mailed check,9999.00,2259.79,No
+TEL-7387,,0,no,Y,47,Yes,dsl,yes,yes,No phone service,Two year,1,Credit card (automatic),69.76,3280.49,
+TEL-7073,Female,0,no,Y,69,yes,No,yes,Yes,no,One year,,Credit card (automatic),70.35,"$4,845.76",No
+TEL-7510,M,1,yes,,59,No,Fiber optic,,yes,,,No,Bank transfer (automatic),$73.11,4318.44,1
+TEL-7268,Female,0,No,Y,42,no,DSL,,No internet service,,,,Credit card (automatic),45.11,"$1,892.3",Churned
+TEL-7442,male,1,,No,480,No,Fiber optic,N,yes,No phone service,2 Year,1,E-Check,43.72,535.99,No
+TEL-7497,,0,no,Y,8,no,Fiber optic,Yes,No,No internet service,Month-to-month,0,Bank Transfer,76.51,630.36,No
+TEL-7113,,0,yes,N,-4,No,dsl,N,No,No,Monthly,,Bank Transfer,115.5,1384.29,No
+TEL-7233,M,0,no,Y,,yes,dsl,Yes,,N,,1,Bank transfer (automatic),27.77,$331.38,No
+TEL-7586,Female,1,Yes,Y,49,No,No,no,,Yes,month-to-month,Yes,Credit Card,37.08,,Yes
+TEL-7374,Female,1,Yes,N,,no,Fiber optic,N,Y,yes,2 Year,Yes,Credit card (automatic),106.12,"$1,286.48",Yes
+TEL-7234,,0,yes,N,,yes,Fiber optic,Y,Yes,N,month-to-month,,Credit card (automatic),25.46,-100.50,No
+TEL-7536,Female,0,yes,Y,480,No,Fiber,no,Y,No phone service,Two year,0,Mailed check,87.27,"$1,045.5",0
+TEL-7318,M,0,,Y,480,yes,Fiber optic,No,No,No,,0,Credit Card,110.38,1314.33,Yes
+TEL-7411,,0,no,,41,yes,Fiber,no,No phone service,Yes,1 Year,0,E-Check,$39.85,"$1,628.02",Yes
+TEL-7603,,0,,Y,480,yes,Fiber,,,no,Two year,Yes,Credit Card,20.17,257.32,No
+TEL-7359,Male,0,Yes,No,44,,Fiber optic,Y,No phone service,Yes,month-to-month,,Bank Transfer,98.49,4330.67,No
+TEL-7259,Male,0,No,Y,54,yes,No,yes,No,yes,Two year,,Credit Card,9999.00,1469.78,No
+TEL-7283,Female,1,No,No,53,no,dsl,no,Yes,no,2 Year,1,Electronic check,98.9,5253.33,No
+TEL-7377,F,No,No,N,55,,,yes,Y,No,Monthly,,Bank transfer (automatic),-15.00,5277.31,No
+TEL-7385,F,0,Yes,,23,,,N,Yes,N,,0,E-Check,,$493.7,No
+TEL-7225,male,0,,,26 months,,,No internet service,No phone service,No phone service,Two year,0,Credit Card,115.36,1376.28,No
+TEL-7642,Male,1,,No,31,yes,No,yes,,Yes,2 Year,0,,115.17,3556.77,Yes
+TEL-7552,M,0,No,Yes,20 months,No,Fiber optic,no,no,No,1 Year,Yes,E-Check,9999.00,794.81,Yes
+TEL-7473,male,0,no,No,43,No,dsl,,Y,No,Month-to-month,No,Bank transfer (automatic),78.06,3356.74,0
+TEL-7348,M,0,no,Yes,-4,Yes,None,,,No phone service,One year,,Electronic check,$36.33,452.05,Churned
+TEL-7506,female,0,Yes,,70,yes,None,Yes,No phone service,no,,Yes,Bank transfer (automatic),9999.00,4378.15,No
+TEL-7616,M,0,yes,Y,34,yes,None,N,No,Y,Monthly,1,E-Check,23.8,$817.02,No
+TEL-7625,,0,No,,,No,Fiber,,No,N,One year,,,$112.17,,0
+TEL-7575,female,0,,,37,,Fiber optic,,No phone service,N,month-to-month,,Bank transfer (automatic),70.98,"$2,631.61",0
+TEL-7086,Male,1,no,Y,56,,Fiber,N,No phone service,Yes,Month-to-month,No,Credit Card,-15.00,"$5,644.23",0
+TEL-7243,F,0,yes,No,3,yes,Fiber optic,No phone service,N,yes,1 Year,,Electronic check,70.82,$220.79,No
+TEL-7160,F,0,No,Y,4,,DSL,N,N,no,month-to-month,0,Bank transfer (automatic),-15.00,$435.3,No
+TEL-7525,Male,0,yes,Y,-4,Yes,Fiber optic,No internet service,No internet service,No phone service,Month-to-month,0,Mailed check,$46.95,551.2,No
+TEL-7036,F,0,No,No,-4,yes,Fiber,Yes,,Y,Month-to-month,1,Electronic check,$89.85,1082.85,0
+TEL-7541,Male,0,,Yes,5 months,Yes,No,N,Yes,Y,Monthly,1,Electronic check,$55.63,691.58,No
+TEL-7171,M,0,Yes,Yes,28,Yes,DSL,No internet service,No,no,Monthly,0,Bank Transfer,64.66,1827.85,Retained
+TEL-7577,Female,0,no,No,21,No,,No internet service,No phone service,Y,,Yes,Bank transfer (automatic),,"$2,122.69",No
+TEL-7569,M,0,no,N,10,No,None,No,No,No phone service,month-to-month,No,Bank Transfer,27.46,262.93,0
+TEL-7636,female,Yes,Yes,Yes,34,No,Fiber,,no,,1 Year,No,,58.09,1987.24,No
+TEL-7096,Female,1,,Y,22 months,No,DSL,No internet service,N,No,Two year,Yes,Bank Transfer,74.18,905.1,Yes
+TEL-7241,Male,0,yes,Y,14,,Fiber optic,yes,Yes,yes,1 Year,,Bank transfer (automatic),22.72,338.38,No
+TEL-7461,Female,0,,No,28,,Fiber,No,no,N,Monthly,,,85.68,2413.47,
+TEL-7554,M,0,,No,72,No,DSL,No internet service,No,Y,,No,E-Check,71.27,"$5,129.74",No
+TEL-7591,male,0,No,Yes,32,yes,Fiber,No internet service,No internet service,,Month-to-month,Yes,Bank transfer (automatic),$107.64,3460.19,No
+TEL-7207,Female,0,Yes,Yes,15,Yes,No,Y,no,Y,Monthly,No,Credit Card,90.28,1343.56,No
+TEL-7393,Female,0,yes,Y,34,,No,Y,No internet service,No phone service,Monthly,Yes,Bank Transfer,75.42,2565.17,1
+TEL-7398,Female,1,no,N,21,no,Fiber optic,No internet service,yes,,,0,Credit card (automatic),$22.91,497.89,Retained
+TEL-7570,F,1,Yes,N,50,No,Fiber optic,No,,,Two year,Yes,Mailed check,36.57,-100.50,Yes
+TEL-7218,M,0,no,,7 months,no,DSL,yes,No,Y,Monthly,Yes,Credit card (automatic),$42.42,524.22,No
+TEL-7005,,1,yes,Yes,5 months,no,Fiber,no,No,,month-to-month,No,Mailed check,-15.00,$286.6,Yes
+TEL-7602,Female,0,,Y,56,No,None,Yes,No phone service,No phone service,One year,1,Credit card (automatic),112.33,6285.7,No
+TEL-7547,F,0,,,15,,Fiber,,no,yes,Two year,0,Credit Card,$49.58,745.02,No
+TEL-7099,Male,0,No,Y,58,yes,,no,No,Y,Month-to-month,Yes,Mailed check,26.57,1560.3,1
+TEL-7407,Female,0,,No,69,Yes,No,no,N,No,Two year,0,Mailed check,79.64,5487.52,Yes
+TEL-7503,F,No,no,N,15,no,No,N,Y,No phone service,Two year,0,Credit Card,66.42,,Yes
+TEL-7048,M,0,yes,,7,Yes,No,Yes,,No,Month-to-month,No,Electronic check,$60.05,420.79,No
+TEL-7033,M,0,,,47,Yes,,Y,,No phone service,One year,0,Mailed check,$84.81,4001.47,Retained
+TEL-7201,Female,0,No,Yes,46,No,Fiber,yes,yes,No internet service,1 Year,,Bank transfer (automatic),101.06,4643.32,No
+TEL-7135,M,0,yes,,12,Yes,None,no,no,,1 Year,No,E-Check,106.55,-100.50,No
+TEL-7028,Male,0,no,,24,,No,N,Yes,Yes,Monthly,Yes,Bank transfer (automatic),$80.37,1919.67,0
+TEL-7593,Male,0,yes,,43 months,,,yes,,No phone service,month-to-month,Yes,Electronic check,41.02,$486.88,No
+TEL-7231,Female,0,no,,55,,DSL,No internet service,yes,Y,,0,Credit Card,43.6,2404.36,1
+TEL-7490,Male,0,yes,Y,31,Yes,Fiber optic,No phone service,No internet service,,One year,,Credit card (automatic),$52.2,1605.11,No
+TEL-7379,,0,,Y,48,no,DSL,No internet service,No phone service,Yes,2 Year,0,Bank transfer (automatic),$92.3,-100.50,
+TEL-7289,F,0,No,No,-4,Yes,dsl,N,No,No phone service,1 Year,Yes,Credit card (automatic),106.65,1294.29,No
+TEL-7419,,0,no,Yes,60,,dsl,Yes,N,Y,2 Year,No,,105.29,6331.19,No
+TEL-7392,Male,0,No,Y,17,no,Fiber optic,No internet service,No phone service,N,One year,Yes,Bank transfer (automatic),77.62,1312.99,No
+TEL-7499,Female,0,,,23,yes,No,yes,no,No,Monthly,0,Bank Transfer,66.65,"$1,552.88",Churned
+TEL-7139,Female,0,,Yes,36,no,Fiber optic,Y,No internet service,No internet service,2 Year,Yes,Credit card (automatic),$61.04,"$2,188.77",No
+TEL-7063,Female,0,no,N,10,yes,Fiber optic,no,yes,no,,,Mailed check,9999.00,471.01,Yes
+TEL-7472,,0,Yes,,42,yes,DSL,,Y,N,Month-to-month,No,Credit card (automatic),$83.68,3531.83,No
+TEL-7129,M,,yes,No,67,no,,Y,No internet service,Y,Month-to-month,Yes,E-Check,,3858.7,Yes
+TEL-7132,male,0,,Y,-4,No,Fiber,Yes,No phone service,N,Two year,1,,38.61,464.69,No
+TEL-7521,Female,0,,,40,yes,,No phone service,No,No,2 Year,1,E-Check,89.57,3603.84,No
+TEL-7065,Male,0,Yes,,12,yes,DSL,Yes,No phone service,no,Monthly,,Credit Card,,$798.56,Yes
+TEL-7015,M,1,Yes,Y,47,no,None,No phone service,,yes,Monthly,Yes,Mailed check,70.16,3316.96,No
+TEL-7157,female,Yes,no,N,26,No,None,No,,Yes,1 Year,No,Credit Card,$89.37,"$2,323.49",No
+TEL-7041,,1,no,Yes,31,yes,Fiber optic,Yes,No,No phone service,One year,,Bank transfer (automatic),,3679.42,Yes
+TEL-7493,male,0,Yes,Yes,13 months,Yes,Fiber optic,N,yes,No internet service,2 Year,No,Mailed check,$92.26,"$1,128.11",No
+TEL-7380,M,0,Yes,,24 months,no,Fiber optic,N,No,Y,,No,Bank transfer (automatic),9999.00,1183.16,No
+TEL-7188,male,0,yes,Yes,480,,DSL,N,,No phone service,month-to-month,No,Bank Transfer,45.51,$535.72,No
+TEL-7217,Male,0,yes,Yes,16,no,Fiber optic,No phone service,No,No phone service,One year,No,Bank Transfer,33.28,550.68,Churned
+TEL-7053,female,No,,Y,10,,Fiber optic,No phone service,Y,Yes,Monthly,No,E-Check,70.69,696.33,No
+TEL-7338,Male,0,Yes,No,40,,Fiber optic,No internet service,no,No internet service,2 Year,1,,42.18,,No
+TEL-7296,M,0,,Y,8,Yes,Fiber,No phone service,N,No,,,E-Check,106.47,873.18,Churned
+TEL-7252,female,0,Yes,Y,4,,Fiber optic,yes,N,yes,,,E-Check,,389.72,Yes
+TEL-7462,male,0,Yes,No,55,No,Fiber optic,yes,N,no,month-to-month,0,Electronic check,60.61,3321.04,0
+TEL-7456,male,0,No,Y,33 months,Yes,None,,Yes,No phone service,1 Year,No,Credit Card,,403.86,No
+TEL-7077,F,1,No,No,60,yes,dsl,yes,Yes,N,Month-to-month ,,Credit card (automatic),-15.00,1822.93,Yes
+TEL-7270,,1,No,No,,no,dsl,No internet service,N,No,Two year,No,Credit Card,85.35,"$1,010.38",No
+TEL-7202,,0,No,Yes,18,yes,None,no,,,month-to-month,Yes,Bank Transfer,49.27,$903.95,No
+TEL-7162,Male,0,No,,29,no,Fiber optic,No phone service,yes,no,Two year,,Mailed check,80.89,2333.0,Yes
+TEL-7556,M,No,Yes,Y,62,,DSL,No internet service,No phone service,No,Monthly,1,Electronic check,94.97,5873.93,Yes
+TEL-7402,,1,,No,,No,Fiber,N,No internet service,yes,month-to-month,0,Credit Card,$78.71,,No
+TEL-7477,F,0,yes,No,480,yes,None,Yes,No internet service,N,,1,Bank transfer (automatic),89.83,1093.25,No
+TEL-7106,Male,0,No,Yes,24,no,,yes,yes,Y,,Yes,Mailed check,38.99,938.66,No
+TEL-7566,M,0,No,Y,63,no,None,No,Y,No internet service,Month-to-month,,E-Check,-15.00,"$5,470.12",No
+TEL-7390,male,0,no,,48,,DSL,Yes,No phone service,N,Monthly,1,E-Check,49.46,,No
+TEL-7002,male,Yes,No,Yes,35,No,Fiber optic,No,No internet service,,1 Year,Yes,Credit Card,49.49,-100.50,No
+TEL-7632,female,0,no,N,6,no,Fiber optic,Yes,no,Y,Monthly,No,Credit card (automatic),71.33,420.0,No
+TEL-7562,Female,No,Yes,N,24,no,None,No internet service,Yes,yes,Month-to-month,No,Mailed check,80.06,-100.50,Yes
+TEL-7081,Male,0,No,Y,19,No,,no,yes,No phone service,Monthly,Yes,,92.31,1741.83,No
+TEL-7206,M,1,,Y,46,,Fiber optic,yes,N,,Monthly,1,Mailed check,106.55,4887.19,No
+TEL-7035,M,Yes,,,6,No,Fiber,no,no,No internet service,Two year,0,,33.86,227.88,No
+TEL-7509,,0,,,38 months,Yes,None,Y,No internet service,No phone service,Monthly,Yes,Electronic check,117.29,"$1,419.25",No
+TEL-7428,Female,0,Yes,Y,17,no,dsl,No phone service,No internet service,No,One year,1,Bank transfer (automatic),55.34,960.5,No
+TEL-7455,female,No,no,Y,71,,,No internet service,No,,Month-to-month,1,Bank transfer (automatic),111.74,7936.88,Churned
+TEL-7367,Male,0,no,N,51,Yes,dsl,N,Y,no,One year,1,Electronic check,113.38,5771.76,Yes
+TEL-7092,female,0,no,,480,Yes,DSL,No phone service,,yes,One year,No,Credit Card,,940.91,Yes
+TEL-7340,male,1,Yes,,480,,No,No phone service,Y,no,Month-to-month,No,Mailed check,$43.3,525.52,1
+TEL-7565,,,no,Yes,39,No,Fiber optic,No,Y,No,2 Year,No,Bank Transfer,62.16,,No
+TEL-7346,,,,N,49,,dsl,No phone service,Yes,No phone service,Month-to-month,No,Electronic check,30.23,1479.25,No
+TEL-7242,female,No,Yes,Y,9,No,DSL,No,No,N,month-to-month,,Credit Card,$43.52,400.13,No
+TEL-7014,female,0,No,No,47,Yes,DSL,Y,No phone service,No phone service,,No,E-Check,77.18,-100.50,0
+TEL-7316,male,0,No,No,27,no,,No,No,No internet service,month-to-month,No,E-Check,,626.94,No
+TEL-7601,,0,no,N,32,,dsl,N,No phone service,No,Month-to-month,No,Bank Transfer,$50.82,1611.38,No
+TEL-7388,male,0,no,Yes,6,no,No,yes,N,no,Two year,Yes,Bank transfer (automatic),53.35,,No
+TEL-7274,M,0,No,No,51 months,yes,None,No,No phone service,Yes,1 Year,Yes,E-Check,,963.57,Yes
+TEL-7167,M,0,Yes,N,56 months,no,None,no,yes,No internet service,2 Year,,,,611.57,0
+TEL-7011,,0,no,N,15 months,yes,No,Y,Y,No,One year,1,Bank Transfer,118.28,1436.49,No
+TEL-7485,Male,0,yes,Yes,43,,,No internet service,No,Yes,Two year,No,Credit Card,$78.95,-100.50,Yes
+TEL-7278,M,0,Yes,No,45 months,yes,None,Y,,No internet service,Month-to-month,Yes,Mailed check,103.65,1231.59,Yes
+TEL-7505,Female,0,no,,480,no,dsl,,No phone service,N,month-to-month,Yes,Credit card (automatic),107.41,"$1,290.59",No
+TEL-7244,F,1,,N,8 months,no,,No phone service,N,yes,1 Year,No,Credit card (automatic),60.24,$722.08,0
+TEL-7567,Male,1,No,Y,44,,Fiber,no,yes,Y,month-to-month,1,,54.54,2411.85,No
+TEL-7563,Male,Yes,yes,Yes,33,yes,,N,yes,No,2 Year,No,Electronic check,41.91,1384.24,No
+TEL-7190,female,0,yes,,1 months,,dsl,Y,No,Yes,,0,E-Check,$75.45,$903.74,No
+TEL-7476,F,0,Yes,Yes,24,no,None,N,Yes,Y,Two year,0,,83.98,2031.05,Yes
+TEL-7511,female,0,no,N,50,yes,Fiber optic,no,No,No phone service,1 Year,0,Mailed check,9999.00,1195.57,1
+TEL-7059,M,0,no,N,55,No,dsl,,Yes,No,Month-to-month,Yes,E-Check,66.89,"$3,696.14",No
+TEL-7475,Female,0,No,Y,2,Yes,No,No phone service,N,no,2 Year,,Bank transfer (automatic),81.19,-100.50,No
+TEL-7561,female,0,,No,53,No,Fiber,No phone service,No,N,Monthly,,Credit Card,48.91,,No
+TEL-7253,,0,yes,N,66,Yes,None,No,No internet service,N,Monthly,No,Mailed check,-15.00,"$1,464.91",No
+TEL-7022,Female,0,,No,480,Yes,None,Yes,Yes,N,1 Year,0,Electronic check,94.35,1125.42,No
+TEL-7314,,0,yes,,-4,No,Fiber optic,No internet service,yes,,Monthly,No,Bank Transfer,26.14,330.78,1
+TEL-7460,Male,0,,No,20,No,No,No,No internet service,,month-to-month,No,E-Check,29.57,580.8,No
+TEL-7161,,0,no,Yes,480,,None,No internet service,No phone service,no,Two year,Yes,,9999.00,$542.01,No
+TEL-7277,Male,0,,Y,51,No,,N,no,,1 Year,1,Bank transfer (automatic),$66.85,"$3,402.59",No
+TEL-7192,male,Yes,,N,35,No,DSL,no,No phone service,No,One year,Yes,Credit card (automatic),9999.00,1316.94,Yes
+TEL-7386,M,0,No,Y,,Yes,,No,no,,2 Year,1,Bank Transfer,118.45,1415.9,No
+TEL-7414,female,1,Yes,,50,yes,Fiber optic,Y,,N,month-to-month,0,Bank transfer (automatic),49.29,,Yes
+TEL-7492,male,0,,N,11,Yes,,Yes,yes,Yes,1 Year,No,Electronic check,$23.11,$252.81,No
+TEL-7344,Female,0,No,N,55,No,DSL,Yes,No,,One year,1,Credit Card,61.36,3362.36,Yes
+TEL-7309,female,Yes,no,N,42,,Fiber optic,No internet service,no,No internet service,2 Year,0,,-15.00,"$2,866.26",Yes
+TEL-7131,female,Yes,no,No,,,,Yes,No internet service,,Two year,No,Credit card (automatic),39.22,458.3,Yes
+TEL-7100,Male,Yes,,No,-4,no,None,no,N,No,1 Year,Yes,E-Check,23.69,,Retained
+TEL-7373,,1,yes,N,480,yes,Fiber optic,Yes,no,No phone service,1 Year,0,Credit Card,,,Yes
+TEL-7088,female,0,yes,No,15,no,Fiber,Yes,Yes,N,Monthly,1,Bank Transfer,$73.7,"$1,104.67",
+TEL-7459,Male,0,no,,33,No,dsl,no,No internet service,No,1 Year,,Mailed check,59.41,,No
+TEL-7331,female,No,yes,,10,no,,No,no,yes,Monthly,,,71.43,$709.99,No
+TEL-7215,F,0,Yes,,35,Yes,Fiber,No internet service,No,Yes,1 Year,1,Credit Card,78.41,2735.61,No
+TEL-7467,female,0,,Yes,52 months,no,None,No internet service,No,N,1 Year,0,E-Check,91.88,"$1,127.32",No
+TEL-7122,M,0,,Y,10,Yes,dsl,N,Yes,,month-to-month,0,Mailed check,78.08,,Yes
+TEL-7615,female,0,No,N,52,Yes,Fiber,No phone service,Y,,1 Year,Yes,Mailed check,41.37,2142.76,Yes
+TEL-7021,Male,0,No,Yes,58,yes,Fiber optic,no,No phone service,no,Month-to-month,0,E-Check,76.79,"$4,442.23",Yes
+TEL-7072,F,0,Yes,Y,,Yes,Fiber,Yes,yes,Yes,Month-to-month,Yes,,95.37,,No
+TEL-7107,,1,no,N,28,no,dsl,No phone service,No,Y,month-to-month,No,,50.88,1439.59,No
+TEL-7271,male,1,,N,4,Yes,None,yes,Y,No phone service,Monthly,1,E-Check,$30.68,114.29,Yes
+TEL-7436,female,0,Yes,Yes,10,No,DSL,Yes,yes,no,2 Year,,,$41.18,$434.36,No
+TEL-7103,male,0,No,,41,No,Fiber,yes,Y,No phone service,2 Year,No,Bank Transfer,$63.45,-100.50,Retained
